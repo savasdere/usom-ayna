@@ -1,0 +1,62 @@
+name: usom-ayna
+
+# USOM listesini saatte bir çekip depoya yayımlar (kendi aynanı kurar).
+# Kurulum: bu dosyayı depoya koyun, Actions'a yazma izni verin (Settings → Actions → General →
+# Workflow permissions → Read and write), sonra panelde Ayarlar → USOM erişimi → Ayna adreslerine
+# şunu yazın:
+#   https://raw.githubusercontent.com/<kullanıcı>/<depo>/main/usom/url-list.txt
+#
+# Sunucu Türkiye'den erişemiyorsa araç açık aynaları birleştirir (usom/state.json içindeki
+# "source" alanı hangi yolun kullanıldığını söyler: "api" = doğrudan, "ayna:..." = yedek).
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: usom-ayna
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bağımlılık
+        run: pip install "httpx>=0.27"
+
+      - name: Listeyi çek
+        # Durum dosyası depoya yazılmaz (zaman damgası her turda değişir, boş commit olurdu).
+        run: python tools/usom_ayna.py --out usom/url-list.txt --state "$RUNNER_TEMP/usom-state.json"
+
+      - name: Kaynağı göster
+        run: cat "$RUNNER_TEMP/usom-state.json"
+
+      - name: Değişikliği yayımla
+        run: |
+          set -euo pipefail
+          git config user.name "usom-ayna[bot]"
+          git config user.email "usom-ayna@users.noreply.github.com"
+          git add usom/url-list.txt
+          if git diff --cached --quiet; then
+            echo "liste değişmedi"
+            exit 0
+          fi
+          git commit -m "USOM listesi: $(python -c 'import json,os;print(json.load(open(os.environ["RUNNER_TEMP"]+"/usom-state.json"))["count"])') kayıt ($(date -u +%FT%TZ))"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            git push && exit 0
+            sleep $((i * 5))
+          done
+          echo "yayımlanamadı" >&2
+          exit 1
