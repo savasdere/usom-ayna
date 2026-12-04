@@ -26,8 +26,11 @@ from pathlib import Path
 import httpx
 
 API = "https://siberguvenlik.gov.tr/api/address/index"
-PER_PAGE = 2000
-MAX_PAGES = 40
+PER_PAGE = 5000              # 10000'de API 429 (hız sınırı) döndürüyor
+MAX_PAGES = 400             # güvenlik sınırı; asıl sınır API'nin bildirdiği pageCount
+API_BUDGET_S = 900          # API bu sürede bitmezse aynalara geçilir
+API_MIN_RATIO = 0.95        # API'den gelen kayıt totalCount'un bu oranından azsa liste eksik sayılır
+RETRY_DELAYS = (5, 15, 30)  # 429/5xx yanıtlarında bekleme (sn)
 MIN_ENTRIES = 100_000
 MIN_FILE_BYTES = 1000        # bundan küçük yanıt kırpılmış sayılır
 SHRINK_LIMIT = 0.80
@@ -63,22 +66,46 @@ def parse_models(models: list) -> list[str]:
     return out
 
 
-def api_entries(cl, base: str = API) -> list[str]:
-    """API'den tüm kayıtlar (sayfalanmış)."""
-    out: dict[str, None] = {}
-    for page in range(1, MAX_PAGES + 1):
-        r = cl.get(base, params={"per-page": PER_PAGE, "page": page})
+def _api_page(cl, base: str, page: int):
+    """Tek sayfa; 429/5xx ve bağlantı kopmalarında kısa beklemeyle yeniden dener."""
+    for wait in (*RETRY_DELAYS, None):
+        try:
+            r = cl.get(base, params={"per-page": PER_PAGE, "page": page})
+        except httpx.TransportError:
+            if wait is None:
+                raise
+            time.sleep(wait)
+            continue
+        if r.status_code == 429 or r.status_code >= 500:
+            if wait is None:
+                raise AynaError(f"API HTTP {r.status_code}")
+            time.sleep(wait)
+            continue
         if r.status_code != 200:
             raise AynaError(f"API HTTP {r.status_code}")
-        data = r.json()
+        return r.json()
+
+
+def api_entries(cl, base: str = API) -> list[str]:
+    """API'den tüm kayıtlar (sayfalanmış). Liste eksik kalırsa hata verir (aynalara geçilsin)."""
+    out: dict[str, None] = {}
+    total = 0
+    started = time.monotonic()
+    for page in range(1, MAX_PAGES + 1):
+        if time.monotonic() - started > API_BUDGET_S:
+            raise AynaError(f"API süre aşımı ({len(out)}/{total} kayıt)")
+        data = _api_page(cl, base, page)
         models = data.get("models")
         if not isinstance(models, list) or "totalCount" not in data:
             raise AynaError("API beklenmeyen yanıt biçimi")
+        total = int(data.get("totalCount") or 0)
         before = len(out)
         for e in parse_models(models):
             out.setdefault(e, None)
         if not models or len(out) == before or page >= int(data.get("pageCount") or 0):
             break
+    if total and len(out) < total * API_MIN_RATIO:
+        raise AynaError(f"API listesi eksik ({len(out)}/{total} kayıt)")
     return list(out)
 
 
@@ -90,7 +117,10 @@ def mirror_entries(cl, sources=None) -> tuple[list[str], str]:
     for name, urls in sources:
         got = False
         for url in urls:
-            r = cl.get(url, follow_redirects=True)
+            try:
+                r = cl.get(url, follow_redirects=True)
+            except httpx.HTTPError:
+                continue
             if r.status_code != 200 or len(r.content) < MIN_FILE_BYTES:
                 continue
             for line in r.text.splitlines():
