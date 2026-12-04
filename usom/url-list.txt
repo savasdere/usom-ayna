@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508035
+# kaynak: api | kayıt: 508043
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -110279,6 +110279,7 @@ brenqulo.live
 brenthil.qpon
 brentlanmaskovkdnmsad.cfd
 brentovaris.com
+brenvico.gifts
 brenvora.in
 brenz.pl
 brep.cdn-edu.net
@@ -161208,6 +161209,7 @@ e-devlet-sosyaldestek.org
 e-devlet-sunucum-org.com
 e-devlet-tbmmiadeler-govtr.tk
 e-devlet-toki-gov-tr.fenlo.cyou
+e-devlet-toki-tc.com
 e-devlet-toki.com
 e-devlet-toki.duckdns.org
 e-devlet-tr-gov.com
@@ -201863,6 +201865,8 @@ garantiden-emekli-firsatlari.cloud
 garantiden-emekli-promosyon.cloud
 garantiden-emekli-promosyonlari.cloud
 garantiden-emekli-promosyonu.cloud
+garantiden-emeklilere-firsatlar-online.cloud
+garantiden-emeklilere-mujde.cloud
 garantiden-firsatlar.tk
 garantiden-kredi-basvur.cloud
 garantiden-kredi-basvuru-online-islemler.giize.com
@@ -329230,6 +329234,7 @@ nihalbakkal.com.tr
 nihaxlsaj.com.tr
 nihdykezys.duckdns.org
 nihhathatipoglu.com
+nihil-exercitationem-quas.top
 nihilvoluptate.com
 nihmbmkocp.duckdns.org
 nihovbhgvq.duckdns.org
@@ -386437,6 +386442,7 @@ saglkgnlrdylrzbrdanmhrsss.cfd
 saglkgnlrdylrzbrdanmhrsss.click
 saglkicndnvualn.cfd
 saglklirhberle.cfd
+saglklirndvuzmni.cfd
 saglklmhrndy.cfd
 saglkmhr.cfd
 saglkrhberlri.cfd
@@ -417812,6 +417818,7 @@ storeycaption.top
 storeymedication.top
 storeytactic.top
 storiesofsin.com
+storifyra.org
 storixion.com
 storixion.sbs
 storm-wave.online
@@ -442570,6 +442577,7 @@ trgrsonline-trbrnnc.com
 trgrstr.redirectme.net
 trgslk.blogspot.com
 trgsul.sa.com
+trguncel.vip
 trguncelbnnresa.online
 trguncelgirisibnccer.online
 trguncelhaberlist.xyz
