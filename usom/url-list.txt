@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508055
+# kaynak: api | kayıt: 508063
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -35910,6 +35910,7 @@
 7au3n1kk0.duckdns.org
 7avs98g.duckdns.org
 7ax8ia71m.duckdns.org
+7axiomeltharvonicquantumengineering.cyou
 7axiontheravexultronicengineering.cyou
 7ay--firsat---online.shop
 7ayatok.com
@@ -180559,6 +180560,7 @@ esokf.duckdns.org
 esokmarketler.site
 esokmarketler.space
 esoksokon413432.com
+esomofirid.company
 esophagotomy.com
 esora.top
 esorgu-iadelerm.site
@@ -181483,6 +181485,7 @@ ethpromo.news
 ethrisez.com
 ethxevent-participate.com
 ethzone.io
+eti-bonus.com
 eti-box.com
 eti-boxs.com
 eti-gift.com
@@ -200203,6 +200206,7 @@ garanti-e-bireysel.com
 garanti-e-bireysel.net
 garanti-e-sube-katilim.com
 garanti-ekim-kampanyasi.cloud
+garanti-emekli-firsatlari.cloud
 garanti-emekli.my-homeip.de
 garanti-emeklilik.vercel.app
 garanti-esube-bonus-kampanyasi-tr.online
@@ -306236,6 +306240,7 @@ marendoger.com
 marenskm.com
 marentio.com
 marentiol.store
+marentis.gifts
 mareokent.net
 maresal.site
 maretingolidarity.top
@@ -313812,6 +313817,7 @@ mistique.ddns.net
 mistoreonlinealisveris.online
 mistresspenny.co.uk
 mistsolicit.top
+mistybrook.gifts
 mistycosmopolitan.top
 mistydesignation.top
 mistymgir.pw
@@ -451994,6 +452000,7 @@ ufukglibolu.cfd
 ufuklugilreist.cfd
 ufukoykusu.space
 ufuktadenizz.xyz
+ufukvia.com
 ufunpaly.com
 ufvglt.com
 ufwilrks.com
@@ -490452,6 +490459,7 @@ xyqwikxwxs.duckdns.org
 xyro.xyz
 xyroj.com
 xyrqaventhryxion.cyou
+xyrqenthavolixium.rest
 xysbmvqutw.tranzca.ru
 xysk5eeyj0j5n.xyz
 xyson-indirimleri-yakala-al.online
