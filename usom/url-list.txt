@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508144
+# kaynak: api | kayıt: 508175
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -1701,6 +1701,7 @@
 1-0-1onlineozel.com
 1-0-1pluscepte.com
 1-0-1termosindirimleri.duckdns.org
+1-01raftakalmasin.duckdns.org
 1-1-11-1-1-1-11-1-1-1-1-1-1-1-1.sbs
 1-1-11-1-1-1rfasghhhhhhhhwfsdsa.sbs
 1-111-11-12333.duckdns.org
@@ -6164,6 +6165,7 @@
 12122223366555996.xyz
 12122223366555997.xyz
 121231231313145451.blogspot.com
+12127127127217127.webredirect.org
 121277127127217128.webredirect.org
 12128218821821821821.webredirect.org
 1212tank.activitydmy.icu
@@ -34812,6 +34814,7 @@
 736t9uf0w.duckdns.org
 737166.sbs
 7373728828gu2.fixip.org
+737373727172122134-deniz.duckdns.org
 737373829basvuru.duckdns.org
 73777484.cloud
 7377756456.cloud
@@ -37278,6 +37281,11 @@
 83.97.73.87
 83.zapto.org
 8312211422245222224552245590.biz
+8312211422245222224552245591.biz
+8312211422245222224552245592.biz
+8312211422245222224552245593.biz
+8312211422245222224552245594.biz
+8312211422245222224552245595.biz
 83134c867.duckdns.org
 831ec3c76d11h.net
 83216-coinbase.com
@@ -71070,6 +71078,7 @@ aracmuayenetabiki.blogspot.com
 aracmuayenetakibim.com
 aracmuayenetarihi.com
 aracmuayenetarihim.com
+aracmuayenetdk.sbs
 aracmuayenetuvturk.com
 aracmuayenetuvturkrandevu.com
 aracmuayenetuvturkrehberi.com
@@ -74982,6 +74991,7 @@ atarpacific.com
 atarposrabayram.click
 atarposrabayram.sbs
 atarsaneylulgunleribulurumseni.com
+atarsapo.click
 atartar.click
 atarts.click
 atartsas.click
@@ -106090,6 +106100,7 @@ bnbtr01aply.cloud
 bnbtr7yilkutlamalaribasvur.com
 bnbtrdenfirsatlar.ml
 bnbtrdenozelfirsatlar.ml
+bnbtrdnyabrdaym.online
 bnbvwx.click
 bnbxcsdtrgrxcs.info
 bnbxsa.nichesite.org
@@ -174000,6 +174011,7 @@ elcxoa.co
 elda30dpn.duckdns.org
 eldaventhoris.blog
 elday2022.ddns.net
+eldendronesatis1991.duckdns.org
 eldeneleyardimlasma.org
 eldengelenler.click
 eldercareplus.ddns.net
@@ -190270,6 +190282,7 @@ filemarketsiparis.sbs
 filemensetres.com
 filemmarket.xyz
 filemmrkt.click
+filemobiil.cyou
 filemobil.com.tr
 filemobil.cyou
 filemobil.duckdns.org
@@ -289338,6 +289351,8 @@ kopermatfrklamlariiriind.blogdns.com
 kopermatfrklamlarriindd.dnsdojo.com
 kopernikzx.xyz
 kopertfdelndmrler.does-it.net
+kopertfdelndmrlerr.dyndns-ip.com
+kopertfdelndmrlerrdev.dyndns-office.com
 kopest.pl
 kopetaftr-atifmarket.blogdns.com
 kopetaftr-atifmarketdq.blogdns.com
@@ -289363,6 +289378,8 @@ kopmarktssss.leitungsen.de
 kopmenst.duckdns.org
 kopozkapalo.xyz
 kopping.duckdns.org
+kopr-fafmarkde.blogdns.com
+kopr-fafmarkdekav.blogdns.com
 kopra2016.ddns.net
 kopratf-mrkat.blogdns.com
 koprofili.cfd
@@ -291444,6 +291461,7 @@ kriptoplus.online
 kriptoradar.online
 kriptotakip.site
 kriptotakvim.online
+kriptotoken.online
 kriptotransferyapkazan.xyz
 kriptouzmani.pro
 kriptovizyon.online
@@ -315475,6 +315493,7 @@ mobil-sponsor.cyou
 mobil-store-sepet-tr-ekle.site
 mobil-sube-basvur-ekran.click
 mobil-sube-bireysel-giris.ml
+mobil-sube-cepteteb-giris.my-homeip.de
 mobil-sube-denizbank.com
 mobil-sube-giris.com
 mobil-sube-giris.info
@@ -359614,6 +359633,7 @@ pnkparamount.com
 pnl-worth.online
 pnlbsvru-95blnvddtv.com
 pnlbzm.xyz
+pnlcikkkkkkkkk.my-homeip.de
 pnliineaktuel.com
 pnllinemisllewtrapp.site
 pnlsairani.ddns.net
@@ -374797,6 +374817,7 @@ rafateb.space
 rafatebx1j23jx123z123.cfd
 rafatfitkx213123v5c.shop
 rafattifaaaj12k3x12312.shop
+rafdakalmasinyildizlar.duckdns.org
 rafelllox313c.sbs
 raferif.com
 raffa1.site
@@ -409853,6 +409874,7 @@ sokmafetil.com
 sokmagazalari.com.tr
 sokmakket.shop
 sokmakltil.xyz
+sokmakrtklin.xyz
 sokmakterin.com
 sokmalrket.shop
 sokmarkatlar.com
@@ -409994,6 +410016,7 @@ sokmarketindirimlerin.com
 sokmarketindirimleriniz.com
 sokmarketinidirim.duckdns.org
 sokmarketininimler.com
+sokmarketinler.com
 sokmarketiphone.net.tr
 sokmarketistegelsin.online
 sokmarketkampanya.b-cdn.net
@@ -425421,6 +425444,7 @@ tarmbaylerm.net
 tarmdaonlmark.dnsdojo.com
 tarmenr34da.duckdns.org
 tarmermera.net
+tarmfdykops.from-nv.com
 tarmikopmar.istmein.de
 tarmikopmarr.from-co.net
 tarmkoop-onlinemarket.blogdns.com
@@ -425446,7 +425470,9 @@ tarmkopermarket.blogdns.com
 tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkoppmarkonls.blogdns.com
+tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
+tarmkopsdf.from-co.net
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
 tarmkpmarkonlinsgg.dyndns-pics.com
@@ -480534,6 +480560,7 @@ www-sosyalyardim.com
 www-sosyalyardimlasma-gov-tr.com
 www-sosyalyardimlasma-govtr.com
 www-sourcetb-weptan-ayrica.myonlineportal.ch
+www-spacetb-weptan-cpttb.myonlineportal.ch
 www-sqpons0rlub4svuru.online
 www-stafcpte-tb-weptan.myonlineportal.ch
 www-stanley-burd-indmrmds.com
@@ -487712,6 +487739,7 @@ xn--manysub-rfb.xyz
 xn--markafrasst101-bgc.com.tr
 xn--marketnpar-2ubbd35dfa.beauty
 xn--marketnpar-2ubbda89dfa.beauty
+xn--marketnparler-89bbdd33ffa.online
 xn--marketparler-64bdd14efa.online
 xn--marketparler-64bdd14efa.site
 xn--marketspar-3ubda75d.online
@@ -493739,6 +493767,7 @@ yappikredi.com
 yappikrediint.com
 yappkrrdiylbasi.vercel.app
 yapppi.duckdns.org
+yapppi.webredirect.org
 yapppiikrdiii8ocak.vercel.app
 yaprakdkr1ynmz.com
 yaprakyoncavakfi.site
@@ -495848,6 +495877,7 @@ yenibasvurudonemleri3.com
 yenibasvurudonemleri4.com
 yenibasvurugirisformu.com
 yenibasvurukampnya2024.com
+yenibasvurular.com
 yenibasvurular.net
 yenibasvurular.online
 yenibasvurular2025.blogdns.org
@@ -498447,6 +498477,7 @@ yildizlari-haftaninn-101.com
 yildizlarkarmasi.com
 yildizlarkayarken.com
 yildizlarkonteyner.com.tr/?kl=
+yildizlarraftagel.duckdns.org
 yildizlarsepeti.sbs
 yildizlarsscd.cfd
 yildizlartoptanparakende.com
