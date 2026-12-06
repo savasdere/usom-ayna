@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508194
+# kaynak: api | kayıt: 508210
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -37287,6 +37287,7 @@
 8312211422245222224552245594.biz
 8312211422245222224552245595.biz
 8312211422245222224552245596.biz
+8312211422245222224552245597.biz
 83134c867.duckdns.org
 831ec3c76d11h.net
 83216-coinbase.com
@@ -71083,6 +71084,7 @@ aracmuayenetarihi.com
 aracmuayenetarihim.com
 aracmuayenetdk.sbs
 aracmuayenetuvturk.com
+aracmuayenetuvturk.ink
 aracmuayenetuvturkrandevu.com
 aracmuayenetuvturkrehberi.com
 aracmuayenetvtrk.com
@@ -71567,6 +71569,7 @@ aralikayikampanyalari101.com.tr
 aralikayikampanyali.com
 aralikayikampanyasi1001.online
 aralikayikampanyasionlineozel.shop
+aralikayinaozelbasvurular.sbs
 aralikayinaozelfirsatlar.com.tr
 aralikayinaozelfirsatlar.online
 aralikayinaozelfirsatlar.website
@@ -72086,6 +72089,7 @@ arcnmuynen.com
 arcnosta.com
 arcofuss.com
 arcoirisverde.punkdns.pw
+arcovox.org
 arcpzi.com
 arcraiders.cc.dvrlists.com
 arcrandevuhizmtlere.web.app
@@ -119180,6 +119184,7 @@ carffoursa.shop
 carfilogom.com
 carfilogom.com.tr
 carfilogomavs.com.tr
+carfilonavs.com
 carfilovista.com.tr
 carflotyup.com
 carfor-sa.strangled.net
@@ -121928,6 +121933,7 @@ cekorelksfupostbntr.vercel.app
 cekosacanontsros.vercel.app
 cekptesolkmarlktl.lol
 ceksnt6099122.duckdns.org
+cektesokmarktili.com
 celal.alwaysdata.net
 celaleddinrumidernegi.org
 celalisosyalvakfi.site
@@ -190292,6 +190298,7 @@ filemensetres.com
 filemmarket.xyz
 filemmrkt.click
 filemobiil.cyou
+filemobil.cfd
 filemobil.com.tr
 filemobil.cyou
 filemobil.duckdns.org
@@ -190337,6 +190344,7 @@ filesharee.ddns.net
 filesharing.hopto.org
 filesharing.zapto.org
 fileshyfeg.hopto.org
+filesiento.sbs
 filesigorta.site
 filesindrive.info
 fileskeeper.org
@@ -220129,6 +220137,7 @@ haberler12531.sbs
 haberler125323.sbs
 haberler125421.sbs
 haberler125423.sbs
+haberler125423428.sbs
 haberler1256236.shop
 haberler12564.sbs
 haberler12628.sbs
@@ -289391,6 +289400,7 @@ kopozkapalo.xyz
 kopping.duckdns.org
 kopr-fafmarkde.blogdns.com
 kopr-fafmarkdekav.blogdns.com
+kopr-fafmarkdevak.blogdns.com
 kopra2016.ddns.net
 kopratf-mrkat.blogdns.com
 koprofili.cfd
@@ -410462,6 +410472,7 @@ solivra.work
 solixup.com
 soljmarlktlr.calilncenmaknlr.sbs
 solkampanyavefirsatlar.site
+solkemarketk.com
 solkmalrkeler.sualtihizleri.shop
 solkmarlektler.shop
 solkmce-pte.lol
@@ -425480,7 +425491,9 @@ tarmkoopmarktegdev.blogdns.com
 tarmkoopmarktegqg.blogdns.com
 tarmkoopmarktegqgq.blogdns.com
 tarmkoopmarktete.dvrdns.org
+tarmkoopmarsdgh.blogdns.com
 tarmkoopsd-markt.blogdns.com
+tarmkoopsfmarksonln.blogdns.com
 tarmkoparmatifmarket.blogdns.com
 tarmkopds.sells-it.net
 tarmkoperatif.blogdns.com
@@ -425491,6 +425504,7 @@ tarmkoppmarkonls.blogdns.com
 tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
 tarmkopsdf.from-co.net
+tarmkopsdfg.dvrdns.org
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
 tarmkpmarkonlinsgg.dyndns-pics.com
@@ -445472,6 +445486,7 @@ ttjcdbmrpv.duckdns.org
 ttjd1cbm.duckdns.org
 ttkarayolgcsonlneod.duckdns.org
 ttkarayolugcsonleo.duckdns.org
+ttkasimaralik2026.site
 ttkatologlarislemenu.com
 ttkgroup.vn
 ttkklnnnx.duckdns.org
@@ -479188,6 +479203,7 @@ www-frsat-burada-tr.com
 www-frsatxtrendx.com.tr
 www-frsatxtrendx.online
 www-frsatxtrendx.xyz
+www-frstcpt-ayricalikli-wptan.myonlineportal.ch
 www-garanti-aidat-tr.com
 www-garanti-bankasi-com.tk
 www-garanti-bbva.com
