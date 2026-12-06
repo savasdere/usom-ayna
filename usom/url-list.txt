@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508227
+# kaynak: api | kayıt: 508239
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -46340,6 +46340,7 @@ aafh.org//db_template.php
 aafh.org/db_template.php
 aafh.org/wp-admin/db_template.php
 aafh.org/wp-includes/db_template.php
+aafilesbingun.giize.com
 aafilidenizim.com
 aafilli-denizim.com
 aafir.enconfhz.com
@@ -73137,6 +73138,7 @@ as151fkj215asfksaf.xyz
 as1c23jxsadjklcas.sbs
 as1c23jxsadjklcas.xyz
 as1rve1vd12d2xwe.freedynamicdns.net
+as23423s3.com
 as27g38vnc.rist0x1.com
 as2cx8c46a2ca.digital
 as2d1as5d1sa31as.digital
@@ -77254,6 +77256,7 @@ avisotokiralla.gq
 avisotokiralla.online
 avisotokiralla.tk
 avisotokoc.com
+avisotokoc.net
 avisotokocfilo.com
 avisotokocturkey.com
 avisotokocturkiye.com
@@ -90846,6 +90849,7 @@ bfcturk-eth.com
 bfcturk-pro-ethereum.com
 bfcturkkampanya.com
 bfcyv.duckdns.org
+bfdavdsvwed.giize.com
 bfdlkcvewqf.click
 bfe3944m.com
 bfekeemcemceelll.com
@@ -165573,6 +165577,7 @@ e5g8np.duckdns.org
 e5iinfky.duckdns.org
 e5k.498.myftpupload.com
 e5l2f1j7z8w8pm1.icu
+e5l6e36h3494e67e.theworkpc.com
 e5migwv.duckdns.org
 e5pew9.duckdns.org
 e5s4h22el4hw89h5.opik.net
@@ -217907,6 +217912,7 @@ guvenlik16.duckdns.org
 guvenlikampanyafirsatlariibance.tech
 guvenlikargo.com.tr
 guvenlikargo.online
+guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlikatil.com
 guvenlikatilimburadanonlinegetiknowwhattisyourcano.net
 guvenlikayit.com
@@ -220189,6 +220195,7 @@ haberler1642432.shop
 haberler16572.sbs
 haberler16575228.sbs
 haberler1662151.sbs
+haberler16677858.sbs
 haberler167523.sbs
 haberler17427.sbs
 haberler17562.shop
@@ -230953,6 +230960,7 @@ hemenrandevu.b-cdn.net
 hemenrandevunuala.b-cdn.net
 hemenrandvu.com
 hemenrandxvu.net
+hemenrentacarfilo.net
 hemenrezervasyonsagla.online
 hemenrezervasyonyap.online
 hemens-naosnuc.net
@@ -325805,6 +325813,7 @@ navatlas.japonya.pw
 navatlas.pro
 navatlascheck.xyz
 navavvlgi.net
+navbvbwercx.giize.com
 navcarfilo.com
 navcdis.com
 navectrece.com
@@ -355829,6 +355838,7 @@ pazargcm61.com
 pazargeceleri.net
 pazargecem65.com
 pazargecesimarket23.com
+pazargeceyildizlari.duckdns.org
 pazargecis.net
 pazargunlerimiz.xyz
 pazargunlerltksrktkltklrkm.online
@@ -357081,6 +357091,7 @@ perseverecrouch.top
 persevereeject.top
 perseverefurious.top
 perseveretertiary.top
+persfile.giize.com
 pershtec.click
 persiancat33.info
 persicco.info
@@ -481068,6 +481079,7 @@ www-webactry-cptetbde.myonlineportal.ch
 www-webex.top
 www-webgiris-turkiyegovtr.com
 www-websube-mayiduyuru.tk
+www-weekcpt-weptan-static.myonlineportal.ch
 www-weptan-cpt-tbayricalik.myonlineportal.ch
 www-weptan-cpttb-ayricalik.myonlineportal.ch
 www-whatsapp.top
