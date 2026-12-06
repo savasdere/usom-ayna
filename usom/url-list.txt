@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508138
+# kaynak: api | kayıt: 508144
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -19622,6 +19622,7 @@
 2165165798732187218.giize.com
 216519221ll1lll1.duckdns.org
 21656485-2318.com
+2167121.xyz
 216716167.xyz
 2169fd22.7832iweof8ds.org.cn
 217-195-202-19.plesk.page
@@ -237208,6 +237209,7 @@ hizli-avmptt-ogshgs.com
 hizli-bakiye-bayi.lol
 hizli-basvrkrediggirskvytonayaktivasyon.com
 hizli-basvur-1.ip-ddns.com
+hizli-basvur-bbvaa14536521.top
 hizli-basvur-gir.ip-ddns.com
 hizli-basvur-kampanya.ip-ddns.com
 hizli-basvur-kredi2.ip-ddns.com
@@ -330740,6 +330742,7 @@ nodxteh.cn
 nodynestrivalbo.xyz
 noe.aurelianoelle.com
 noedjsetertas.duckdns.org
+noelcarfilogom.com
 noeszo.rest
 noeuaoenriusfiruu.biz
 noeuaoenriusfiruu.com
@@ -387042,6 +387045,7 @@ sahibinden-get.mobilservis-25.sbs
 sahibinden-get.mobilservis-26.sbs
 sahibinden-get.mobilservis-84.sbs
 sahibinden-get.mobilservis-92.sbs
+sahibinden-get.mobilservis-94.sbs
 sahibinden-get.mobilservisi-15.sbs
 sahibinden-get.mobilservisim.com
 sahibinden-get.mobilservisin-10.sbs
@@ -480650,6 +480654,7 @@ www-teknosam.online
 www-teknossa.com
 www-telegram.com
 www-telegram.org
+www-temaweb-ayricalik-weptan.myonlineportal.ch
 www-tesctb-exit-cepte.myonlineportal.ch
 www-tesitb-thangu-cepte.myonlineportal.ch
 www-tesptb-cepte-wond.myonlineportal.ch
@@ -487708,6 +487713,7 @@ xn--markafrasst101-bgc.com.tr
 xn--marketnpar-2ubbd35dfa.beauty
 xn--marketnpar-2ubbda89dfa.beauty
 xn--marketparler-64bdd14efa.online
+xn--marketparler-64bdd14efa.site
 xn--marketspar-3ubda75d.online
 xn--marketspar-3ubda75d.site
 xn--marriageomit-nz9f.top
