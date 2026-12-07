@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: ayna:sgb-blocklist+flerabt | kayıt: 508257
+# kaynak: api | kayıt: 508294
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -13550,6 +13550,7 @@
 185.99.133.72
 185.99.2.180
 185.99.255.28
+185.99.96.149
 185125125.click
 1851483834.dfgqdsd.ru
 185164.cloudns.asia
@@ -18603,6 +18604,7 @@
 206.191.152.37
 206.191.152.49
 206.191.152.56
+206.206.103.117
 206.206.123.176
 206.217.131.250
 206.217.135.60
@@ -26890,6 +26892,7 @@
 45.142.114.231
 45.142.122.12
 45.142.122.92
+45.142.141.207
 45.142.142.237
 45.142.166.112
 45.142.182.103
@@ -37121,6 +37124,7 @@
 82.25.70.65
 82.26.104.192
 82.26.74.104
+82.29.129.5
 82.29.129.54
 82.29.53.187
 82.29.72.16
@@ -37289,6 +37293,7 @@
 8312211422245222224552245595.biz
 8312211422245222224552245596.biz
 8312211422245222224552245597.biz
+8312211422245222224552245598.biz
 83134c867.duckdns.org
 831ec3c76d11h.net
 83216-coinbase.com
@@ -38873,6 +38878,7 @@
 8noluhgsodeme-hizmet.xyz
 8nopr.dreamhosters.com
 8npr3ug.duckdns.org
+8nr.driftfuturedev.surf
 8nr1rlh.cn
 8nsd2a.duckdns.org
 8ntvkjrvu.duckdns.org
@@ -39703,6 +39709,7 @@
 91.219.194.21
 91.219.236.21
 91.219.237.36
+91.219.238.66
 91.219.239.179
 91.219.239.20
 91.221.191.167
@@ -46071,12 +46078,12 @@ a81agkjw.duckdns.org
 a820bll04.duckdns.org
 a83129c4843d6e88.info
 a839291774949-s9492828.online
+a83f:8110:0:0:30b9:b403:0:0
 a83f:8110:2000:5000:7200:6f00:7600:6900
 a83f:8110:4300:7200:7900:7000:7400:6f00
 a83f:8110:8dd6:ffff:3073:9b62:8dd6:ffff
-a83f:8110::30b9:b403:0:0
 a83f:8110:d19b:48ff:d09a:47ff:d09a:47ff
-a83f:8110:fb7f:0:d50a::
+a83f:8110:fb7f:0:d50a:0:0:0
 a83j9.inzoe.ru
 a89y32r-2380r.duckdns.org
 a89yk4.duckdns.org
@@ -118569,6 +118576,8 @@ capacitycrow.top
 capacityradiation.top
 capapau.com
 caparticulier.ddns.net
+capcha-cloudflareflash.com
+capcha-cloudflash.com
 capchabot.cc
 capcthabotdiscord.sbs
 capcut-editor-video.com
@@ -127252,6 +127261,7 @@ ckws.info
 ckwyipxj.com
 ckysp.top
 ckz-krasnodar.com
+cl-app.beer
 cl-fitness.com
 cl.allthe.site
 cl.distritovagas.com
@@ -128612,6 +128622,7 @@ cmrvtnabsvru.sytes.net
 cms.dhlsms.applogist.xyz
 cms.infomenkulyatirim.com
 cms.qa/css
+cms.referansinfo.com
 cms83p.info
 cmsadskfsa-andklsa-fnma.sbs
 cmsarbem.com
@@ -138823,6 +138834,7 @@ d1r73fq7q.duckdns.org
 d1rv.social
 d1swy39l7q.top
 d1ua6y.duckdns.org
+d1uol.driftfuturedev.surf
 d1vh0xkmncek4z.cloudfront.net
 d1vmattjoqcdm3a6td80af6zw4tb4yaw3.it.h4.vc
 d1wif0.duckdns.org
@@ -142304,6 +142316,7 @@ denemeklernecebe.online
 denemelerdengec.tk
 denemelergarismenuguncell.xyz
 denemelerim-simdibasvur.tk
+denemelerimmagazam.vercel.app
 denemelerse.com
 denemelialisverisfirsati.com.tr
 denemelialisverisfirsati.online
@@ -186511,7 +186524,10 @@ facebook-login-error.com.ph
 facebook-login-facebook-access-secure.ph
 facebook-login-facebook-web-fast-secure.ph
 facebook-login-facebook-web-secure-checkfast.ph
+facebook-login-facebook-web-secure-fast.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-win-secure-now.ph
+facebook-login-facebook-web-win-urgent.ph
 facebook-login-facebook-web-win.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
@@ -190270,6 +190286,7 @@ file.crosspoiimeri.com/sweed.exe
 file.crosspoiimeri.com/sweed.png
 file.dgjm.online
 file.log4jv.info
+file.marketbugun.cfd
 file.onedrivecloud.store
 file.wonderbackup.com
 file3-netwk-system.com
@@ -198729,6 +198746,7 @@ fyape.com
 fyaqegdwwi.duckdns.org
 fyberiqo.com
 fybexve.duckdns.org
+fybizupejut.online
 fybr.site
 fybxrwe.com
 fydoratot.com
@@ -214756,6 +214774,7 @@ gsizeglemencegn.com
 gsjcfnxhe.com
 gsjsmk.click
 gsk-ch.com
+gskill.cfd
 gskpharma.co.uk
 gskpresident.tk
 gsladcskadlc1j23k1231z31.shop
@@ -252599,6 +252618,7 @@ imomostuuvtoa.ddns.net
 imon.zapto.org
 imorraes.shop
 imot3kmc-fr.ddns.net
+imozivydulab.world
 imp0sition.ddns.net
 impac.vn
 impactassert.top
@@ -284138,6 +284158,7 @@ kifales.ru
 kifanoro.store
 kifch.ddns.net
 kiftpuseridsfryiri.ddns.net
+kifulidicac.online
 kig0hgd0.duckdns.org
 kigalicommunicationassociates.com
 kigili.store
@@ -295562,6 +295583,7 @@ lcizikvvgmwnqb.rebelbaro.ru
 lckladskdlacksdaskdascdsa.sbs
 lcloud-findmyid1device.com
 lcloud-loginsupport.site
+lcloud-maps-support.com.tr
 lcloud-turkey.com
 lcmbk.com
 lcmr.info
@@ -301333,6 +301355,7 @@ luleperepara.xyz
 lulerse6596123xx.duckdns.org
 lulink.click
 lulitagood544305gw10tr7g.workers.dev
+lulohada.online
 lulquid.xyz
 lululemonturkiye.com.tr
 lulunotescompany.com
@@ -306662,6 +306685,7 @@ marketbeam.gifts
 marketbest.club
 marketbloom.vip
 marketborsasi.cfd
+marketbugun.cfd
 marketcanvas.shop
 marketcarrefour.online
 marketcarrefourekim.cfd
@@ -316739,6 +316763,7 @@ mobile-scotia-web.com
 mobile-scotiabank.com
 mobile-sessionid.customize-identity.info
 mobile-sorgu-tuvturkgeriodemeleri-com.tk
+mobile-sube-cepte.my-homeip.de
 mobile-t-e-b-bireyselsube-tr.com
 mobile-t-e-b-ceptebireysel.com
 mobile-teb-tr.com
@@ -338197,6 +338222,7 @@ omh2adl.duckdns.org
 omheflix.shop
 omhomereno.com
 omihfnumygdacaj.cn
+omimubyzik.world
 ominiscience.ddns.net
 ominousmgir.pw
 omio-trips.com
@@ -341230,6 +341256,7 @@ onlinebenty.vercel.app
 onlinebfnty.vercel.app
 onlinebigiler.sg-host.com
 onlinebilet.online
+onlinebilett.com
 onlinebilgi-mobilgiris-portal.tk
 onlinebilgifirsatimdenizle.info
 onlinebilgilendirme.online
@@ -343979,6 +344006,7 @@ opedro.ddns.net
 opehostionline.ga
 opehostionline.ml
 opela.ru
+opelotepog.world
 opemugc.duckdns.org
 open-arrival-checkin.com
 open-confarrival-checkin.com
@@ -362961,6 +362989,7 @@ privatehalkbnk.online
 privatehostinc.hopto.org
 privateinject.top
 privatekey-25016.portmap.host
+privatel11ayer.com
 privateloginbnnance.life
 privateloginbnnance.site
 privateloginbnnance.space
@@ -378165,6 +378194,7 @@ referansfba.com
 referansgirisi.com
 referansicbc.com
 referansin-foyatirim.com
+referansinfo.com
 referansinfoyatirim.com
 referanskod-a101volta-yetkilisatis-com.online
 referansmenkuldeger.com
@@ -402500,6 +402530,7 @@ sifirfaizsizkredifirsati.com
 sifirizgelir1o1senin.online
 sifirsatflareyurtgllbal.online
 sifirsitelerim.site
+sifirsystems.net
 sifld.rajeshmhegde.com
 siflotimes.com
 sifoadem1982.ddns.net
@@ -404672,6 +404703,7 @@ silstop.pl
 siltravenw.top
 silva.rest
 silvacheck.com
+silvacheck.net
 silvaestrela.zapto.org
 silvarenth.com
 silventon.com
@@ -441782,6 +441814,7 @@ trdenizefsnee.tk
 trdenizfirsathersey.xyz
 trdenizgiris-subesizgiris.tk
 trdenizkazandiriyor.com
+trdenizmobilekayit.vercel.app
 trdenizwebmobiltr.com
 trdeprem6223.org
 trderimod.top
@@ -452737,6 +452770,7 @@ uludagerikli.xyz
 ululink.click
 uluorta.net
 ulusal-cumhurbaskanligi.com
+ulusal-iade24.org
 ulusalbakisim.com
 ulusalbirim.com
 ulusalbnb.cloud
@@ -469642,6 +469676,7 @@ web-internet-online-digital.com
 web-intstallegiris-portal.tk
 web-investing.my-homeip.com
 web-is-ekrani-2025.site
+web-isiticisiparislerim.duckdns.org
 web-islem-basvuru-degerlendirme.life
 web-islem-sayfasi.com
 web-islem-sonucla.me
@@ -487822,6 +487857,7 @@ xn--markafrasst101-bgc.com.tr
 xn--marketnpar-2ubbd35dfa.beauty
 xn--marketnpar-2ubbda89dfa.beauty
 xn--marketnparler-89bbdd33ffa.online
+xn--marketnparler-89bbdd33ffa.site
 xn--marketparler-64bdd14efa.online
 xn--marketparler-64bdd14efa.site
 xn--marketspar-3ubda75d.online
@@ -488570,6 +488606,7 @@ xn--sosyall-yardm-basvuru-vgd.com
 xn--sosyalyardm-8zb.online
 xn--sosyalyardm-8zb.tech
 xn--sparamguvende-gets-breysel-e6d.com.tr
+xn--sparlermarket-39bd05e.online
 xn--sparsmarket-zzbd.xyz
 xn--spd-on-slrky7pampa-nlya-pyirto-4vc57ula.com
 xn--specimensubmarine-ny2j.top
