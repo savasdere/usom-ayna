@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508253
+# kaynak: api | kayıt: 508257
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -77028,6 +77028,7 @@ avisarackilaramatr.com.tr
 avisarackirala-online.ml
 avisarackirala.com.tr
 avisarackirala.ml
+avisarackirala.net
 avisarackirala3.com
 avisarackiralaama.com
 avisarackiralala.com
@@ -77177,6 +77178,7 @@ aviskurumsal.net
 aviskurumsal.org
 aviskurumsalfiiokiralama.com
 aviskurumsalfilo.com
+aviskurumsalfilo.net
 aviskurumsalfilokiralama.com
 aviskurumsalotokoc.com
 avisle-kirala.com
@@ -186510,6 +186512,7 @@ facebook-login-facebook-access-secure.ph
 facebook-login-facebook-web-fast-secure.ph
 facebook-login-facebook-web-secure-checkfast.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-win.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
 facebook-login-facebook-win-websignup.ph
@@ -374905,6 +374908,7 @@ rafovn4321zz.duckdns.org
 rafroflokgogcoc.top
 rafsaxasxasttsax.xyz
 rafsistemleriburada.blogspot.com
+raftakalmasinyildiz.duckdns.org
 raftbox.com
 raftoksafasgfasax.cfd
 rafzfdasdfads1.shop
