@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508416
+# kaynak: api | kayıt: 508448
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -46368,6 +46368,7 @@ aafilli-denizim.com
 aafir.enconfhz.com
 aafirsatlar.click
 aafjmtqwaf.duckdns.org
+aaflisgunlerin.giize.com
 aagica.ddns.net
 aahamehean.com
 aahasnwmqs.com
@@ -66521,6 +66522,7 @@ anadolubankmobil.com
 anadolubanks.com
 anadolubasaksigorta.com
 anadolubilgibulten.com
+anadolubilgimerkezi.net
 anadolubilgiplatform.com
 anadolubimcell.com
 anadolubridge.com
@@ -113808,6 +113810,7 @@ bunarlxbnmiyindrmlermbunlr.ru.com
 bunarsen.com
 bunasilbirkorumalen.com
 bunasilisya.com
+buncaeacsdv.duckdns.org
 bunchderail.top
 bunchlogistic.top
 buncloset.com
@@ -155743,6 +155746,7 @@ dolofikilopoty.us
 dololow.ddns.net
 dolopolesasz.com
 dolor.sbs
+dolores-quaerat-in.top
 doloresguerra.duckdns.org
 dolphnindia.duckdns.org
 dolqrb7t.duckdns.org
@@ -175142,6 +175146,7 @@ emeklilikikramiyesi.com.tr
 emeklilikkampanyam.com
 emeklilikpromosyonlari.com
 emeklilikpromosyonu.click
+emeklilikrehberi.sbs
 emeklim-tebde.my-homeip.de
 emeklimaasbasvuru.com
 emeklimbasvru.net
@@ -177527,6 +177532,7 @@ enotik5050.com
 enough-are.xyz
 enoughart.in
 enoughislem.22web.org
+enowasatun.digital
 enozel-mondeo-basvuru.com
 enozel-mondeo-ebasvuru.com
 enozel-teslas.com
@@ -183108,6 +183114,7 @@ evdnmkcnevdecktk.co
 evdnmkcnevdecktk.shop
 evdufyoi.com
 eve-06.ddns.net
+eveast.opik.net
 evedairhersey.club
 evegelhellehettet.com
 eveinternetaboneligibasvurulari.site
@@ -190449,6 +190456,7 @@ filesrvr.net
 filesshare.ddns.net
 filessharing.hopto.org
 filessubesi.giize.com
+filessubgunskcm.giize.com
 filestoragehub.live
 filestudios.net
 filesview.ddns.net
@@ -217692,6 +217700,7 @@ guvenli-servisler.com.tr
 guvenli-siparis-ilan.online
 guvenli-siparis-ilanlarim.com
 guvenli-siparis-onay-15.sbs
+guvenli-siparis-onay-25.sbs
 guvenli-siparis-sistemi-940303.com
 guvenli-siparis-ver-tr.online
 guvenli-siparis-ver.com.tr
@@ -232183,6 +232192,7 @@ herkese20gbveriyoruz.com
 herkese5000tldestek.epizy.com
 herkeseacikhaldegelecekhaber.co.vu
 herkesebildiri.com
+herkesebilgirehberi.net
 herkesebirden.com
 herkesebizden20gbnet.com
 herkeseburadanaldim.cfd
@@ -286538,6 +286548,7 @@ klorigame.blogspot.com
 klorintrafkgvcs.net
 klorogcslemadiran.net
 klorpatlavergaysu.net
+klortex.site
 klosakldas.com
 klosherskymoneyd.com
 klosscngtqs.shop
@@ -299783,6 +299794,7 @@ logisticusa.biz
 logistique-infosms-laposte.fr
 logiswebmail.top
 logitech-turkiye.com
+logitechklavye.com.tr
 logiteckhman.com
 logithrive.com
 logiturkiye.com
@@ -312232,6 +312244,7 @@ mhrmhrdsmsdd.click
 mhrmhrdsmsdxdd.click
 mhrmhrdsmsdxddd.click
 mhrndlmnszabvgln.com
+mhrnduvzmnlri.cfd
 mhrndvlmernszsanz.gleeze.com
 mhrndvuczmmh.cfd
 mhrndvuilebsladi.cfd
@@ -322175,6 +322188,7 @@ mufflyx.com
 mufgfinance.net
 mufiatf.duckdns.org
 mufomvc.duckdns.org
+mufytobykus.world
 mugbmutkhhexloq.su
 mugcosmetic.top
 mugdinosaur.top
@@ -325354,6 +325368,7 @@ nameserver1.zapto.org
 nameserverewq.cyou
 nameshort.site
 nametoimage.com
+namevigo.com
 namevinxqz9.ddns.net
 namevoxi.com
 namex-na.com
@@ -330707,6 +330722,7 @@ nn99990009999.duckdns.org
 nn9czz5.duckdns.org
 nn9z5wms2.duckdns.org
 nnac9m9t1b.ddns.net
+nnaerswec.duckdns.org
 nnamoo.duckdns.org
 nnasasdafjasjfasf.net
 nnasout.com
@@ -331597,6 +331613,7 @@ notionetwork.org
 notiongenix.com
 notionus.org
 notipostbank.ddns.net
+notixraja.com
 notjunkla.com
 notlbs.duckdns.org
 notlunarfiles.42web.io
@@ -358026,6 +358043,7 @@ phrasehard.top
 phraseintrigue.top
 phraseradar.cloud
 phrasewater.top
+phrashyra.com
 phrk4pk5eo1v.com
 phrustratedphan.com
 phrxyaffspbyamywexsk.pw
@@ -386147,6 +386165,7 @@ sadsdcsortfrisatlartrcbvyt.blogspot.com
 sadsdcsortfrisatlartrcbvytr.blogspot.com
 sadsdcsortfrisatlartrcbvytrc.blogspot.com
 sadsdsadasdsadbbbbmmmccclll444.org
+sadsfadsfa.store
 sadsfassd1.duckdns.org
 sadsffonrisafrslartrbtrv.blogdns.com
 sadshort.site
@@ -398413,6 +398432,7 @@ sepet-odemeler-2214.com
 sepet-odemeler-2215.com
 sepet-odemesi-1985.com
 sepet-odemesi-1988.com
+sepet-onayi-25.sbs
 sepet-online-frst-ozel.crefoursasizlerlex.cyou
 sepet-online.com.tr
 sepet-onlineodeme-turkiye.com
@@ -409073,6 +409093,7 @@ snldbrdnaldsndalbnc.mooo.com
 snlfrstlararlk.shop
 snlfrstlarrarlk.shop
 snlrdansdrdasndass.shop
+snmdezamangecrme.duckdns.org
 snmdsd.cn
 snmpl.duckdns.org
 snn-bgn-yrn.shop
@@ -412741,6 +412762,7 @@ sorlzl.com
 sormaklzm.space
 sormekavudi.mom
 sormekavudiq.com
+sormsnf23.loseyourip.com
 sornfyydkhoo.tech
 sornstanbul.shop
 sornszblnlerecom.spectralix.sbs
@@ -417972,6 +417994,7 @@ stomaretil.com
 stomatalgia.com
 stomatoplasty.com
 stomint.com
+stonbriar.com
 stone-seguranca.ddns.net
 stone234.xyz
 stoneandjon.com
@@ -419525,6 +419548,7 @@ subem-girisonline.sbs
 subem-halkbank.com
 subem-internet.xyz
 subem-isbank.com
+subem-mobilde-cepteteb.my-homeip.de
 subem-qnbfinansbank-enpara.com
 subem-qnbfinansbank.com
 subem-teb.my-homeip.de
@@ -422919,6 +422943,7 @@ synergydrop.xyz
 synlace.ai
 synlnsdiriyonuz13414.duckdns.org
 synn.live
+synnovaup.com
 synoecism.com
 synonymbuzz.top
 synonymcordial.top
@@ -424372,6 +424397,7 @@ tahirnerede.com
 tahlayenigelhemen.net
 tahliye2020.com
 tahminlerligi.com
+tahofeker.top
 tahoo.publicvm.com
 tahor.club
 tahor.fans
@@ -442357,6 +442383,7 @@ trendyol.exprestr.net
 trendyol.getilanim.com.tr
 trendyol.guvenli-hizmet.online
 trendyol.guvenli-siparis-onay-20.sbs
+trendyol.guvenli-siparis-onay-25.sbs
 trendyol.hizmet-alim.com
 trendyol.homes
 trendyol.ilan-alisveris-get.com
@@ -451620,6 +451647,7 @@ ubdxfagjqslyaecjr.pw
 ube.gr.com
 ubeer.gdn
 ubefwithoutemoz.digital
+ubejekyfekoh.world
 uberegypt.cn.com
 uberfilo.com
 ubernona.zapto.org
@@ -454885,6 +454913,7 @@ urunlertukenmedensepettenalin.xyz
 urunleruygunkacirma.com
 urunleruygunkacirma.xyz
 urunleryildizlari.duckdns.org
+urunleryildizpazartesi.duckdns.org
 urunlerzamani.com
 urunlink-dolap.com
 urunodeme-paramguvendende.ml
@@ -456783,6 +456812,7 @@ uzayyoluteknolojiplani.xyz
 uzayyoluyildizrotalari.xyz
 uzayyoluzamandunyasi.xyz
 uzayzamankapsamivedonusumkalkani.xyz
+uzazolob.online
 uzb0zl54.duckdns.org
 uzcrfsaaylrm.cfd
 uzdd.tk
@@ -462196,6 +462226,7 @@ verdehithoy.duckdns.org
 verdepruebauno.duckdns.org
 verdevanta.com
 verdgdjjfbadfa.net
+verdiante.cyou
 verdibloom.com
 verdibot.com
 verdictbloc.top
@@ -500944,6 +500975,7 @@ yptskqycfkz.net
 ypttgov.top
 ypuahome.buzz
 ypudhd.buzz
+ypufowytusu.world
 ypvbms.duckdns.org
 ypvqz.com
 ypvuzzzmrxf.info
