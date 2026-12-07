@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508342
+# kaynak: api | kayıt: 508356
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -2780,6 +2780,7 @@
 10101online.com
 10101onlinem.com
 101020110-2025.space
+10102929393.duckdns.org
 10102dasdas02s2a2da.com
 1010596.cloud
 10108283004588.bounceme.net
@@ -5588,6 +5589,7 @@
 113.10.221.89
 113.10.246.145
 113.114.117.122
+113.120.73.129
 113.125.92.32
 113.133.227.181
 113.160.234.229
@@ -20810,6 +20812,7 @@
 2451.domainclx.click
 2451.ezpizi.click
 24512512.work
+2451415225.sbs
 24515-2525.xyz
 24523512.xyz
 2452423423662.com
@@ -28472,6 +28475,7 @@
 47876.cloud
 47890170169.online
 478965211403989.online
+47896kmpnyabsvrsondk.online
 47962.adistu.ro
 47a4k.brook1.com
 47ck19j.duckdns.org
@@ -39928,6 +39932,7 @@
 91919294412341.cloud
 9191991919000001.cloud
 91923-coinbase.com
+9192916272.duckdns.org
 919320022002.click
 919826739ed4.com
 91994286.cloud
@@ -70321,6 +70326,7 @@ arabsdeals.com/wp-config-ini.php
 arabsigortayenii.xyz
 arabskmsorglma.xyz
 arabulucuadliye.org
+arabulucuceza.org
 arabulucudosya.org
 arabulucuegm.org
 arabulucuistanbul.org
@@ -129748,6 +129754,7 @@ colsbeo1.duckdns.org
 coltionspice.top
 colukas37.ddns.net
 colukcocuksunuz.cfd
+columbia-deals-tr.com
 columbia-online.com
 columbia-online.top
 columbia-sale.top
@@ -284170,6 +284177,7 @@ kidswebsiteguide.com
 kidtalks.mom
 kidukes.com
 kidunit.mom
+kidytymew.online
 kieden.org
 kientrucnoithatphato.com
 kienzyterbaruhot927.duckdns.org
@@ -337192,6 +337200,7 @@ ogbimcell.tk
 ogbvfuj.com
 ogbwivu.duckdns.org
 ogdoug77.ddns.net
+ogegurafihih.online
 ogehojrnnafegygoc.com
 ogemdacgeml.com
 ogemeyutteme.net
@@ -378224,6 +378233,7 @@ refbntr29.vercel.app
 refdyb.com
 refec7.com
 refer.health
+referans-infoyatirim.pro
 referansdegerlendirme.com
 referansdunyamportfoy.com
 referansfba.com
@@ -387204,6 +387214,7 @@ sahibinden-get.mobilservis-25.sbs
 sahibinden-get.mobilservis-26.sbs
 sahibinden-get.mobilservis-84.sbs
 sahibinden-get.mobilservis-92.sbs
+sahibinden-get.mobilservis-93.sbs
 sahibinden-get.mobilservis-94.sbs
 sahibinden-get.mobilservisi-15.sbs
 sahibinden-get.mobilservisim.com
@@ -388014,6 +388025,7 @@ sahibinden-param-guvende.ilan-satisi.online
 sahibinden-param-guvende.ilan-siparis-servisi.online
 sahibinden-param-guvende.ilan-siparis-tr.online
 sahibinden-param-guvende.ilan-siparis.online
+sahibinden-param-guvende.ilan-siparishzmetleri.sbs
 sahibinden-param-guvende.ilan-siparisim.online
 sahibinden-param-guvende.ilanguvenli.online
 sahibinden-param-guvende.ilanonay.online
@@ -388489,6 +388501,7 @@ sahibinden-securepay.com
 sahibinden-secures.com
 sahibinden-secures.com.tr
 sahibinden-security.cf
+sahibinden-sepet.guvendesistemnet.shop
 sahibinden-sepet.guvendeticaretlerim.online
 sahibinden-sepet.guvendeticaretlerim.shop
 sahibinden-sepet.guvendeticaretnet.store
@@ -411760,6 +411773,7 @@ sonnguunstok100.com
 sonniiadegunleri.com
 sonnkazzandiraanfirsatlarrr.com.tr
 sonnkazzandiraanfirsatlarrr.online
+sonnkmpnyabsvrs439.online
 sonnktadabrayaynlrsnzs.monster
 sonnnadddetlerkr.blogspot.com
 sonnnfrsltarrkmpnyaaabsvrkredi.info
