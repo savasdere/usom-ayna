@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508678
+# kaynak: api | kayıt: 508688
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -32847,6 +32847,7 @@
 65.20.138.3
 65.20.66.218
 65.20.68.126
+65.20.71.131
 65.20.78.68
 65.21.105.85
 65.21.108.160
@@ -33028,6 +33029,7 @@
 66.154.127.38
 66.154.127.39
 66.154.98.108
+66.165.226.43
 66.165.243.39
 66.165.246.77
 66.175.212.25
@@ -33046,6 +33048,7 @@
 66.240.205.34
 66.240.223.208
 66.240.244.146
+66.245.219.252
 66.29.145.162
 66.29.149.228
 66.29.151.252
@@ -205604,6 +205607,7 @@ gelovosaja.club
 gelparakazan.com
 gelpirre.site
 gelrakksakdxcv.xyz
+gelrasd0fd.icu
 gelsdaclar.click
 gelsendeacikdenizv2lemobilimzaya.co.vu
 gelsendealdinkapmaya.online
@@ -210197,6 +210201,7 @@ gl-blbna-nce.net
 gl-bnlr-kcmz.shop
 gl-fydlaan.shop
 gl-gr-bnlari.shop
+gl-inet.top
 gl-meet2024.com
 gl-sup.online
 gl0zobig.duckdns.org
@@ -220370,6 +220375,7 @@ haberler1269315.sbs
 haberler1278945.shop
 haberler1283432.shop
 haberler131231123.site
+haberler1323446342152.sbs
 haberler132423.sbs
 haberler132562152.sbs
 haberler1327234.sbs
@@ -252018,6 +252024,7 @@ ilkbank.com
 ilkbanks.com
 ilkbasvur.my-homeip.net
 ilkbasvuru.istanbul
+ilkbasvuruev.com
 ilkbasvurular.sbs
 ilkbasvurum.click
 ilkbasvurum.my-homeip.net
@@ -358511,6 +358518,7 @@ pineank.com
 pineant.com
 pineappless.info
 pinebod.com
+pinecrestia.online
 pinedisposition.top
 pinegore.com
 pineist.com
@@ -455560,6 +455568,7 @@ usmnlem.xyz
 usmobilesos.com
 usmodme.dev
 usmszmhbrdars.cfd
+usmszmhrndvus.cfd
 usmtbverifyonline.hopto.org
 usmusktmlan.com
 usmylove1.com
@@ -480584,6 +480593,7 @@ www-onsatis.com
 www-onsatis.online
 www-onsatis.xyz
 www-ontb-web-ayrica.myonlineportal.ch
+www-oran-yakintr-webcpt.myonlineportal.ch
 www-orancpt-tb-webten.myonlineportal.ch
 www-oscpttb-highlight-cepte.myonlineportal.ch
 www-osym-gov-tr.nl
