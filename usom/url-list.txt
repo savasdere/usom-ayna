@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508717
+# kaynak: api | kayıt: 508750
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -13251,6 +13251,7 @@
 185.244.36.236
 185.244.39.105
 185.244.39.165
+185.245.107.8
 185.245.82.81
 185.246.113.163
 185.246.113.240
@@ -15304,6 +15305,7 @@
 195.62.32.138
 195.62.32.141
 195.62.53.253
+195.63.139.180
 195.66.213.132
 195.66.213.69
 195.69.140.147
@@ -46847,6 +46849,7 @@ abert-online.de
 aberzing.com
 abesdonisgemyenec.site
 abesuriosnrciesrs.duckdns.org
+abetefyro.world
 abetnaol.info
 abetokyo.ccwu.cc
 abeycarvancuniscenes.site
@@ -125170,6 +125173,7 @@ checkmarx.cx
 checkmaster.online
 checkmate-id8278.world
 checkmate.zone
+checkmybtrobot.cc
 checknchzdonlinne.ddns.net
 checknow.dyndns.info
 checkode.gq
@@ -177308,6 +177312,7 @@ enhzlhzmtbrdahrzmn.net
 eni-vip.com
 eniaebivaiebifaibef.ru
 eniaebivaiebifaibefu.info
+enibiby.live
 enidtr.duckdns.org
 enigmaloom.com
 enigmama.duckdns.org
@@ -178492,6 +178497,7 @@ enucuzusongun101.xyz
 enucuzyag.xyz
 enufus.net
 enugnfrstbrda.cfd
+enulytud.online
 enunzai1.duckdns.org
 enuv.club
 enuweveh.online
@@ -186773,6 +186779,13 @@ facebook-secure4638bu.duckdns.org
 facebook-secure9532bg.duckdns.org
 facebook-security-cdn.com
 facebook-signup-verify99999999999798.ph
+facebook-tutorial-facebook-guide.ph
+facebook-tutorial-facebook-help.ph
+facebook-tutorial-facebook-insights.ph
+facebook-tutorial-facebook-new.ph
+facebook-tutorial-facebook-partner.ph
+facebook-tutorial-facebook-update.ph
+facebook-tutorial-facebook-user.ph
 facebook-update-team-verify.ph
 facebook-update-verify-now.ph
 facebook-update.com
@@ -188641,6 +188654,7 @@ fccorp.co.za/php/db_template.php
 fccorp.co.za/php/wp-config-ini.php
 fcculogon.hopto.org
 fcdhamerica.org
+fcdnbovres.cc
 fcdtgpkkyngn.xyz
 fcdynamo-kassa.com
 fcdynamo-kassa.ru
@@ -198313,6 +198327,7 @@ fud2026.com
 fudaco.biz
 fudcheck-ace.rf.gd
 fudcitydelivers.com
+fudcomcheck.art
 fuddezmebbeb.com
 fudervzvb.com
 fudgeshop.com.au
@@ -222278,6 +222293,7 @@ hakkimizdasikayetvar.com
 hakkimvarmikontrolet.com
 hakkimvarmis.com
 hakkinayenidenuzamadangel.com
+hakkinda-goruntule.sbs
 hakkinda-olana-bakarak-dahada-ilerisini-bil.com
 hakkinda-olana-sessiz-kalan-bizlerde-degiliz.com
 hakkinda-sikayet-var-tr.ml
@@ -231170,6 +231186,7 @@ hemenotokiralama.net
 hemenotokiralama.online
 hemenotokurumsal.online
 hemenotomobilkirala.com
+hemenotomobilkirala.net
 hemenotomobilkiralama.com
 hemenotorentacar.net
 hemenotorentacar.online
@@ -289625,6 +289642,7 @@ kooperttarim.dnsalias.com
 kooperttarimd.dnsdojo.com
 koophandelregister.ddns.net
 koophandelweb.ddns.net
+koopmarket.sbs
 koopmarkett2024.com
 kooponline.vercel.app
 koopuretim.online
@@ -296715,6 +296733,7 @@ letgo.tr-satisofisi-ilanlar.com.tr
 letgo.web-islemleriniz.com
 letgoalim.net
 letgocuzdanim-guvende.online
+letgocuzdanimguvende.xyz
 letgoguvenliodeme.com
 letgoguvenliodeme.com.tr
 letgoguvenliodeme.xyz
@@ -328689,6 +328708,7 @@ newsheanmerler.com
 newshearsupporty.com
 newshemo.com
 newshemogeder.com
+newshora.com
 newsideal.gdn
 newsigen.com
 newsigorta.site
@@ -360353,6 +360373,7 @@ poligideretesede.cfd
 poligonpanel.org
 polihigidere-sederete.lol
 polihigideretesede.lat
+polihigifereterese-deretesede.lol
 polihiguduerese-yuhugudere.lol
 polihijife-redesedere.lol
 polihipoluhuguferese.club
@@ -384632,6 +384653,7 @@ s-o-n-f-i-r-s-a-t-a-1-0-1.net.tr
 s-ode.com.tr
 s-ode.net
 s-odeme.shop
+s-okarketlerin.shop
 s-on-bu-a101-firsati.gb.net
 s-onay-siparis-guvende.com
 s-onay-siparis-online.com
@@ -385056,6 +385078,7 @@ s-siparis-guvende-onay.com
 s-siparis-onay.com
 s-siparis-online-onay.com
 s-siparisler.com
+s-siparisonaylama.com
 s-sok.com.tr
 s-sozlesmen.alisverslersepet-1.sbs
 s-sozlesmen.e-islem-hizmet.com
@@ -415177,6 +415200,7 @@ sponsorluekonomi.duckdns.org
 sponsorluetkinlik.online
 sponsorluetkinlikler.online
 sponsorlufirsat.online
+sponsorlufirsatlar45244352.sbs
 sponsorlugiris-9519238123.com
 sponsorlugiris-994728532.com
 sponsorlugiris34320234.com
@@ -425924,6 +425948,7 @@ tarmkoopmarktegqgq.blogdns.com
 tarmkoopmarktete.dvrdns.org
 tarmkoopmarsdgh.blogdns.com
 tarmkoopmonlinds.blogdns.com
+tarmkoopmonlindsvukk.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
 tarmkoparmatifmarket.blogdns.com
@@ -425950,6 +425975,7 @@ tarmlkbayim.net
 tarmonlnsdfg.from-fl.com
 tarmrrpzr.net
 tarmrrpzzr.net
+tarmsk.from-oh.com
 tarmskoopmarkonl.groks-this.info
 tarmskop.neat-url.com
 tarmyonlf.blogdns.com
@@ -433504,6 +433530,7 @@ tiimp8i.duckdns.org
 tijdstempelsync.duckdns.org
 tijkjheurq.duckdns.org
 tijm.pw
+tijuguzale.company
 tijvetinert.pro
 tik.name.tr
 tika.retalonx.com
@@ -434653,6 +434680,7 @@ tlrtq3lb7mn.storage.googleapis.com
 tlrxv67cy.duckdns.org
 tlsademelerinizsleyim.net
 tlscat.net
+tlschssl22read.cc
 tlsdowwkeler.net
 tlse001hdfuwwgdgpnn.theworkpc.com
 tlsksltkslktlsktlklnm.net
@@ -444215,6 +444243,7 @@ trnewsza.com
 trnhakkindasikayetler.com
 trnhakkinizdasikayetlervar.com
 trnhakkinizdasikayetlervar.ml
+trnimkae.click
 trniofarslada411.com
 trnjobs.me
 trnkplsmda.xyz
@@ -445888,6 +445917,7 @@ ttclid.lol
 ttconf.pw
 ttcpi.ddns.net
 ttcswpvxgdeaihqqsllvmrytunvkf.ru
+ttctsslre20.cc
 ttcvgaranitisllemenum.com
 ttdemirgroupislemenu.com
 ttdenkampanyalarbasladi.site
@@ -445920,6 +445950,7 @@ ttguncelbakis.info
 ttgundem.info
 ttguoliferti.life
 tth9edui.duckdns.org
+tthcsslread21.cc
 tthizligecissistemi.com
 tths.ddns.net
 tticaretbank.com
@@ -454600,6 +454631,7 @@ upwordwave.com
 upxsystems.com
 upyl.vrojj.ru
 upynyrem.duckdns.org
+upywogojymo.world
 upzenix.com
 upziyhoxio.duckdns.org
 uq2ea23b.duckdns.org
@@ -479550,6 +479582,7 @@ www-enparayeniyil.com
 www-epttavm.com
 www-erd-gov-lk.dwnlld.info
 www-erd-gov-lk.nic-svc.net
+www-ertelecpte-wptan-dolu.myonlineportal.ch
 www-esube-acikdenizbankgiris.com
 www-esube-acikdenizbankgiris.net
 www-esube-acikdenizbankgiris.org
