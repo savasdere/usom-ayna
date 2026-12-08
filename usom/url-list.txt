@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508708
+# kaynak: api | kayıt: 508717
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -35727,6 +35727,7 @@
 7847874488744-2025.xyz
 7851254545411.sbs
 7851664.site
+78521485285.duckdns.org
 785421563.cloud
 785426151.click
 7854263515615612313152.duckdns.org
@@ -50802,6 +50803,7 @@ acikdenizzvv2denizmobil.tk
 acikdenizzzbasvuru.217-195-202-19.plesk.page
 acikdenlz.ml
 acikdenlz.tk
+acikdenlzmobilmenu.vercel.app
 acikdenmobil.co.vu
 acikdennisbizdensinizxc.org
 acikdennisbizdensinzxc.net
@@ -76619,6 +76621,7 @@ avantaj-dunyasi6.xyz
 avantaj-dunyasi9.xyz
 avantaj-gunu.top
 avantaj-istecepbasvurum.vercel.app
+avantaj-rehberi.icu
 avantaj-tr.online
 avantaj-web.guru
 avantaj-ziraatbankasi.com
@@ -208983,6 +208986,7 @@ giris.gre-tyn.online
 giris.grnti-kmpnya.online
 giris.grt-ter.online
 giris.guvenlik-btc-turk.com
+giris.hesap-bilgilendirme.workers.dev
 giris.iade-islemler.online
 giris.inkalex.store
 giris.internet-sube.com
@@ -289594,6 +289598,7 @@ kooo.gq
 koop-web.imthebestimthegod.app
 kooparatifmarketonline.unaux.com
 koopazar.com
+koopera-afmarketlnd.dynathome.net
 kooperamtfmarket.dnsalias.com
 kooperamtfmarkettd.blogdns.com
 kooperamtfmarkettde.dnsdojo.com
@@ -306423,6 +306428,7 @@ mantiak.site
 mantikayseriliapooox.duckdns.org
 mantikli.club
 mantis.quick.net.pl
+mantitarifleriburda.com
 mantle2council.xyz
 mantlehires.xyz
 mantrality.com
@@ -382659,6 +382665,7 @@ roebaba8.duckdns.org
 roebabaoyunda.click
 roebabareklamda.efeoyundaefefefe.click
 roecan.cc.dvrlists.com
+roelavsfilo.com
 roelpaketleme.site
 roentgenization.com
 roeoyunda.rabbiyessiratasoy.net
@@ -409983,6 +409990,7 @@ sok-marketcepteindirim.site
 sok-marketci.cfd
 sok-marketim.com
 sok-marketler-kampanyasi-stoklarla52052052.sbs
+sok-marketler-magazacilik.cfd
 sok-marketler.com
 sok-marketlerceptefirsat.site
 sok-martta.sbs
@@ -465446,6 +465454,7 @@ vistvib.com
 visual-translator.xyz
 visual568.xyz
 visualartsdesignhome.com
+visualaxy.com
 visualboring.top
 visualindesign.be
 visualisesynthesis.top
