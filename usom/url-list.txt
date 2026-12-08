@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508778
+# kaynak: api | kayıt: 508792
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -37512,6 +37512,7 @@
 845hg98498gh485.blogspot.com
 846135483558348.duckdns.org
 8464536433.cloud
+8465184846516.duckdns.org
 846545646546645.space
 8465465465as4d34.blogspot.com
 8465468444.cloud
@@ -60960,6 +60961,7 @@ aktuel-ndirim.online
 aktuel-nisan.info.tr
 aktuel-nisan.org.tr
 aktuel-online.com
+aktuel-sana-ozel-bim.duckdns.org
 aktuel-sayfalari.com
 aktuel-sepet.com.tr
 aktuel-sepet.net.tr
@@ -113541,6 +113543,7 @@ buhugereteyesede.lat
 buhugu-hurehugedere.lol
 buhugude-refeteresede.lol
 buhugufe-redesedere.lol
+buhugufere-deresede.lol
 buhugufiliresede.lol
 buhugufure-desedese.lol
 buhugugu-fefererede.lol
@@ -220184,6 +220187,7 @@ habercenter2.site
 habercepte.shop
 habercepte365.shop
 habercepte456.shop
+habercepte87892.top
 habercevresi.online
 haberci-kus.com
 haberci.ddns.net
@@ -259988,6 +259992,7 @@ is-bankasi.cp3db334.cp12.vandweb.com
 is-bankasi.hwalil.repl.co
 is-bankasi.online-islemle-r.com.tr
 is-bankasi.org
+is-bankasi.pro
 is-bankasi.site
 is-bankhediyebuyil.com
 is-bankhediyembenim.com
@@ -260564,8 +260569,15 @@ isbankampanyasi.com
 isbankanlkonyy.vercel.app
 isbankarabaveriyor.com
 isbankas-i.com
+isbankas.blog
+isbankas.cloud
+isbankas.club
 isbankas.com
 isbankas.com.co
+isbankas.live
+isbankas.top
+isbankas.vip
+isbankas.win
 isbankasi-2019-kampanyalari.cf
 isbankasi-250kampanyasi.tk
 isbankasi-250tlbonuslari.tk
@@ -260636,6 +260648,7 @@ isbankasi.gleeze.com
 isbankasi.in
 isbankasi.kokprojekt.com
 isbankasi.link
+isbankasi.live
 isbankasi.ml
 isbankasi.mobi
 isbankasi.mobilsubelerimizden.com
@@ -270028,6 +270041,7 @@ jabjee.com
 jacd1u.duckdns.org
 jachof.com
 jack-keys.site
+jack-wolfskinturkiye.com
 jack1122.zapto.org
 jack17.zapto.org
 jack89.zapto.org
