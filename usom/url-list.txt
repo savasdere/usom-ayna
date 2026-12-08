@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508494
+# kaynak: api | kayıt: 508531
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -30885,6 +30885,7 @@
 55098hustlenow.hopto.org
 5510010101555.duckdns.org
 551099127572.cloud
+55110766129567.cloud
 551165144.com
 551214124231231232.duckdns.org
 5512344445556667.sbs
@@ -37419,6 +37420,7 @@
 84.32.231.233
 84.32.231.241
 84.32.41.163
+84.32.70.155
 84.38.129.122
 84.38.130.226
 84.38.132.39
@@ -70358,6 +70360,7 @@ arabuluculukkamu.com
 arabuluculukmaliye.org
 arabulucumerkezi.org
 arabulucusistemi.org
+arabulucusorgu.org
 arabulucutc.net
 arabworldnews.info
 arabxmuayne.org
@@ -71626,6 +71629,7 @@ aralikayisonfirsatlar.com
 aralikayisonfirsatlar.online
 aralikayisonfirsatlar.xyz
 aralikayisoninidirimlerilim.xyz
+aralikbasvuruformubbva.top
 aralikbenimdir.com.tr
 aralikbenimle.com.tr
 aralikbnnncfirsaat.com
@@ -89132,6 +89136,7 @@ beevasyeip.bond
 beezleb0b.xyz
 beeztrend.com
 befatd8jx.ru
+befawoponeny.company
 befcheck.org
 befo21rerefuse.top
 befocuss.com
@@ -123532,6 +123537,7 @@ cepteteb-sube-online-giris.com
 cepteteb-sube.com
 cepteteb-sube.my-homeip.de
 cepteteb-sube.tc
+cepteteb-subem.my-homeip.de
 cepteteb-subesi.com
 cepteteb-tr-3yil-ozel.com
 cepteteb-tr.com
@@ -126093,6 +126099,7 @@ ciitinsss.hopto.org
 ciitzenobs9.duckdns.org
 cijqpnlqwe.duckdns.org
 cikbasvuru-agustosdenizdehayat.com
+cikcikpnlcikkkkkkkkkkkk.myonlineportal.ch
 cikdeniz-ocak-firsat.buzz
 cikdenizbankasyvvyi.217-195-202-19.plesk.page
 cikdenizv2denizbankyenimza.co.vu
@@ -137756,6 +137763,7 @@ cupersip.com
 cupfaser.site
 cupheadplay.ru
 cupiditate-dignissimos.com
+cupiditate-quae-consequuntur.top
 cupidon.zapto.org
 cupofhockey.com
 cupomgratisfood.shop
@@ -152611,6 +152619,7 @@ dijitalvarlik-ziraatbireysel.com
 dijitalvarlik-ziraatbireyselinternet.sbs
 dijitalvarlik-ziraatgiris.sbs
 dijitalvarlik-ziraatweb.com
+dijitalvarlik.online
 dijitalvarlikgiris-denizacik.com
 dijitalvarlikhizligiris-denizacik.com
 dijitalvarlikislem-denizacik.com
@@ -154808,6 +154817,7 @@ docholdersolution.com
 dochroffice.ddns.net
 docifytoday.com
 docisback.ddns.net
+dociwecubiw.world
 dock.su
 dockalarda.fun
 dockclock.pro
@@ -164000,6 +164010,7 @@ e-mobildevletgiriswebplatformaidatlargovtr.com
 e-mobildevletiadeler-girisbilgilerim.com
 e-mobile-garantibbva.com
 e-mobile-servis-sorgulama-tr.com
+e-mobile.my-homeip.de
 e-mobilesube.com
 e-mobilgiris-aidatlarhizmetimonlinegovtr.com
 e-mobilgirisaidatlargovtr.com
@@ -175166,6 +175177,7 @@ emeklilikkampanyam.com
 emeklilikpromosyonlari.com
 emeklilikpromosyonu.click
 emeklilikrehberi.sbs
+emeklilikrehberim.com
 emeklim-tebde.my-homeip.de
 emeklimaasbasvuru.com
 emeklimbasvru.net
@@ -190338,6 +190350,7 @@ file-docu.duckdns.org
 file-enter-web.com
 file-epq.pages.dev
 file-host4.com
+file-installer.cc
 file-link-all-easy.com
 file-link-all-simpleshop.com
 file-lister.bet
@@ -204663,6 +204676,7 @@ geceuygunm.com
 gecevakitleri.com
 geceyehosgeldin.com.tr
 geceyeozelfirsatlarburda.duckdns.org
+geceyildizlarirafta.duckdns.org
 geceyukleyici.ga
 gecgdsfjsgldmj.com
 gecgecisode.info
@@ -237667,6 +237681,7 @@ hizli-giris-2.tk
 hizli-giris-ak.com
 hizli-giris-aktar-cepte.online
 hizli-giris-aktar.online
+hizli-giris-basvuru-bbvva.sbs
 hizli-giris-kampanyaa.buzz
 hizli-giris-subat-basvuru.ip-ddns.com
 hizli-giris-turkeygovt.com
@@ -272972,6 +272987,7 @@ juuked.hopto.org
 juumoo.store
 juuulifemj.duckdns.org
 juuvpbel.site
+juvawai.com
 juvelino.org
 juvenileaesthetic.top
 juvenilebarracks.top
@@ -289522,6 +289538,7 @@ kopenet738.hopto.org
 kopenheimer1.app
 koper-tmafkrlndmrleri.barrel-of-knowledge.info
 koperapaf-markedkoprt.blogdns.com
+koperatf-rekldmrleri.boldlygoingnowhere.org
 koperatflndmrlerid.blogdns.net
 koperatiftarim.cloud
 koperatm-marked.blogdns.com
@@ -289568,6 +289585,7 @@ kopr-fafmarkdekav.blogdns.com
 kopr-fafmarkdevak.blogdns.com
 kopra2016.ddns.net
 kopratf-mrkat.blogdns.com
+koprdrflndmrlreklmar.dyndns-blog.com
 koprofili.cfd
 koprtf-onlinemarket.blogdns.com
 koprtfmarklndmrleri.does-it.net
@@ -290045,6 +290063,7 @@ kpqkyky39412865.ua
 kprhgsz.com
 kprocurement.com
 kprtfreklmlndirmarid.blogdns.com
+kprtfreklmlndirmeri.blogdns.com
 kps-garantibbva.ph
 kpsa20201.getenjoyment.net
 kpsbagvurduns.net
@@ -306140,6 +306159,7 @@ maneuvertempo.top
 manevimiras.com
 manfiestandroid.com
 manfor.duckdns.org
+mangaarbitrage.pics
 mangaarthoteltokyo.com
 mangala.click
 mangalium.com
@@ -314005,6 +314025,7 @@ misidapaheyyou.site
 misiraycicek.cfd
 misisyardimvakfi.com
 misitye.com
+misiwygo.online
 miskalqurashi.com
 miskotec.store
 misleadcontrive.top
@@ -316822,6 +316843,7 @@ mobile-btcturkdestek.com
 mobile-btcturkpro.com
 mobile-btcturkpro.online
 mobile-btcturkpro.xyz
+mobile-cep.my-homeip.de
 mobile-cepteb.online
 mobile-check-activity.site
 mobile-checkout.ga
@@ -328780,6 +328802,7 @@ nexo-tr.com
 nexodream.com
 nexofrost.com
 nexolarra.com
+nexonomo.com
 nexora-indirim-ayagina-geldi.com
 nexoracraft.store
 nexorae.shop
@@ -332727,6 +332750,7 @@ nulibam.com
 nuljjjnuli.org
 null.exhauest.com
 null5.top
+nulla-numquam-deserunt.top
 nullanequenihil.top
 nullbytes.duckdns.org
 nulldrein.online
@@ -347796,6 +347820,7 @@ ozgurysmkurumlari.xyz
 ozgurysmkurumu.org
 ozguryur.sipsiscrm.com
 ozgusubegarantibbvacomtr.com
+ozguven.online
 ozh5mg.duckdns.org
 ozh8pn54.duckdns.org
 ozhet.com
@@ -356148,6 +356173,7 @@ pazartesitestereindirimikampanya.xyz
 pazartesiuygun8355.com
 pazartesiyagaktuelleri.shop
 pazartesiyegelin.com.tr
+pazartesiyildizlariburda.duckdns.org
 pazartesmarketm32.com
 pazartesterekampanyasi.xyz
 pazartsndebykolrfrsaat.shop
@@ -364275,6 +364301,7 @@ promolatori.icu
 promomomentum.site
 promonals.com
 promoobasvur.com
+promookmpnya4914.online
 promoonayekrandenizde.duckdns.org
 promopulses.info
 promoreclame.nl
@@ -407161,6 +407188,7 @@ sizlereozelurunlersepettesizlerle.com.tr
 sizlereozelurunlersepettesizlerle.online
 sizlereozelurunlersepettesizlerle.xyz
 sizlereqqnbkredi.xyz
+sizlereteklif.abrdns.com
 sizlereurunler.online
 sizlereurunler.site
 sizlereurunler.space
@@ -425746,6 +425774,7 @@ tarmkopermarket.blogdns.com
 tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkoppmarkonls.blogdns.com
+tarmkoppmarkonlsite.blogdns.com
 tarmkoppmarkonlsitevik.writesthisblog.com
 tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
@@ -433239,6 +433268,7 @@ tickz.ddns.net
 ticldx.com
 tictb-webt-cept.myonlineportal.ch
 tid5nkb77919bid.icu
+tidakipyz.company
 tidalallergy.top
 tidaldeductible.top
 tidaos.com
@@ -445670,6 +445700,7 @@ ttakipislemlerinizini.shop
 ttaktaktak.duckdns.org
 ttancakosanca21.xyz
 ttansy.ddns.net
+ttaralikayindanselamlar.site
 ttareyice.jkub.com
 ttasbsj002.ddns.net
 ttaseassseae.fit
@@ -468085,6 +468116,7 @@ vye-starr.net
 vyecqruai.com
 vyeniversdss.net
 vyh7fb8.duckdns.org
+vyhejudy.online
 vyhrana.store
 vyihmefp.com
 vyjltz.top
@@ -487829,6 +487861,7 @@ xn--kampanyagunlerim-oqc.shop
 xn--kampanyakatilimiburadanyaplyorhemenodulalcleaning-vihb.net
 xn--kampanyakatlm-ebcb.online
 xn--kampanyal-frsatlar-m0cch.com.tr
+xn--kampanyalarim-cepteteb-sfm.my-homeip.de
 xn--kampanyalarkarma-opb34kda.com
 xn--kampanyalarm-c5b.com.tr
 xn--kampanyaliiisin-sok-gnleri-j0c.org.tr
@@ -488114,6 +488147,7 @@ xn--mobildenizkampanyabasvuru-1p5o.gq
 xn--mobildenizv2enflasyondestek-nw8p.ml
 xn--mobildniz-53a.com
 xn--mobildniz-g4a.com
+xn--mobile-kampanyalari-juk.my-homeip.de
 xn--mobilegiritrhaberlerigirii-l6ep.net
 xn--mobilehaberimizimdi-4wd.app
 xn--mobileimdisendehaber-82d.net
@@ -499474,6 +499508,7 @@ ykndaasncaerece543.pro
 ykndaasonacerecek5263.online
 ykndasonace45430.online
 ykndasonacerece5436.online
+ykndasonaecekkj4328.online
 ykndsonaecek4148.online
 yknoxe.xyz
 ykobovases.online
@@ -501221,6 +501256,7 @@ ytdyqonlxt.duckdns.org
 ytelg9.duckdns.org
 ytenieisdwe.xyz
 yteoad.duckdns.org
+ytevuvoz.online
 ytfzhe.homes
 ytgbw.duckdns.org
 ytgcbve7.duckdns.org
@@ -503413,6 +503449,7 @@ zarronbacafevk.icu
 zarrouki2015.ddns.net
 zartelipoluhuguere.club
 zartzukurt.click
+zarutafu.online
 zaryatoattackk3.com
 zarzesdf.duckdns.org
 zarzurtiki-raprapsada.lol
