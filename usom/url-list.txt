@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508653
+# kaynak: api | kayıt: 508678
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -6502,6 +6502,7 @@
 124-125-1-2-1.shop
 124-178-157-1-2.online
 124.122.142.142
+124.123.44.65
 124.14.219.205
 124.156.134.223
 124.156.241.24
@@ -7690,6 +7691,7 @@
 14.140.116.172
 14.157.15.181
 14.18.141.27
+14.192.3.214
 14.194.122.130
 14.217.228.14
 14.22.117.103
@@ -12297,6 +12299,7 @@
 183.82.110.178
 183.82.120.226
 183.83.172.232
+183.83.219.132
 183.90.187.65
 183.94.24.18
 1833.site
@@ -19596,6 +19599,7 @@
 216.152.151.204
 216.158.226.206
 216.158.232.43
+216.164.196.2
 216.170.126.109
 216.170.126.146
 216.173.84.198
@@ -30757,6 +30761,7 @@
 54.69.156.31
 54.69.49.189
 54.71.249.137
+54.86.87.30
 54.92.11.182
 54.93.245.249
 54010-111-1-1.cloud
@@ -32230,6 +32235,7 @@
 616666546541.cloud
 617099030.dfgqdsd.ru
 61725946190.net
+61726172615.servebeer.com
 6172626262.myftp.org
 6174805755975804.duckdns.org
 617qf08ue.duckdns.org
@@ -37312,6 +37318,7 @@
 83.252.42.112
 83.29.138.115
 83.57.185.162
+83.59.116.233
 83.69.236.128
 83.79.157.42
 83.97.20.122
@@ -46646,6 +46653,7 @@ abas1.ddns.net
 abasackone.ddns.net
 abasara.cc
 abasinnews.com
+abasosapug.pro
 abass.ir
 abasvurum-bireysel-kampanya-formu-online.ml
 abasvurum-kampanya-formu-online.ml
@@ -72624,6 +72632,7 @@ arnoldavery45763.xyz
 arnsproperties.com
 aro-ang-aol.myonlineportal.ch
 aroadcast.com
+arobinufeh.online
 aroex9o.duckdns.org
 arolasifirsatgirisim.com
 arolling.com
@@ -77708,6 +77717,7 @@ avsfilosu.com
 avsfiloturkey.net
 avsglobalkiralama.xyz
 avsgroupcarline.com
+avsgroupcarline.online
 avsgroupfilo.com
 avsgroupkirala.com
 avsgrouprentcar.com
@@ -121680,6 +121690,7 @@ cedarfallsrealtor.com
 cedarfenatlas.info
 cedarshade.site
 cedarsservicesgroup.com
+cedarvellum.info
 cedarwave.digital
 ceddesoes2001.site
 ceddindede.com.tr
@@ -147649,6 +147660,7 @@ denv33elopegirl.top
 denvc2tkgiris.cf
 denvergayses.site
 denverlan.click
+denvor.cyou
 denvzck2giris.ml
 denxzbank.net
 denxzbaxkcom.tk
@@ -178383,6 +178395,7 @@ entrancereferee.top
 entranceto.com
 entrar-caixabanknow.ddns.net
 entrar-y-confirmar.com
+entrelynk.com
 entrepreneurialbeetle.top
 entrepreneurialflush.top
 entrepreneurialfolklore.top
@@ -198905,6 +198918,7 @@ fyifckyvcm.duckdns.org
 fyiomdngco.duckdns.org
 fyjnzlkivv.duckdns.org
 fyjrgwednwwrmrt.ru
+fyketaperaf.site
 fykqx.ru
 fyledrechen.com
 fylmvtwbbovspsa.ru
@@ -327896,6 +327910,7 @@ nettsiigorta.site
 netttvcxguncelil.xyz
 nettyuklegec.sg-host.com
 nettyuklegec1.sg-host.com
+netumafysi.world
 neturk.app
 netvanta.digital
 netveozisllleemadresi.com
@@ -341025,6 +341040,7 @@ online.marketinternetsatis.com.tr
 online.odeme-sanal-101basvuru.xyz
 online.otokira.one
 online.qnbtr.com
+online.referans-infomenkul.pro
 online.sahane-online.com.tr
 online.sanal-101-aktuel-market.com
 online.sanal-101-ceptem-market.xyz
@@ -363324,6 +363340,7 @@ prizeintricate.top
 prizes-topwin.life
 prizeswinner.net
 prizevaulttoday.info
+prizewheel.space
 prizexrpbinanccetr.vercel.app
 prizexrsqqvpbinancetr.vercel.app
 prizrakov.com
@@ -378458,6 +378475,7 @@ refbntr29.vercel.app
 refdyb.com
 refec7.com
 refer.health
+referans-infomenkul.pro
 referans-infoyatirim.pro
 referansdegerlendirme.com
 referansdunyamportfoy.com
@@ -381618,6 +381636,7 @@ rikivaf163.xyz
 rikjvcqxy.com
 rikkoba1213abgeldi.site
 rikkobaabgeldi.site
+rikonara.com
 rikumoth.xyz
 rilly.snailtracebrass.com
 rilomena.online
@@ -387378,6 +387397,7 @@ sahibinden-get.guvenli-odemelerim.pro
 sahibinden-get.guvenli-siparis-onay-10.sbs
 sahibinden-get.guvenli-siparis-onay-15.sbs
 sahibinden-get.guvenli-siparis-onay-20.sbs
+sahibinden-get.guvenli-siparis-onay-35.sbs
 sahibinden-get.guvenliodeme-61.sbs
 sahibinden-get.guvenliodeme-62.sbs
 sahibinden-get.guvenliodemehizmet.online
@@ -387398,6 +387418,7 @@ sahibinden-get.ileservishzmetleri.sbs
 sahibinden-get.islem-alisveris-hizmet.com.tr
 sahibinden-get.islem-guvence-hizmet.com.tr
 sahibinden-get.islem-guvende.online
+sahibinden-get.islem-ticaret-sepet-15.sbs
 sahibinden-get.islemlerin-sepet-10.sbs
 sahibinden-get.islemlerin-sepet-15.sbs
 sahibinden-get.islemlerin-sepet-30.sbs
@@ -424533,6 +424554,7 @@ tagclick-cdn.com
 tagcodphp.com
 tagdisregard.top
 tagev.org
+taggenix.com
 tagheal.com
 taghtiran.aryadns.com
 tagindirim.site
@@ -445146,6 +445168,7 @@ trumore.online
 trumore.org
 trumoredesign.com
 trumoreodeme.com
+trumoresatis.co
 trumoresatis.com
 trumoresiparis.com
 trumoretasarla.com
@@ -449554,6 +449577,7 @@ turkvakif.org
 turkworldgroup.com
 turkxfobi.info
 turkyazil.org
+turkyazilar.online
 turkycom.info
 turkye-egov-tr-e5454bd9c-7c49.com
 turkye-gov-tr.site
@@ -474162,6 +474186,7 @@ windows-downloads-app.com
 windows-drive20.com
 windows-gaming.ddns.net
 windows-india.in
+windows-installer.pro
 windows-kernel.in
 windows-microsoft.zapto.org
 windows-msg-as.live
