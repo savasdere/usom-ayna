@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508806
+# kaynak: api | kayıt: 508816
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -127723,6 +127723,7 @@ clearanceail.top
 clearancederimod.com
 clearanceextravagance.top
 clearbarometer.top
+clearbrook.gifts
 clearcapcha.com
 clearences.xyz
 clearfocused.org
@@ -152812,6 +152813,7 @@ dijitalwebvarliklar-ziraatbireysel.com
 dijitalyapi.click
 dijitalyapi.xyz
 dijitalyasamalani.online
+dijitalyasamnotlari.online
 dijitalyatirim-acikmobildenizbank.com
 dijitalyatirimim-acikdenizbank.com
 dijitalyenidenizbasvurum.co.vu
@@ -211594,6 +211596,7 @@ goldenapplebeautyparlor.com
 goldenbantu.com
 goldenbazaar.pro
 goldenbea.com.tr
+goldenbrook.gifts
 goldencabin.vu
 goldencarfilo.com
 goldenchickrest.net
@@ -234272,6 +234275,7 @@ hgsazizallah.com
 hgsbaciyetkisi.art
 hgsbakieduragi.web.app
 hgsbakielersmc.lat
+hgsbakieyuklem.web.app
 hgsbakiiyeyukleme.com
 hgsbakiye---yukleme.com
 hgsbakiye-pttavm.ml
@@ -242547,6 +242551,7 @@ honeymoonsubsistence.top
 honeypot.egdevcenter.com
 honeypotresearchteam.duckdns.org
 honeysuckle-mousy-fernleaf.glitch.me
+honeyybrook.com
 hongkongvips.ddns.net
 hongsamlinhchi.vn
 hongsi.com
@@ -295395,6 +295400,7 @@ larkhollow.site
 larkingsnlbasi.shop
 larkmeadowpress.info
 larkofflce.com
+larkstone.website
 larmlebrity.top
 larodimas.top
 larossola.it
@@ -335524,6 +335530,7 @@ oakinterlinkeds.duckdns.org
 oaklandwaterdamage.com
 oakley-sunglasses2017.net
 oaklume.gifts
+oakmeadow.gifts
 oakmeadow.icu
 oaknhetegg.duckdns.org
 oakpelican.top
@@ -367006,6 +367013,7 @@ pttavm-h-g-s-tr.blogspot.com
 pttavm-hemen-siparis.com
 pttavm-hemenal.com
 pttavm-hemenal.xyz
+pttavm-hemenogrenin.web.app
 pttavm-hgs-com-tr.blogspot.com
 pttavm-hgs-odeme-gov-tr.blogspot.com
 pttavm-hgs-odeme-noktasi-gov-tr.blogspot.com
@@ -414287,6 +414295,7 @@ sparkparcel.com
 sparks123543.ddns.net
 sparkscrutinize.top
 sparktrail.sbs
+sparkwell.today
 sparkwind.space
 sparkwish.gifts
 sparlkking.com
@@ -508650,6 +508659,7 @@ zyrdaware.xyz
 zyreni.store
 zyrlo.top
 zyrohgs.xyz
+zyrqaventhoxilquantarium.sbs
 zysigujah.company
 zyskidqhul.duckdns.org
 zysnuy.com
