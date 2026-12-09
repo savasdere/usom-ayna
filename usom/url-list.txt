@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508840
+# kaynak: api | kayıt: 508865
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -6272,6 +6272,7 @@
 12212111455447885588952225591.duckdns.org
 122121222222221.duckdns.org
 12213212254122455122455224590.sbs
+12213212254122455122455224591.sbs
 1222222222994949388.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255991.xyz
@@ -75427,6 +75428,7 @@ atorjack.top
 atosecuref1le.ddns.net
 atotveotuzbir.surf
 atouchofsaltspring.com
+atowybepuzip.com
 atoxs2m0opsny8q8opqlu8s.ddns.net
 atoz.supply
 atp.cumamrket55.com
@@ -77740,6 +77742,7 @@ avsfilorezervasyon.net
 avsfilosu.com
 avsfiloturkey.net
 avsglobalkiralama.xyz
+avsgroupcar.com
 avsgroupcarline.com
 avsgroupcarline.online
 avsgroupfilo.com
@@ -81524,6 +81527,7 @@ balacif.com
 balakrtminaam.net
 balalaikahealth.com
 balanarr.com
+balanceaccounting.info
 balanceconmunity.com
 balancedoutlook.info
 balancedperspective.info
@@ -82955,6 +82959,7 @@ basvriadefirsatkac21hep654.com.tr
 basvrilkevim2025.online
 basvrislm.sbs
 basvrkenralari12sgarnt.duckdns.org
+basvrkmpbya5343.online
 basvrkredinal.com
 basvrkreditrgroup.com
 basvrl-istlem.icu
@@ -88265,6 +88270,7 @@ bdagecetery.top
 bdarackiralama.com
 bdarybrewery.top
 bdaxthcycy.duckdns.org
+bdbervacv.duckdns.org
 bdbgmeuckw.duckdns.org
 bdbgmz.top
 bdbtmb.top
@@ -119214,6 +119220,7 @@ careefourr.sa.com
 careefoursa.art
 career-tesla.com
 careerfinder.ro
+careergrwostep.top
 careerhypocritical.top
 careeronestop.site
 careerpredictto.space
@@ -130390,6 +130397,7 @@ com-retal.top
 com-retay.top
 com-reter.top
 com-rezervasyon.com
+com-rezervasyon.space
 com-riteg.top
 com-riten.top
 com-ritep.top
@@ -134005,6 +134013,7 @@ coronavirusuturkiye.xyz
 coroteazul.duckdns.org
 corp-hubspot.com
 corp6.site
+corpaccountbook.link
 corpandinadelgas.com.pe
 corpcaterersdayton.com
 corpco.xyz
@@ -134012,6 +134021,7 @@ corpcougar.com
 corpcougar.in
 corpfastindustries.com
 corphostedfileservices.s3.eu-north-1.amazonaws.com
+corplegalassistdoc.pro
 corpnox-technologie.fr
 corpoleve.duckdns.org
 corporaltrickle.top
@@ -157684,6 +157694,7 @@ droneharita.pro
 droneisgood.site
 dronekargo.pro
 dronerc.it
+dronesat1453al.duckdns.org
 dronetechasia.org
 dronnoovista.com
 droogggdhfhf.com
@@ -174745,6 +174756,7 @@ elmasbungalow.com
 elmasilelwshshnle.net
 elmaskermesders.xyz
 elmaslarimfas.online
+elmasrent.online
 elmasss.vercel.app
 elmasvilla.com
 elmaxvrxsisaew.net
@@ -176909,6 +176921,7 @@ energypetroltop.site
 energypipe.top
 energyplantwells.com
 energypoweroffer.com
+energyrecruitpro.pro
 energysmarttr.com
 energysolutioncom.cf
 energysolutioncom.ga
@@ -184768,6 +184781,7 @@ exczx.com
 exdepoixnxaxmxixsepetxixm.xyz
 exdjifytzboa.duckdns.org
 exe23exe.zapto.org
+execcoachdirecpro.click
 exech-microfts-net-suites.com
 execheck.quapin.online
 execode.ddns.net
@@ -208184,6 +208198,7 @@ gibgiris.com
 gibgov.com
 gibgov.site
 gibgovern.biz.id
+gibgovern.my.id
 gibgovtr.blogspot.com
 gibgovtr.com
 gibgxoviadevxtr.fun
@@ -211162,6 +211177,7 @@ gndelikcfsmrkettt.cfd
 gndelikcrafersa.cfd
 gndelikcrfsmarket.click
 gndelkcarfsmrkt.cfd
+gndembrdac.duckdns.org
 gndkjaebya.duckdns.org
 gndr.ink
 gndvpd7nm.duckdns.org
@@ -248390,6 +248406,7 @@ ibi4zgf86.duckdns.org
 ibiblemyukle.net
 ibidado1.hopto.org
 ibidgvwb3bqlapg0m.ddns.net
+ibigenymo.world
 ibiikhzjfa.org
 ibilcalleodeme.com
 ibilimselleyukle.com
@@ -296267,6 +296284,7 @@ lectuspro.biz
 ledabel.be
 ledadwasdaa.duckdns.org
 ledandrefres.com
+ledcovilco.tech
 leddeioliwelogin.webflow.io
 ledderofort.com
 leddgelidwon.webflow.io
@@ -306606,6 +306624,7 @@ maplehaven.store
 maplejoin.chelseasosa.com
 maplejournal.info
 maplenook.pro
+mapleshore.space
 maplezen.site
 mappedal.top
 mappingmorrage.top
@@ -313043,6 +313062,7 @@ microsecurx3.ddns.net
 microservice-update-s1-bucket.cc
 microservice-update-s2-bucket.cc
 microservice.zapto.org
+microservicebiz.forum
 microsfot.org
 microsfot.vip
 microsft-update.com
@@ -329196,6 +329216,7 @@ neytslouz.com
 neyvrqlhhw.duckdns.org
 nez-care.com
 nez15x2.0nty6.ru
+nezajevekyf.online
 nezamandersender.online
 nezamanyasamayabaslar.top
 nezbedbyig.duckdns.org
@@ -331763,6 +331784,7 @@ notaiiree.hopto.org
 notaire8082.duckdns.org
 notalmalisin.name.tr
 notarialvent.top
+notarycertverify.pro
 notationconstituency.top
 notawordapp.com
 notcensor.top
@@ -363530,6 +363552,7 @@ prmosyonbasvr.click
 prmosyonbasvrlar.click
 prmsnykmpnyaagrnt.info
 prmsnynkbmp412.online
+prmsnynkmpnyabasrvr6546.online
 prmsnynnbsvrrgrnttt.info
 prmsnynnbsvrrgrnttt.pro
 prmsnynnbsvrrkmnpnyaa.click
@@ -418615,6 +418638,7 @@ strappystyio.shop
 strapslaughter.top
 strataisan.com
 strataora.com
+strategeconaware.info
 strategiccapitalalliance.com
 strategicmosquito.top
 strategicoverride.top
@@ -487941,6 +487965,7 @@ xn--idaesgbrdaalgltr-pdd.app
 xn--idaeslfndeahrtr-f6c.app
 xn--idaeslgsdntygtlr-sdd.app
 xn--idaestmdfstraa-4zc.app
+xn--idariadli-5jf.org
 xn--idatilemmrkz-8mc.site
 xn--idezamsntgfibrap-odd.app
 xn--idmidigirigeldev-lddic.app
