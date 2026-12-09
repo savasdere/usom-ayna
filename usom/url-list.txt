@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508928
+# kaynak: api | kayıt: 508943
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -15509,6 +15509,7 @@
 196.251.117.179
 196.251.118.205
 196.251.121.142
+196.251.122.23
 196.251.66.201
 196.251.69.118
 196.251.69.180
@@ -44495,6 +44496,7 @@ a101haftasonuindirimleri.duckdns.org
 a101hakimda.online
 a101haktuelweb.com
 a101harca.shop
+a101harca.store
 a101harcaaharcaabitmez.shop
 a101harcaaharcaabitmezler.shop
 a101harcaharca.lovestoblog.com
@@ -128417,6 +128419,7 @@ cloudflare.news
 cloudflare.report
 cloudflare.site
 cloudflare.solutions
+cloudflare2protection.com
 cloudflareaddons.com
 cloudflarecdn.com
 cloudflareconfirm.com
@@ -172418,6 +172421,7 @@ ehasarsorgu.net
 ehayatevesigar20gb.com
 ehazine-kartaidatodemeleriniz-gov.com
 ehazine.org
+ehazineasliye.com
 ehazineceza.com
 ehazinedava.com
 ehazinedosya.com
@@ -180649,6 +180653,7 @@ eshxtbzml3.net
 eshyatbbpz.info
 esicil.net
 esicilgov.com
+esicilmaliye.com
 esicilmaliye.net
 esicilmaliye.org
 esidentialblus.top
@@ -197814,6 +197819,7 @@ frsatlarintamzamani.net
 frsatlarkaplznrzdas.com
 frsatlarkarli.duckdns.org
 frsatlarkcrmaskazan.duckdns.org
+frsatlarkmpnyabasv42942.online
 frsatlarkmpnyabsv4123.info
 frsatlarladoluyaam.site
 frsatlarlasznleyzsatnaln.com
@@ -197847,6 +197853,7 @@ frsitsdemasbrdayzs.tech
 frskqy.duckdns.org
 frsllrmskmczskkkckczc.click
 frslr0shop.shop
+frsltarkmpya3129.online
 frsltarrkmpnyadsa124.93bdvrkmnpyadpsam.online
 frsltkbzlhld.online
 frsltrkmpnyabsvr.info
@@ -241022,6 +241029,7 @@ hmbmsk.org
 hmbodemeformu.com
 hmbportal.com
 hmbrandevu.com
+hmbrandevuformu.com
 hmbre.com
 hmbrstkynd.xyz
 hmbsorgu.net
@@ -241031,6 +241039,7 @@ hmbvezne.online
 hmbveznedar.com
 hmbveznedar.online
 hmbveznedar.org
+hmbvezneformu.com
 hmcgube9.duckdns.org
 hmcybx.com
 hmczblc.duckdns.org
@@ -250252,6 +250261,7 @@ ihazinegovtrtc900.b-cdn.net
 ihazinegovtrts10.b-cdn.net
 ihazinegovtrts115.b-cdn.net
 ihazinegovtrts133.b-cdn.net
+ihazinegovtrts196.b-cdn.net
 ihazinegovtrts2.b-cdn.net
 ihazinegovtrts214.b-cdn.net
 ihazinegovtrts233.b-cdn.net
@@ -304287,6 +304297,7 @@ mail-for-guest.com
 mail-garantin.site
 mail-incc.com
 mail-islamabadpolice-gov-pk.ntc-telecommunication-safecity.workers.dev
+mail-kafkas-tr.weebly.noclick.com
 mail-king.com
 mail-kmgcom.ddns.net
 mail-lastpass.com
@@ -305093,6 +305104,7 @@ mailluggage.top
 mailmale.top
 mailmaths.top
 mailmedium.top
+mailmgm.weebly.noclick.com
 mailminimal.top
 mailmofagovmm.mofa.email
 mailmost.top
@@ -318252,6 +318264,7 @@ mobiltr-islemler.com.tr
 mobiltr-islemlerin.com.tr
 mobiltr-islemlerle.com.tr
 mobiltr-siparis.com.tr
+mobiltracikdenizbasvuru.vercel.app
 mobiltrafikveznesi.ml
 mobiltrbasvuruportali-besinciyilaozel-tr.tk
 mobiltrbn2022-tekno-2022gunlerimusterilerimizle.com
@@ -426124,6 +426137,7 @@ tarmkopmafrketonl.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
+tarmkoppmarkonlsitecuk.blogdns.com
 tarmkoppmarkonlsitevik.writesthisblog.com
 tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
@@ -480727,6 +480741,7 @@ www-maximum-iscep-giris.gq
 www-maximum-iscep-kampanya.ga
 www-maximum-iscep-katilim.ga
 www-maxsimumwebgiris.com
+www-mediacpt-veptn-tblt.myonlineportal.ch
 www-membertb-cepte-weptan.myonlineportal.ch
 www-mercedes-benz.com.tr
 www-mercedes-benz.online
