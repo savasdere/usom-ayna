@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 509030
+# kaynak: api | kayıt: 509160
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -2697,6 +2697,7 @@
 101.99.75.183
 101.99.75.197
 101.99.75.233
+101.99.76.102
 101.99.76.120
 101.99.88.113
 101.99.88.188
@@ -2715,8 +2716,10 @@
 101.99.92.128
 101.99.92.230
 101.99.92.252
+101.99.93.13
 101.99.94.109
 101.99.94.173
+101.99.94.195
 101.agustosapec.com
 101.agustosapec.tech
 101.agustosdaapec.com
@@ -3766,6 +3769,7 @@
 103.124.106.224
 103.124.106.237
 103.124.107.17
+103.124.174.18
 103.124.95.161
 103.125.162.173
 103.125.191.229
@@ -3977,7 +3981,9 @@
 103.235.74.72
 103.236.72.168
 103.236.74.213
+103.236.77.115
 103.236.77.251
+103.236.84.103
 103.237.102.191
 103.237.86.41
 103.237.92.191
@@ -5415,6 +5421,7 @@
 111.90.149.143
 111.90.150.176
 111.90.150.37
+111.90.151.47
 111.90.151.66
 111.90.158.40
 111.90.159.106
@@ -5613,6 +5620,7 @@
 113.227.237.46
 113.23.212.15
 113.238.186.70
+113.30.152.115
 113.30.189.3
 113.30.190.65
 113.30.191.17
@@ -7011,6 +7019,7 @@
 13-ocakfirsatlari.shop
 13-ocakozelfirsatlar.shop
 13.140.176.180
+13.143.132.220
 13.215.228.73
 13.230.229.15
 13.250.192.238
@@ -7259,6 +7268,7 @@
 13492.cloud
 134y8by.duckdns.org
 135-basvurulariw.dvrlists.com
+135.106.135.3
 135.125.133.246
 135.125.134.112
 135.125.147.170
@@ -7404,6 +7414,7 @@
 138.124.184.210
 138.124.60.18
 138.124.69.150
+138.16.163.207
 138.185.72.26
 138.197.139.56
 138.197.14.95
@@ -7937,6 +7948,7 @@
 142.93.170.15
 142.93.200.56
 142.93.211.141/kira1
+142.93.211.153
 142.93.211.204/bins
 142.93.212.42
 142.93.214.219
@@ -8233,6 +8245,7 @@
 144.31.139.203
 144.31.165.173
 144.31.2.161
+144.31.2.175
 144.31.2.198
 144.31.204.136
 144.31.204.145
@@ -8864,6 +8877,11 @@
 148.255.235.14
 148.64.96.100
 148.66.18.107
+148.66.7.10
+148.66.7.11
+148.66.7.12
+148.66.7.13
+148.66.7.14
 148.72.155.187
 148.72.172.53
 14817582-coinbase.com
@@ -8881,7 +8899,9 @@
 149-102-143-212.plesk.page
 149.100.158.5
 149.102.243.100
+149.104.104.12
 149.104.104.244
+149.104.104.250
 149.104.11.29
 149.104.12.64
 149.104.18.251
@@ -9199,6 +9219,7 @@
 151.243.232.123
 151.244.30.176
 151.245.104.90
+151.245.139.93
 151.253.243.219
 151.38.146.180
 151.80.142.33
@@ -9780,6 +9801,7 @@
 157.245.173.210
 157.245.193.91
 157.245.194.54
+157.245.195.150
 157.245.197.39
 157.245.243.62
 157.245.245.116
@@ -10762,6 +10784,7 @@
 169.150.197.10
 169.150.197.18
 169.197.141.206
+169.197.142.15
 169.239.128.110
 169.239.128.121
 169.239.128.137
@@ -11598,6 +11621,7 @@
 176.65.149.95
 176.65.78.202
 176.67.56.94
+176.74.221.227
 176.77.109.56
 176.78.108.235
 176.9.114.177
@@ -13743,6 +13767,7 @@
 188.119.148.75
 188.120.227.9
 188.120.246.133
+188.124.58.82
 188.124.59.120
 188.126.89.151
 188.127.224.114
@@ -17188,6 +17213,7 @@
 2.230.110.137
 2.237.57.70
 2.26.126.50
+2.26.150.166
 2.26.22.89
 2.26.50.151
 2.26.51.12
@@ -19775,6 +19801,7 @@
 217.60.242.76
 217.60.245.90
 217.60.248.193
+217.60.34.136
 217.60.76.36
 217.60.77.63
 217.61.105.126
@@ -20127,6 +20154,7 @@
 22600.xc.03nq.com
 2260altinpuan.com
 2261992.s3.amazonaws.com
+226619126422.cloud
 226sjx.duckdns.org
 227132.sa.com
 227ccf0e.rwegyhyt.com.cn
@@ -20277,6 +20305,9 @@
 23.163.0.168
 23.163.0.228
 23.164.48.21
+23.166.88.129
+23.166.88.228
+23.166.88.28
 23.180.120.140
 23.19.227.235
 23.19.58.114
@@ -23065,6 +23096,8 @@
 31.7.63.141
 31.70.96.65
 31.76.87.52
+31.77.116.194
+31.77.116.92
 31.77.195.32
 31.77.220.141
 31.77.229.35
@@ -24656,6 +24689,7 @@
 38-000-1ll1-0.duckdns.org
 38-0000-101l1.duckdns.org
 38.102.9.247
+38.107.226.234
 38.11.173.1
 38.11.173.2
 38.11.173.3
@@ -24722,6 +24756,7 @@
 38.11.221.41
 38.110.228.165
 38.110.228.57
+38.114.120.119
 38.12.90.84
 38.12.90.92
 38.127.244.14
@@ -24739,6 +24774,7 @@
 38.14.199.69
 38.14.248.122
 38.14.255.23
+38.143.66.60
 38.145.197.135
 38.146.28.132
 38.146.28.242
@@ -24805,6 +24841,7 @@
 38.247.144.15
 38.27.99.69
 38.32.68.195
+38.33.137.165
 38.38.174.152
 38.42.59.171
 38.45.122.162
@@ -24891,6 +24928,7 @@
 38.69.12.158
 38.70.253.226
 38.71.99.145
+38.75.137.171
 38.75.223.7
 38.76.167.242
 38.76.185.209
@@ -24899,6 +24937,8 @@
 38.76.199.164
 38.76.206.61
 38.79.154.87
+38.91.106.108
+38.91.107.112
 38.91.113.58
 38.91.113.59
 38.92.47.151
@@ -26792,6 +26832,7 @@
 45.128.232.15
 45.128.232.200
 45.128.232.235
+45.128.52.192
 45.128.96.121
 45.128.96.170
 45.128.96.21
@@ -27141,6 +27182,7 @@
 45.153.125.20
 45.153.125.200
 45.153.127.224
+45.153.129.86
 45.153.162.242
 45.153.184.67
 45.153.185.12
@@ -27193,6 +27235,9 @@
 45.154.12.93
 45.154.14.235
 45.154.24.57
+45.154.246.153
+45.154.246.229
+45.154.246.235
 45.154.58.190
 45.154.98.151
 45.154.98.194
@@ -27683,6 +27728,7 @@
 45.81.39.175
 45.81.39.177
 45.82.160.97
+45.82.254.78
 45.82.85.50
 45.83.122.134
 45.83.236.105
@@ -27877,6 +27923,7 @@
 45.93.20.64
 45.93.201.114
 45.93.9.133
+45.94.143.7
 45.94.31.11
 45.94.31.170
 45.94.31.176
@@ -28395,6 +28442,7 @@
 47.236.22.81
 47.236.30.141
 47.236.83.240
+47.237.103.207
 47.238.107.83
 47.238.124.68
 47.238.130.37
@@ -33241,6 +33289,8 @@
 67.217.57.240
 67.219.103.250
 67.219.107.181
+67.220.7.79
+67.220.73.34
 67.220.85.202
 67.220.95.213
 67.229.175.226
@@ -33382,8 +33432,11 @@
 68.14.82.22
 68.142.129.4
 68.15.36.211
+68.164.5.119
 68.168.123.86
 68.168.213.246
+68.168.29.21
+68.168.29.23
 68.170.165.36
 68.171.49.151
 68.178.168.171
@@ -36827,6 +36880,8 @@
 80.76.51.95
 80.77.23.48
 80.78.19.11
+80.78.22.146
+80.78.23.86
 80.78.24.30
 80.78.27.252
 80.78.28.149
@@ -38398,6 +38453,7 @@
 89.108.71.23
 89.110.88.155
 89.110.98.26
+89.111.155.59
 89.111.170.100
 89.116.52.79
 89.116.64.46
@@ -40079,6 +40135,9 @@
 92.118.39.120
 92.118.39.160
 92.118.39.3
+92.119.158.171
+92.119.158.174
+92.119.158.177
 92.119.159.25
 92.132.132.81
 92.132.135.233
@@ -40451,6 +40510,7 @@
 94.131.115.254
 94.131.117.45
 94.131.119.126
+94.131.123.37
 94.131.97.195
 94.131.99.185
 94.140.114.133
@@ -57712,6 +57772,7 @@ ajansqnbmobil.com
 ajanstakiibikgmkarayolu2023.com
 ajansvilla.com
 ajapnyakmc.com
+ajax-microsoft.com
 ajax-nl.com
 ajaxcompany.site
 ajaxpro.cloud
@@ -66662,6 +66723,7 @@ anadolugozlem.com
 anadolugroup.online
 anadoluguvenligiris.top
 anadoluhaber724.net
+anadoluhabernoktasi.news
 anadoluhayat2.net
 anadoluhikayesi.com
 anadoluisigi.com
@@ -68454,6 +68516,7 @@ anubandh.in/wp-config-ini.php
 anubbbis.xyz
 anubis00.ru
 anubis24.pw
+anubisbox.cfd
 anubisclient.net
 anubiscode.fun
 anubisdawn.com
@@ -70292,6 +70355,7 @@ arabacekilisisizlereozel.cloud
 arabacekilisisizlereozel.website
 arabacikiralamamerkezirent.com.tr
 arabacimkiralamamerkezirent.com.tr
+arabadagrantibizde.click
 arabadakanaskdwen.net
 arabadanatladi.xyz
 arabadevhizmetim.dev
@@ -73939,6 +74003,7 @@ asegurarjulio24.duckdns.org
 aseguroremcos.duckdns.org
 asehgss.com
 asekent.click
+aselaolaka.54454564534.sbs
 aselcicekcilik.com
 aselite.xyz
 aselsan-ai.sbs
@@ -74290,6 +74355,8 @@ asis-asc-awr.myonlineportal.ch
 asis.hopto.org
 asisat.2kool4u.net
 asisat.fast-page.org
+asiscontact.ru
+asisgov.ru
 asist-web.casa
 asistaminyaninda.vercel.app
 asistance-verfyttinggi.net
@@ -74649,6 +74716,7 @@ asrhd.com
 asri-as-alt-a.myonlineportal.ch
 asrin500projesi.com
 asrinorganizasyon.com/wp-includes/wp-config-ini.php
+asrinprojeleri.com
 asrinprojesi.com
 asrinprojesi.org
 asrinprojesibasvuruekrani.org
@@ -75904,6 +75972,7 @@ aurmidh.pw
 aurnelis.com
 aurnelis.pics
 auromine.bond
+auronexa.club
 auronrentacar.com
 aurora-fm.com
 aurora.arenvatica.ru
@@ -76870,6 +76939,7 @@ avecrentotokiralama.net
 avekcarfilo.com
 avela.top
 aveliwili.online
+avellaris.com
 avengebuffer.top
 avenorapp.shop
 avenorapp.site
@@ -88098,6 +88168,7 @@ bbvoyage.com
 bbvsev38.xyz
 bbvsgrnti.com.tr
 bbvvaaaa-grntiaappdestkk.xyz
+bbvvafirsatincepte78452.sbs
 bbvvavagarantiii.com
 bbvveiivgarant1firsati.com
 bbvvfirsatlar.com
@@ -109754,6 +109825,7 @@ boxingsnail.top
 boxlefty.com
 boxli.weebly.com
 boxlocell.net
+boxmanaappp.xyz
 boxmxcell.net
 boxmxmcelltlcik.net
 boxoficefish.hopto.org
@@ -110118,6 +110190,7 @@ brand-newhypocrite.top
 brand-online.eu
 brand.coinbase-com.info
 brandaoematos.com.br
+brandarix.com
 brandasticdata.com
 brandbewilder.top
 brandbuckit.ml
@@ -123678,6 +123751,7 @@ cepteteb-global.com
 cepteteb-iade.com
 cepteteb-internet.my-homeip.de
 cepteteb-internetsubem.com
+cepteteb-internit-sube.my-homeip.de
 cepteteb-kampanya.com
 cepteteb-kazan.com
 cepteteb-kazanmavakti.com
@@ -125942,7 +126016,9 @@ ci5isdqf.duckdns.org
 ci94f3.duckdns.org
 cia3mega.info
 ciaaliskampanya.ml
+ciacontact.ru
 ciaeyaw.duckdns.org
+ciagovform.ru
 ciaihrqyeglhrawwx.com
 cialiscanada-onlinerx.com
 cian.156953coinbase.com
@@ -136735,6 +136811,8 @@ csiheavrji.duckdns.org
 csijgwdmuf.com
 csint.online
 csiro.au
+csis-scrs.ru
+csiscontact.ru
 csjmvh.duckdns.org
 csjumytnng.duckdns.org
 csk-bip-lubelskie.pl
@@ -150824,6 +150902,7 @@ diabetesdomain.top
 diabeticneuropathysolution.com
 diablosharped.net
 diacocr.com
+diacontact.ru
 diad9vwy.duckdns.org
 diadaacaodegraca.com
 diadelosmuertos.events
@@ -150842,6 +150921,7 @@ diagnosisdilution.top
 diagnostic-resolver.com
 diagnosticdubai.com
 diagnostics-coinbase.com
+diagov.ru
 diagramalleviate.top
 diagramdetachment.top
 diagramfiremonkeyowwa.fun
@@ -188654,6 +188734,7 @@ fbiabasvbintrnsvbbesinvknpanylarintkb723.b-cdn.net
 fbiabavnk2-wbintrn-svbbesinv-knpanylarintfkn302.b-cdn.net
 fbiabn-svbbesinv1knpanylarinb784.b-cdn.net
 fbiawbintrnsvbbesivknpanylarintfsy266.b-cdn.net
+fbicontact.ru
 fbid1421352.com
 fbid4362412362354234.com
 fbid436272362354234.com
@@ -191586,6 +191667,8 @@ finbasmavanatarar.site
 finbuinvest.com
 fincasoroel.es/luytbjnrf
 fincasoroel.es/sdglkjvgh
+fincencontact.ru
+fincengov.ru
 finclass.courses
 finconsultlab.pro
 find-dentalimplants.com
@@ -195878,6 +195961,7 @@ foamdad.top
 foaminaugurate.top
 foamlike.com
 foammagistrate.top
+foamywhits.com
 foaningundthe.com
 foarlyrow.com
 foarpadniv.duckdns.org
@@ -212875,6 +212959,7 @@ govbrs.com
 govccd.cyou
 govcdt.cc
 govcei.cc
+govcia.ru
 govco.icu
 govcom.online
 govct.tr
@@ -212898,6 +212983,7 @@ governtrim.top
 goverru.com
 goverwell.xyz
 govest.cc
+govfbi.ru
 govger.ddns.net
 govhelp.top
 govhelpportal.com
@@ -241603,6 +241689,7 @@ hochulincheon.mypressonline.com
 hochulindcheon.mypressonline.com
 hochulindddcheon.mypressonline.com
 hochulinsfdgasdfcheon.mypressonline.com
+hochuzhit.info
 hockey-spartakclub.ru
 hockeyconservation.top
 hockeydesk.top
@@ -256702,6 +256789,7 @@ instagram-meta.duckdns.org
 instagram-meta.top
 instagram-post.tk
 instagram-removecopyright.com
+instagram-reset-team-verify.ph
 instagram-rosy-alpha.vercel.app
 instagram-secure.com
 instagram-secured-assistance.ph
@@ -266819,6 +266907,7 @@ ivorilla.cloud
 ivoryfix.top
 ivorygarden.gifts
 ivoryhotela.top
+ivorynest.digital
 ivorytwo.top
 ivosmxhwnm.duckdns.org
 ivouhpwjx.org
@@ -269957,6 +270046,7 @@ izzzmrxmdebyksehirhalkxndrmleri.net
 izzzzmmmmmr.net
 j-1o1comtr.online
 j-eeee.duckdns.org
+j-firsat.vip
 j-gelecek.vip
 j-hemntrafik.net
 j-karcahome.shop
@@ -279924,6 +280014,7 @@ kariyer.vip
 kariyera101.com
 kariyerakbank.com
 kariyerayuzbir.online
+kariyerbasvurumerkezi.online
 kariyergetir.com
 kariyergratis.com
 kariyeribb.com
@@ -296566,7 +296657,14 @@ leggelatez.lat
 legi-mi-g-r-t.myonlineportal.ch
 legimos.gt.tc
 legio.name
+legion-liberty.ru
 legion-protector.info
+legionliberty.info
+legionliberty.life
+legionlibertyform.ru
+legionlibrty.ru
+legionlliberty.ru
+legionofliberty.ru
 legioo8w.duckdns.org
 legislateconvergence.top
 legislateinsulate.top
@@ -312514,6 +312612,7 @@ mhhssrrtabga.site
 mhibhglwemp.org
 mhie8769t.duckdns.org
 mhigcb.com
+mhilehrzmnrndvu.cfd
 mhilernduhlzi.cfd
 mhilrndvuzmni.cfd
 mhisp.com
@@ -313055,6 +313154,8 @@ mi5wmtoy.duckdns.org
 mi5x138.duckdns.org
 mi5yukleme.22web.org
 mi6.operationanonrecoil.ru
+mi6contact.ru
+mi6gov.ru
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
 mi6team.tr.ht
 mia.alkhaleejpk.info
@@ -316203,6 +316304,7 @@ mobil.acikdenizv2denizbank-ibasvuru.com
 mobil.denizbank-iadeformu.com
 mobil.gettrials.com
 mobil.ilkevimprojesidanismanlik.com
+mobil.internet-sube.com
 mobil.obilet-tr.uk
 mobil.osmanlivportfoy.online
 mobil.tebligyeri.com
@@ -320593,6 +320695,7 @@ msdllopt.com
 msdmfn24nf2n4.xyz
 msdn-social.ml
 msdn-social.tk
+msdn.ajax-microsoft.com
 msdncss.com
 msdnfmdskm.net
 msdntoolkit.com
@@ -329148,6 +329251,7 @@ nexis.pro
 nexita.info
 nexivoru.com
 nexixor.com
+nexjourn.com
 nexlise.live
 nexmarto.gifts
 nexo-mobility.de
@@ -335369,6 +335473,8 @@ nzqwmhubbx.duckdns.org
 nzrocks.zapto.org
 nzrqqil8.duckdns.org
 nzs4kcoil.duckdns.org
+nzsis.ru
+nzsiscontact.ru
 nzsnnj7f.duckdns.org
 nzwsngbvlk.duckdns.org
 nzxczbchbasax1.lol
@@ -338813,6 +338919,7 @@ omoba.ddns.net
 omobilbonusolasifirsatgirisim.com
 omofk.com
 omonoqpgvy.duckdns.org
+omotycyzoj.pro
 omoye.vercel.app
 ompdrj.com
 ompe2.7u6h8.xyz
@@ -343782,6 +343889,7 @@ onlinetrbnncegiris.com
 onlinetrbnncresmi.com
 onlinetrbnngirishediyeleri.com
 onlinetrbnnrgirisi.com
+onlinetrdenizmobil.vercel.app
 onlinetrdlvttlogin.com
 onlinetrgirisbnfirsatlari.com
 onlinetrgirisbtctrk.com
@@ -358016,6 +358124,7 @@ peunionhwid.duckdns.org
 pev7d0n5.duckdns.org
 pevbymawrg.duckdns.org
 pevm5onyp.duckdns.org
+pevogyjizuhi.pro
 pevoqiyo.com
 pew.durtop.top
 pewasslare.com
@@ -359974,6 +360083,7 @@ plopoarsav.vercel.app
 plopolasff.vercel.app
 plopolaspg.vercel.app
 ploradrimnex.top
+plorida.com
 plorinnoult.com
 plortan.hopto.org
 plorvix.vu
@@ -374391,6 +374501,7 @@ qui-consequuntur.com
 quia-voluptatibus-magnam.top
 quialitsuzoxm.shop
 quiantiaj.icu
+quiboryx.com
 quibraxalize.store
 quibusdam-recusandae.com
 quicckboocks-accounting.com
@@ -377541,6 +377652,8 @@ rdirecdcu3.ddns.net
 rdirect.digital
 rdisp.my
 rdjpmr.top
+rdkofficial.ru
+rdkorpus.ru
 rdmhml.top
 rdmiftysatlariatelefonal.duckdns.org
 rdmsi.com
@@ -382141,6 +382254,7 @@ riviararwa.xyz
 rivilegecti.top
 rivindu.ddns.net
 rivluma.com
+rivonaro.club
 rivonpvypi.com
 rivoraq.vu
 rivsalty.click
@@ -383762,6 +383876,7 @@ rsfvc.kwrab.ru
 rsgdkffvsjkoavd.getcdprm.org
 rsgfwlxwjv.duckdns.org
 rsgfzid.com
+rsghdh.com
 rsh.sys-stat.download
 rshal.com
 rsiinadevuhizmetin.net
@@ -384295,6 +384410,9 @@ rustomjee-verdantvistas-thane.com
 rustretaliation.top
 rustserverhacing.ddns.net
 rustyamplification.top
+rusvocorps.ru
+rusvokcorp.ru
+rusvoscorps.ru
 rut352.duckdns.org
 ruten.observer
 rutex.com.tr
@@ -405244,12 +405362,14 @@ silencetribute.top
 silenceversatility.top
 silencoffhub.com
 silensoksa-3.xyz
+silent-courier.ru
 silent-harvester.cc
 silent-orbit.cc
 silent-pia.ddns.net
 silent3256.xyz
 silent9.zapto.org
 silentbob.anondns.net
+silentcourier.info
 silentcourier.ru
 silentderto.ddns.net
 silentember.top
@@ -405710,6 +405830,7 @@ simshans3.duckdns.org
 simsiro-nklio.dnc.su
 simsoshop.com
 simtorgo.digital
+simulapsdk.com
 simulatecoexist.top
 simulation-tutorials-bandwidth-emacs.trycloudflare.com
 simulationincur.top
@@ -408520,6 +408641,7 @@ sleno.pro
 slepimrepidrepi.site
 sleptmgir.pw
 sletfff.short.gy
+sleyokupanta.info
 slfhksfhs.click
 slfkmkcmkrmtkrmckzmntmdmsmt.xyz
 slflkckmcllzkfkmckzmm.store
@@ -411143,6 +411265,7 @@ soliforge.com
 solifusqmi.duckdns.org
 soligro.com
 soligro.com/wp-includes/pomo/db.php
+solina.soleadosrl.eu
 soliq-uz.com
 solis73.xyz
 solisdq.info
@@ -422802,6 +422925,7 @@ svndrkmnpyrliszrleykz.com
 svnkil9k.beget.tech
 svnqa.com
 svo67pe47rgty21.ddns.net
+svobodalegion.ru
 svor.marketonlinep.com
 svorbimcell1420.com
 svorbimcell1447m.com
@@ -438451,6 +438575,7 @@ tquelxq1.app
 tquhjzea.com
 tqvasaitrj.duckdns.org
 tqvndrcuxg.duckdns.org
+tqw020.com
 tqwkkheqyt.b-cdn.net
 tqwopnkifd.duckdns.org
 tqwtqodemenizewq.net
@@ -446184,6 +446309,7 @@ ttcswpvxgdeaihqqsllvmrytunvkf.ru
 ttctsslre20.cc
 ttcvgaranitisllemenum.com
 ttdemirgroupislemenu.com
+ttdengunlergeciyor.site
 ttdenkampanyalarbasladi.site
 ttdenkampanyalareylulayinda.site
 ttdqtcuaoa.duckdns.org
@@ -450124,6 +450250,7 @@ turtleforum.ddns.net
 turtleone.zapto.org
 turtlevaccinate.top
 turtlleinc.com
+turtr.org
 turtrad.top
 turtrade.cfd
 turtuskayhgsodeme.net
@@ -475558,6 +475685,7 @@ worddijitalgiris.co.vu
 worddustballprocess.com
 wordecho.top
 wordelix.com
+wordelva.com
 wordhygienic.top
 wordingailment.top
 wordingassassin.top
@@ -477346,6 +477474,7 @@ wvdybg5rh.duckdns.org
 wveeam.com
 wverdgioddeme.net
 wverimlilikvakfi.com
+wvfkiat.com
 wvgc0fr.cn
 wvi.h74b.com
 wvin.su
@@ -481314,6 +481443,7 @@ www-sahibiniden.com
 www-sahiblnden.com
 www-sahilbinden.com
 www-sahlbinden.com
+www-sametb-trnsfervb-vptn.myonlineportal.ch
 www-sanal-market-101.com
 www-sanal-market-101.online
 www-sanal-market-101.xyz
