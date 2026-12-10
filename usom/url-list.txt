@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 509160
+# kaynak: api | kayıt: 509191
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -1399,6 +1399,7 @@
 0ocxfet.cn
 0og9y6syv.duckdns.org
 0ogama.ddns.net
+0oiwbjaw.win
 0ojf3f2p.duckdns.org
 0olmvwmla.duckdns.org
 0olut8.cn
@@ -6890,6 +6891,7 @@
 129.78.110.128
 1290626590.xyz
 1290626594.xyz
+12919219919293129121.webredirect.org
 12919219919293129129.webredirect.org
 129249907.corolain.ru
 1293982149182.ddns.net
@@ -9448,6 +9450,7 @@
 154.26.190.6
 154.26.235.97
 154.36.161.109
+154.36.161.241
 154.36.167.198
 154.36.171.58
 154.36.174.32
@@ -9649,6 +9652,7 @@
 156.227.0.187
 156.233.225.159
 156.233.226.170
+156.233.235.221
 156.234.114.122
 156.234.18.61
 156.234.202.149
@@ -9673,6 +9677,7 @@
 156.238.224.82
 156.238.225.44
 156.238.227.151
+156.238.235.191
 156.238.237.103
 156.238.238.111
 156.238.245.115
@@ -9687,6 +9692,7 @@
 156.240.50.201
 156.240.52.250
 156.240.52.251
+156.240.9.93
 156.241.132.32
 156.241.134.49
 156.241.144.66
@@ -20286,6 +20292,8 @@
 23.129.64.182
 23.129.64.211
 23.130.192.132/33bi
+23.132.132.134
+23.132.132.70
 23.132.164.233
 23.132.164.54
 23.133.88.96
@@ -20301,6 +20309,7 @@
 23.146.242.131
 23.148.212.237
 23.152.40.14
+23.153.36.230
 23.162.40.187
 23.163.0.168
 23.163.0.228
@@ -24886,6 +24895,7 @@
 38.54.96.97
 38.55.131.39
 38.55.134.110
+38.55.150.245
 38.55.151.63
 38.55.193.43
 38.55.194.34
@@ -27275,6 +27285,7 @@
 45.156.87.102
 45.156.87.115
 45.156.87.130
+45.156.87.144
 45.156.87.176
 45.156.87.198
 45.156.87.213
@@ -27456,6 +27467,7 @@
 45.33.9.234
 45.35.151.130
 45.38.135.112
+45.39.198.18
 45.42.201.248
 45.43.11.201
 45.43.11.245
@@ -52575,6 +52587,7 @@ admin.gaclms.gac.gov.lr
 admin.hbwney.com
 admin.kedicik.vip
 admin.niaotong2.top
+admin.rabbitmqpro.com
 admin.rathat.live
 admin.schweis.us
 admin.tryatirimmenkul.com
@@ -207403,6 +207416,7 @@ getmiralyx.store
 getmivora.shop
 getmivora.site
 getmivora.store
+getmobaxterm.com
 getmobill.com
 getmobilodeme.com.tr
 getmoney247.ddns.net
@@ -207410,6 +207424,7 @@ getmoney3004.duckdns.org
 getmonit.site
 getmoriva.site
 getmovavi.ru
+getmremoteng.com
 getmycreditsyourlife.com
 getmyfile.click
 getmyfile.link
@@ -207639,6 +207654,7 @@ getsiparis.com
 getsistemi.myvnc.com
 getsize.shop
 getsmartpdf.com
+getsmartty.com
 getsolandis.shop
 getsolandis.site
 getsolandis.store
@@ -260868,6 +260884,7 @@ isbankasi-yeniyilcom.tk
 isbankasi.art
 isbankasi.co.uk
 isbankasi.com.tc
+isbankasi.copetract.com
 isbankasi.duckdns.org
 isbankasi.fit
 isbankasi.ga
@@ -270304,6 +270321,7 @@ jackyson.dyndns.info
 jacmkt.com
 jacobe1.xyz
 jacobfebruary.com
+jacobhealthandwellness.com
 jaconfimra.com
 jacquelineernestine.net
 jacquelinefrederica.net
@@ -289936,6 +289954,7 @@ kopekno1.xyz
 kopekuyuztedavicisi.xyz
 kopenet738.hopto.org
 kopenheimer1.app
+koper-fslreklamlar.at-band-camp.net
 koper-tmafkrlndmrleri.barrel-of-knowledge.info
 koperapaf-markedkoprt.blogdns.com
 koperatf-rekldmrleri.boldlygoingnowhere.org
@@ -289952,6 +289971,7 @@ kopermatfrklamlariiriin.blogdns.com
 kopermatfrklamlariiriind.blogdns.com
 kopermatfrklamlarriindd.dnsdojo.com
 kopernikzx.xyz
+koperrtafmarketaf-rmrked.blogdns.com
 kopertfdelndmrler.does-it.net
 kopertfdelndmrlerr.dyndns-ip.com
 kopertfdelndmrlerrdev.dyndns-office.com
@@ -300018,6 +300038,7 @@ login-ziraat.com
 login-ziraatbank-tr.com
 login-ziraatbankasi.online
 login-ziraatbankasi.website
+login.0oiwbjaw.win
 login.177954coinbase.com
 login.accoounts-google.com
 login.ackwinsm.ru
@@ -315596,6 +315617,8 @@ moba-fspin.duckdns.org
 mobailgiriz.com
 mobapptrack.com
 mobatex.ddns.net
+mobaxterm.dev
+mobaxterm.moba-tek.com
 mobbb12343234.com
 mobbilacikv2denizz.net
 mobbilbireyselbasvuruuu.com.tr
@@ -358846,6 +358869,7 @@ pilosilodol.site
 pilotbeni.com
 pilotcruise.top
 pilotgear.top
+pilotsgiyim.duckdns.org
 pilotsphere.store
 pilouyguredesa.lol
 pilozol.quest
@@ -375338,6 +375362,7 @@ rabah1627.zapto.org
 rabatcarreaux.com
 rabbit.ooguy.com
 rabbitcaught.top
+rabbitmqpro.com
 rabbiyessir.com
 rabbiyessir.net
 rabbiyessiratasoy.net
@@ -379627,6 +379652,7 @@ remoteadmintool65.zapto.org
 remoteadmintoolez.zapto.org
 remoteadmintoolrat.zapto.org
 remotecat.ddns.net
+remotedeskmanager.com
 remoteghar-47633.portmap.host
 remoteinterpretationpro.com
 remoteonlinehub.com
@@ -382631,6 +382657,7 @@ rndfnjsmkhmwypu.su
 rndhsvizdsfj.store
 rndmhrsalbrdn.cfd
 rndmrmrnsdezlere.giize.com
+rndmsadnsadbzlere.giize.com
 rndsbhrizmetburds.store
 rndsbvjhrizmrbuds.online
 rndsglk.cfd
@@ -402664,6 +402691,7 @@ shopier.tr-satisofisi-ilanlar.com.tr
 shopier.webislemlerimiz.com
 shopieralisveris.com
 shopieronline.shop
+shopifynotice1209.duckdns.org
 shopinclude.top
 shopingchina.net
 shopinger-tr.online
@@ -433886,6 +433914,7 @@ tigerhack.hopto.org
 tigerindianschool.com
 tigerkampanya.site
 tigermax.online
+tigerneon.sbs
 tigeroption.top
 tightenejection.top
 tightenempirically.top
@@ -435647,6 +435676,7 @@ to6n4m3a3dor.com
 toa.mygametoa.com
 toach.photoah.com
 toadcornswordtune.com
+toadsql.com
 toaffix.top
 toajwjax.blogspot.com
 toakira.pro
@@ -450581,6 +450611,7 @@ tuvturk-gtr.com
 tuvturk-islem-randevu.net
 tuvturk-islemleri.com
 tuvturk-k.com
+tuvturk-kd.online
 tuvturk-kio.com
 tuvturk-kla.com
 tuvturk-ks.xyz
