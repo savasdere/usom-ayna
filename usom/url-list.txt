@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 508991
+# kaynak: api | kayıt: 509004
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -7104,6 +7104,7 @@
 132-33-154-22-366.com
 132.196.198.163
 132.243.172.2
+132.243.175.158
 132.243.238.34
 132.243.25.157
 13213.523454.cc
@@ -7785,6 +7786,7 @@
 141.164.62.236
 141.164.63.253
 141.193.154.146
+141.226.236.91
 141.255.145.151
 141.255.146.100
 141.255.147.114
@@ -22698,6 +22700,7 @@
 3.16.81.254
 3.212.28.130
 3.228.54.173
+3.23.155.57
 3.236.161.7
 3.237.39.72
 3.253.42.152
@@ -24109,6 +24112,7 @@
 36.226.6.186
 36.230.4.77
 36.234.139.215
+36.255.97.185
 36.255.97.39
 36.255.97.61
 36.255.98.152
@@ -33611,6 +33615,7 @@
 69.5.169.67
 69.5.169.68
 69.51.2.106
+69.55.5.249
 69.6.220.104
 69.62.86.78
 69.64.147.10
@@ -38448,6 +38453,7 @@
 89.208.104.160
 89.208.105.255
 89.208.107.12
+89.208.29.130
 89.211.209.234
 89.213.118.63
 89.213.174.246
@@ -73149,6 +73155,7 @@ arvionlabs.shop
 arvionlabs.site
 arviscar.com.tr
 arvision.com.co
+arvisroelcar.com
 arvisto.digital
 arvixo.xyz
 arvmsg.ddns.net
@@ -77820,6 +77827,7 @@ avskocfilo.com
 avskocfilo.net
 avskockiralama.com
 avskocrental.net
+avskurumsalarac.com
 avskurumsalkirala.com
 avskurumsalotomotiv.com
 avsonline.com.tr
@@ -119822,6 +119830,7 @@ carrefozel.cfd
 carrefrsaindirim.cfd
 carrefrsaonline.cfd
 carreftoursa.store
+carrefungunlrs.duckdns.org
 carrefuorasonline.cfd
 carrefuorsa-alisveris.online
 carrefuorsa.sbs
@@ -186951,6 +186960,7 @@ facebookloginbrokeragebook.ph
 facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
+facebooklogindatabases-media.ph
 facebooklogineditordeal.ph
 facebookloginepsilon.com.ph
 facebooklogineye.com.ph
@@ -246348,6 +246358,7 @@ i-qnbfinansci.com
 i-qnbfinansparapuan.com
 i-s-bankas.blog
 i-s-bankas.live
+i-s-bankas.top
 i-s1emcepmobillsube.online
 i-s1emenugirisimcepdedigital.online
 i-saglkrnd.cfd
@@ -288762,6 +288773,7 @@ koctasindirim.cfd
 koctasonline.life
 koctass.com
 koctasss.com
+koctedariikler.com
 koctoday.com
 koctoplulugu100.online
 koctoppartners.com
@@ -439956,6 +439968,7 @@ tr-subesi-isbank.com
 tr-subesi.site
 tr-subesizvbgirisonlline.tk
 tr-suwen.shop
+tr-t0gg.com
 tr-tbmm7.com
 tr-tbmm77.com
 tr-tc-gov-online-tc-tr.org
