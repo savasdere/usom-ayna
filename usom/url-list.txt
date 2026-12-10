@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 509004
+# kaynak: api | kayıt: 509014
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -6281,6 +6281,7 @@
 12213212254122455122455224591.sbs
 12213212254122455122455224592.sbs
 12213212254122455122455224594.sbs
+12213212254122455122455224595.sbs
 1222222222994949388.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255991.xyz
@@ -11497,6 +11498,7 @@
 176.65.132.134
 176.65.132.17
 176.65.132.224
+176.65.132.240
 176.65.132.43
 176.65.132.57
 176.65.132.7
@@ -27176,6 +27178,7 @@
 45.153.34.26
 45.153.34.41
 45.153.34.54
+45.153.34.62
 45.153.34.77
 45.153.34.85
 45.154.1.144
@@ -77731,6 +77734,7 @@ avscarrent.avsonlinee.xyz
 avscarrent.genel-merkez.com.tr
 avscarrent.onlinebireysel.com.tr
 avscarrental.net
+avscarsfilo.com
 avscehwvsvanasb.org
 avscomtr.com
 avsecretarial.com
@@ -78808,6 +78812,7 @@ aysekilicpilates.byethost6.com
 aysensikl2313sm.com
 aysenurkurumu.com
 ayseypyiyr.info
+aysfilo.com
 aysk352.com
 aysmasterpro.duckdns.org
 aysn234432.com
@@ -186873,6 +186878,7 @@ facebook-old-login-page-suhaib-nadakkavils-projects.vercel.app
 facebook-password-change-media.ph
 facebook-password-recovery-change-password.ph
 facebook-password-reset-new-password-confirm.ph
+facebook-password-wizard-change.ph
 facebook-pictures.com
 facebook-problems103.ml
 facebook-secure.shop
@@ -194323,6 +194329,7 @@ firts-invest.info
 firts2level4.site
 firtzxp.com
 firusbulasmisfirus.com
+firuzecicekcilik.com
 firvolta1o1.net
 firwourz.com
 firxstlarrmm-sizxllereozll.com
@@ -211894,6 +211901,7 @@ gon-unlocker.pro
 gon1inemis1emiapptr.online
 gon1inemislemtrap.online
 gon1inemisllemtrapp.online
+goncabuket.com
 goncabutik.com.tr
 goncalo94booter.zapto.org
 goncalves.com
@@ -386551,6 +386559,7 @@ sadlink.io
 sadliu.com
 sadma.knrowz.com
 sadmsakfdmskqfdfflflfl.net
+sadmsakfdsamkfsalrrrrr.gleeze.com
 sadnessartillery.top
 sadnessdistortion.top
 sadnessmittent.top
@@ -419493,6 +419502,7 @@ sube-digitall.website
 sube-ehalkbank.com
 sube-enparamobilsube.com
 sube-enparamobilsube.ws
+sube-eyatirimci.com
 sube-fba.com
 sube-fiba.com
 sube-fibavarlikmenkul.com
