@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 509220
+# kaynak: api | kayıt: 509252
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -6771,6 +6771,7 @@
 1271143065.corolain.ru
 1271772882038.duckdns.org
 127199292020199.servehttp.com
+1272374371273777177.webredirect.org
 12724.xyz
 127253-ledger.com
 1273167823867.com
@@ -23220,6 +23221,7 @@
 316895092.corolain.ru
 3175585geldigene.com
 317pzi.duckdns.org
+317sndaaereckkmpnya.online
 317sndaaereckkmpnya.pro
 31844.cloud
 31852858529696963.baby
@@ -26680,6 +26682,7 @@
 4440333garantibank.tk
 4440444.vercel.app
 4440bang.com
+4441110441662592.cloud
 44411140002144.gleeze.com
 4441444.vercel.app
 444234234211.xyz
@@ -28608,6 +28611,8 @@
 4785963287.online
 47859632prmsynnbsvrrkmpnyyyy.online
 47859632prmsynnbsvrrkmpnyyyy.pro
+47859snfrsltarredi.online
+4785anndbsvrkrdprmsyn.online
 47876.cloud
 47890170169.online
 478965211403989.online
@@ -30638,6 +30643,7 @@
 52555556465.cloud
 52555564654.cloud
 5255556546.cloud
+5258232snfrstlarkmpnya.online
 52595362443918756.com
 525zf0bll.duckdns.org
 526145648965153189.online
@@ -35130,6 +35136,7 @@
 7477768455.cloud
 747779847122.cloud
 74782378285.cloud
+748596sonfrstlarmkn.online
 74955a38f93e6b15265178c47d766e0e.xyz
 74998.site
 749frs.duckdns.org
@@ -40466,6 +40473,7 @@
 93939039.com
 93999564654.cloud
 93alar9w.duckdns.org
+93bdvrkmnpyadpsam.online
 93bqoy.ddns.net
 93c1ee20.gueijhdnsh.cloud
 93deity.consentesto.ru
@@ -61060,6 +61068,7 @@ aktuel-familia.org.tr
 aktuel-firsat-bu-hafta-yilbasi.net
 aktuel-firsat-sene-basi.shop
 aktuel-firsat.com
+aktuel-firsatlar-bim.duckdns.org
 aktuel-firsatlar.com.tr
 aktuel-firsatlar.name.tr
 aktuel-firsatlar.site
@@ -72787,6 +72796,7 @@ arneslot.world
 arnitorolgieetoneshutki.com
 arnoldavery45763.xyz
 arnsproperties.com
+arnvdumhrnvu.cfd
 aro-ang-aol.myonlineportal.ch
 aroadcast.com
 arobinufeh.online
@@ -111886,6 +111896,7 @@ bsvrprmsynnnkmpnyaaa.live
 bsvrprmsynnnkmpnyaaa.pro
 bsvrpromsynnkampanya.info
 bsvrpromsynnkampanya.pro
+bsvrprsmytn218.pro
 bsvrqrpgsm.bogaccicekcilik.com.tr
 bsvrrburadnnn.art
 bsvrrfrstlarrmerkziiprmsynn.art
@@ -175439,6 +175450,7 @@ emekli-promosyonlari.cloud
 emekli-teb-pro.my-homeip.de
 emekli-tebde.my-homeip.de
 emekli.my-homeip.de
+emekli.teb.com.se
 emeklibasvurum.com
 emeklibilgi.cfd
 emeklibilgilendirme.cfd
@@ -175897,6 +175909,7 @@ emlakkatilimbanking.com
 emlakkatilimdan.net
 emlakkonut-damlakent.com
 emlakkonut-finans.com
+emlakkonut-toki.com
 emlakkonut.click
 emlakkonut.online
 emlakkonut.org
@@ -180032,6 +180045,7 @@ erdxmexdrecmhearvxodx.net
 erdxmexdremerdxm.net
 ere-n-balcipendik.blogspot.com
 ereastaralargnrler.com
+erecekksonnakpnya132.online
 erechtites.com
 erectauctioneer.top
 erectconceited.top
@@ -186886,6 +186900,9 @@ facebook--signupzzzzzzzzzzzzzhu.ph
 facebook--signupzzzzzzzzzzzzzzzdz.ph
 facebook--signupzzzzzzzzzzzzzzzyu.ph
 facebook--update-available.ph
+facebook-aok-apparel-bankersssssss.ph
+facebook-aok-apparel-bankersssssssssss.ph
+facebook-aok-apparel-billingsssssss.ph
 facebook-bakim.ph
 facebook-book-delete.ph
 facebook-change-password.com
@@ -217160,6 +217177,7 @@ gunumtasit.net
 gunumuz-hgsptt.com
 gunun-firsati.com
 gunun-firsatlari-bim-aktuel.duckdns.org
+gunun-firsatlari-bim-aktuel.webredirect.org
 gunun-firsatlari-market-bim.duckdns.org
 gunun-firsatlari.store
 gunun-firsatlari.website
@@ -228007,6 +228025,7 @@ haydoori1998.zapto.org
 haydrmconnection.duckdns.org
 haygospel.top
 hayhgsz.com
+hayhyahsnbnsn.duckdns.org
 hayiralisveris.com
 hayirdestekfonu.com
 hayirdirins.xyz
@@ -262103,6 +262122,7 @@ isisjaofnsormwo.cfd
 isisleribakanligi.com
 isislove.zapto.org
 isisosirisx0cg.duckdns.org
+isit-trust.cloud
 isitanbulbasvurbull.webredirect.org
 isitanbulkartbasvurrr.org
 isitcrowdstrike.com
@@ -286011,6 +286031,7 @@ kisfirsatlari.com.tr
 kisfirsatlari.xyz
 kisfirsatlari101.online
 kisfirsatlaricebinizdeyuzbir.duckdns.org
+kisfrstlariikmpya.kmpnyysncerek534.online
 kisgunlerinde.cfd
 kisgunlerindeyiz.cfd
 kisharzoni.ir/ticket_pdf/esp/jxxp1ai5ump_4jl99a-12961913
@@ -287951,6 +287972,7 @@ kmpnyyprmsynnbsvrrr214859.pro
 kmpnyysbsvrrprmsynn.info
 kmpnyysbsvrrprmsynn.live
 kmpnyysbsvrrprmsynn.pro
+kmpnyysncerek534.online
 kmpnyyssbsvrrrsnfrstlarrr.info
 kmpnyyssbsvrrrsnfrstlarrr.pro
 kmpnyyvbsvrrprmsynnnn.info
@@ -363829,6 +363851,7 @@ prmmskmpnyaabsvrrr.art
 prmmskmpnyaabsvrrr.info
 prmmskmpnyaabsvrrr.live
 prmmskmpnyaabsvrrr.pro
+prmoonokmpny231523.online
 prmooobsvrrr.online
 prmoookmpnyaaabsvrrr.art
 prmoookmpnyaaabsvrrr.info
@@ -365573,6 +365596,7 @@ prsmbfrstlrbykkmpn.shop
 prsmhhvrghhvhz.net
 prsmhztahhvhz.net
 prsmymknpn14543.online
+prsmynbsvrrkm.prmsynnkmpny143.online
 prsmynkmnpya219.online
 prsmynkmpnynktsi.info
 prsmynkmpnynktsi.live
@@ -411662,6 +411686,7 @@ son3saatkardesimbenimkosgel.blogspot.com
 son45k35k32s.blogspot.com
 son4fazdestek.com
 sona101detailing.com
+sonaaericekkyakind141.online
 sonadogrukazandiranyerimiz.cfd
 sonafoundation.org.pk//db-config-ini.php
 sonafoundation.org.pk//db_template.php
@@ -411724,6 +411749,7 @@ sonbaharkampanyasinakatilankazaniyor.com
 sonbaharkapindafirsatlarikacirma.com.tr
 sonbaharkmpysigldi.shop
 sonbaharsadecebahaneymis.sbs
+sonbahrdakasmfrsi.online
 sonbahrdakrcaa.cfd
 sonbahrfirsatlarii.com
 sonbahrnkrcasi.com
@@ -412453,6 +412479,7 @@ sonkmpanyalartukenyr101.shop
 sonkmpanyalartukenyrr1o1.xyz
 sonkmpnyalartukenyr1o1.shop
 sonkmpnyasbdrs4252.info
+sonkmpnyasbdrs4252.pro
 sonkmpnyasf101.com
 sonkmpnylar1o1burd.xyz
 sonkonutbasvurulari.cloud
@@ -412491,12 +412518,14 @@ sonmtvodeme.online
 sonnbsvrrprmsynnnkmpnyaaa.art
 sonnbsvrrprmsynnnkmpnyaaa.click
 sonnbsvrrprmsynnnkmpnyaaa.live
+sonnerecekkmpnya92142.online
 sonnerecekkmpnya92142.pro
 sonneteck.com
 sonneteck.com/wp-content/plugins/yith-woocommerce-wishlist/plugin-fw/licence/templates/panel/activation/activation.php
 sonnfrlstarrbasvrrkredi85479.info
 sonnfrlstarrbasvrrkredi85479.pro
 sonnfrstlararkmpyabsvr103921.pro
+sonnfrstlarkmpnya215.pro
 sonnfrstlarrkmpnyaabasvrrr103421.online
 sonnfrstlarrkmpnyaabasvrrr103421.pro
 sonnfrstlsrrrkmpnyaabsvrr.art
@@ -432570,6 +432599,7 @@ tgewtkyeccaplbx.cn
 tgewyj.cfd
 tgfautomotive.kecifang.net
 tgfjswb.com
+tgg-t10.com
 tggfdvtl-fdvt.com
 tghehelinesgs.duckdns.org
 tghgskarayolgcsbko.duckdns.org
@@ -476464,6 +476494,7 @@ wrenchautobiography.top
 wrenchmaster.xyz
 wrenchreconciliation.top
 wrenchsolitude.top
+wrenledgerco.com
 wrenspire.org
 wrenthu.xyz
 wrerdxdzqf.duckdns.org
@@ -480511,6 +480542,7 @@ www-hgsodemepttavm--org.blogspot.com
 www-hgsodemepttavm-org.blogspot.com
 www-hgspttavm-comtr-c.net
 www-hidetb-launcher-cepte.myonlineportal.ch
+www-hizatb-l0gin-weptn.myonlineportal.ch
 www-hizmet-halkbank-tr.com
 www-hizmettb-sozcepte-ayrica.myonlineportal.ch
 www-hlptb-cepte-ayrica.myonlineportal.ch
