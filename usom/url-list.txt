@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511112
+# kaynak: api | kayıt: 511137
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -20466,6 +20466,7 @@
 2131.hopto.org
 21312312.xyz
 213123190.cloud
+213123212.click
 213123afmasfmas.com
 213132.ddns.net
 21315457376764.site
@@ -79624,6 +79625,7 @@ avskiralama.org
 avskiralama.rent
 avskiralama724.com
 avskiralamaa.com.tr
+avskiralamaarac.com
 avskiralamacarfirma.net
 avskiralamafilo.com
 avskiralamafilo.online
@@ -109962,6 +109964,8 @@ bog1hav1ged3-1jtn.workers.dev
 bog5151.zapto.org
 bogaccicekcilik.com.tr
 bogaz-esintisi.shop
+bogaz-yatirim-tr.online
+bogazyatirim.live
 bogdanandreescu.fit//wp-config-ini.php
 bogerando.ru
 bogin.hopto.org
@@ -185435,6 +185439,7 @@ everythingfort.top
 everythingtake.hopto.org
 everywherekfcu.ddns.net
 everywhereyacht.top
+evesact.giize.com
 evet-dedik-iletisimaktar-hizmetleri.sbs
 evetabi.click
 evetandascumhurbaskanligi.net
@@ -210171,6 +210176,7 @@ gibgovern.biz.id
 gibgovern.my.id
 gibgovre.web.id
 gibgovren.biz.id
+gibgovren.my.id
 gibgovtr.blogspot.com
 gibgovtr.com
 gibgxoviadevxtr.fun
@@ -232615,6 +232621,7 @@ hemenanindasendeal.site
 hemenanlikkayit.xyz
 hemenapaortal.lol
 hemenappr2.is-best.net
+hemenarabakirala.com.tr
 hemenarabakiralama.com
 hemenarabakiralama.net
 hemenarabakm.com
@@ -242990,6 +242997,7 @@ hmbveznedar.com
 hmbveznedar.online
 hmbveznedar.org
 hmbvezneformu.com
+hmbveznerandevu.com
 hmcgube9.duckdns.org
 hmcybx.com
 hmczblc.duckdns.org
@@ -275655,6 +275663,7 @@ k0bibasvurularim.click
 k0bibilgilendirme.cfd
 k0bibilgilendirme.click
 k0bibilgilendirmeleri.com
+k0bibilgilendirmeleri.sbs
 k0bibilgilendirmesi.com
 k0bidestegi.com
 k0bidestegim.cfd
@@ -275671,6 +275680,7 @@ k0bihizmetl.click
 k0bihizmetler.click
 k0bihizmetleri.com
 k0bimerkezi.click
+k0bimerkezi.sbs
 k0bimerkezl.click
 k0biprojel.com
 k0biprojeleri.com
@@ -292025,6 +292035,7 @@ kosgebdestek.online
 kosgebdestekbasvuru.com
 kosgebdestekhizmetleri.com
 kosgebdestekk.click
+kosgebdestekleri.cfd
 kosgebform.click
 kosgebform.duckdns.org
 kosgebformu.click
@@ -292044,6 +292055,7 @@ kosgebhizmetleri.com
 kosgebhizmetleri.online
 kosgebiskur.com
 kosgebkredibasvur.com
+kosgebkredibilgileri.sbs
 kosgebkredidestegi.com
 kosgebkredidestek.com
 kosgebkrediformu.com
@@ -301195,6 +301207,7 @@ lndiriimeglidici.shop
 lndirim-cepte-flrsatlar-sizinle.duckdns.org
 lndirim-ekimayi.com
 lndirim-firsatlar-sizinle.com
+lndirim-firsatlari-kapinda.opik.net
 lndirim-geldi.com.tr
 lndirim-marketbilgi.com
 lndirimayieylultt.com
@@ -360951,6 +360964,7 @@ piramityatirimonline.com
 pirana-tech.com
 piranhayetkilibayi.site
 piranhtech.online
+piranlarrent.online
 piranlteaclh.online
 piranltech.com
 piranltech.online
@@ -409361,6 +409375,7 @@ sizinicin5000tlhediyemiz.com
 sizinicinbufirsatkacmazhemenkatl.tech
 sizinicinbunlar.com.tr
 sizinicinbunlar.xyz
+sizinicinburadayiz.opik.net
 sizinicinburadayiz1.sbs
 sizinicinburadayiz2.sbs
 sizinicinburadayiz2021subemizgiris.com
@@ -428238,6 +428253,7 @@ tarmkoopmarktegdev.blogdns.com
 tarmkoopmarkteggciki.blogdns.com
 tarmkoopmarktegqg.blogdns.com
 tarmkoopmarktegqgq.blogdns.com
+tarmkoopmarktegqgqolayn.blogdns.com
 tarmkoopmarktete.dvrdns.org
 tarmkoopmarsdgh.blogdns.com
 tarmkoopmonlinds.blogdns.com
@@ -428261,6 +428277,7 @@ tarmkopsddg.is-lost.org
 tarmkopsddgg.dontexist.com
 tarmkopsdf.from-co.net
 tarmkopsdfg.dvrdns.org
+tarmkopsdsanaldaonlyn.is-certified.com
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
 tarmkpmarkonlinsgg.dyndns-pics.com
@@ -428415,6 +428432,7 @@ taspbu.com
 taspbuislmler.pro
 taspectra.com
 taspinara101cuma.com
+tasrsadsad.flashhub.net
 tassa.work
 tassxdwxw.click
 tastan.av.tr
@@ -431415,6 +431433,8 @@ tefa16.ddns.net
 tefas.fonlab2023.workers.dev
 tefas.trade
 tefasglobal.com
+tefaskurumsalportfoy.com
+tefaskurumsalyatirim.com
 tefasplatfrom.com
 tefasportfoyyonetimi.com
 tefasportfoyyonetimtr.com
@@ -442726,6 +442746,9 @@ tradliceza.org
 tradlimahkeme.org
 tradliye.com
 tradliye.org
+tradliyeceza.org
+tradliyekurum.org
+tradliyesorgu.org
 tradnin.com
 tradnloan.top
 tradomind.com
@@ -445001,6 +445024,7 @@ trendyol.s-sepetim.com.tr
 trendyol.satinalimlarin.online
 trendyol.sepet-mobil.online
 trendyol.services
+trendyol.servis-islemleri-guvende-22.sbs
 trendyol.servsjethizmet.online
 trendyol.sizin-sepette.com.tr
 trendyol.space
@@ -449027,6 +449051,7 @@ turk-telekom-numara-tasima.com
 turk-telekom-ttnet-aboneligi-fiber-evde.business.site
 turk-telekom.biz
 turk-telekom.tk
+turk-tog.com
 turk-tpao.com
 turk-tradebox.site
 turk.googlai.net
