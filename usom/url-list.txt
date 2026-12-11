@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 509388
+# kaynak: api | kayıt: 509412
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -4497,6 +4497,7 @@
 104.250.191.110
 104.250.48.192
 104.250.58.192
+104.251.180.214
 104.251.214.46
 104.27.178.176
 104.27.179.176
@@ -6296,6 +6297,7 @@
 12213212254122455122455224594.sbs
 12213212254122455122455224595.sbs
 12213212254122455122455224596.sbs
+12213212254122455122455224597.sbs
 1222222222994949388.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255991.xyz
@@ -7228,6 +7230,7 @@
 134.209.120.58/bins
 134.209.183.3
 134.209.188.116
+134.209.196.5
 134.209.2.99/bins
 134.209.205.88
 134.209.210.174
@@ -9982,6 +9985,7 @@
 159.223.208.47
 159.223.226.149
 159.223.238.0
+159.223.33.120
 159.223.45.59
 159.223.5.148
 159.223.92.200
@@ -10012,6 +10016,7 @@
 159.65.31.84
 159.65.83.240/bins
 159.65.88.10
+159.65.90.60
 159.69.126.211
 159.69.16.177
 159.69.20.131
@@ -11900,6 +11905,7 @@
 178.54.238.73
 178.62.123.25
 178.62.196.61
+178.62.196.82
 178.62.198.23
 178.62.222.242
 178.62.227.13/wrgjwrgjwrg246356356356
@@ -18951,6 +18957,7 @@
 209.250.239.152/vakif
 209.250.244.179
 209.38.17.211
+209.38.20.199
 209.38.236.200
 209.38.59.247
 209.38.59.248
@@ -19281,6 +19288,7 @@
 211.143.198.208
 211.149.133.79
 211.159.219.162
+211.167.38.218
 211.171.233.126
 211.171.233.129
 211.174.179.30
@@ -24555,6 +24563,7 @@
 37.221.66.174
 37.221.66.27
 37.221.67.30
+37.221.92.163
 37.221.92.204
 37.221.93.101
 37.221.93.42
@@ -24952,6 +24961,7 @@
 38.60.224.25
 38.60.227.104
 38.60.227.172
+38.60.233.19
 38.60.245.37
 38.60.252.110
 38.60.252.66
@@ -31358,6 +31368,7 @@
 58.64.209.83
 58.65.201.45
 58.69.38.83
+58.8.178.205
 581123719.site
 581325.wang
 581518759128421421.space
@@ -32765,6 +32776,7 @@
 64.227.146.243
 64.227.15.252
 64.227.150.86
+64.227.158.5
 64.227.30.114
 64.227.41.39
 64.227.48.212
@@ -36970,6 +36982,7 @@
 80.96.109.229
 80.96.109.241
 80.97.124.170
+80.97.160.146
 80.97.160.31
 80001.me
 8000n.uqin.ru
@@ -40171,6 +40184,7 @@
 92.118.170.216
 92.118.188.78
 92.118.189.164
+92.118.204.235
 92.118.230.233
 92.118.36.199
 92.118.36.210
@@ -40235,6 +40249,7 @@
 92.38.170.6
 92.38.176.252
 92.38.178.246
+92.38.178.53
 92.38.186.110
 92.42.44.183
 92.5.66.49
@@ -73175,6 +73190,7 @@ artlimp.top
 artlino.gifts
 artmagric.ddns.net
 artmbounded.lat
+artncamhrndvu.cfd
 artneytyokhazbabasendegelburda.click
 artoaslfasfoela.biz
 artonisbueucrtic.top
@@ -152251,6 +152267,7 @@ dijitaldenizmobilbank.org
 dijitaldenizmobilkredi.com
 dijitaldenizmobilkredim.co.vu
 dijitaldenizmobilyatirim.com
+dijitaldenizmobll.vercel.app
 dijitaldenizonlinegiris.co.vu
 dijitaldenizsubesizmobilgirisimiz.co.vu
 dijitaldenizv2finansalmobil.com
@@ -299588,6 +299605,7 @@ lnktab.net
 lnktanra.net
 lnktans.net
 lnlapuswuvqrbxvyh.net
+lnlatknamtans.net
 lnlenktaknans.net
 lnloggen-app.online
 lnltaknas.net
@@ -304676,6 +304694,7 @@ mail-transport-protection.cc
 mail-updatemembershipung3nct.duckdns.org
 mail-updateservice.info
 mail-validation.info
+mail-verify-center.com
 mail-webserver.info
 mail-work2apps-xllz2mall-manaqement.com
 mail-yapikredi.com
@@ -322734,6 +322753,7 @@ muayeneistiyasyonu.blogspot.com
 muayenekapindayiz.net
 muayenekayit.com
 muayeneliaracim.net
+muayenemarac.lol
 muayenemservisi.online
 muayenemtck.com
 muayenenyaninda.com
@@ -325751,6 +325771,7 @@ naassenes.com
 naazlisubesindyzz.duckdns.org
 nab-aus-now.com
 nab.apply-now-online-digital.com
+nab.mail-verify-center.com
 nabandxnsnamsn.org
 nabbank-verification.com
 nabbealss.top
@@ -388056,6 +388077,7 @@ sahibinden-get.mobilservis-1.sbs
 sahibinden-get.mobilservis-15.com
 sahibinden-get.mobilservis-25.sbs
 sahibinden-get.mobilservis-26.sbs
+sahibinden-get.mobilservis-39.sbs
 sahibinden-get.mobilservis-84.sbs
 sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
@@ -426520,6 +426542,7 @@ tarmkoopmarksonlinea.cechire.com
 tarmkoopmarksonlineqq.dyndns.tv
 tarmkoopmarkteg.blogdns.com
 tarmkoopmarktegdev.blogdns.com
+tarmkoopmarkteggciki.blogdns.com
 tarmkoopmarktegqg.blogdns.com
 tarmkoopmarktegqgq.blogdns.com
 tarmkoopmarktete.dvrdns.org
@@ -437074,6 +437097,7 @@ tokilerinizegelin.blogspot.com
 tokilerisbasvuru.blogspot.com
 tokilerleshuzkyy.com
 tokilermord.org
+tokilermuracatlar.com
 tokilibasvurularim.net
 tokilife.cfd
 tokilkev-imbasvuru.com
