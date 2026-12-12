@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511241
+# kaynak: api | kayıt: 511254
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -72629,6 +72629,7 @@ aracinimuaynetdostumxlksaflx.net
 aracinimuaynetmxelsxmf.net
 aracinimxaynextmlsn.net
 aracininislemi.app
+aracinisechemen.com
 aracinisecvekirala.shop
 aracinisecyola.com
 aracinisigortala.net
@@ -79641,6 +79642,7 @@ avskiralama.org
 avskiralama.rent
 avskiralama724.com
 avskiralamaa.com.tr
+avskiralamaaraba.com
 avskiralamaarac.com
 avskiralamacarfirma.net
 avskiralamafilo.com
@@ -127916,6 +127918,7 @@ cicekhizmetleri.xyz
 cicekkapinda.info
 cicekkapinda.net
 cicekkcilikdiyariist.com
+cicekkenti.com
 cicekkeyfi.online
 cicekksepeti.com.tr
 cicekkutusu.vip
@@ -153749,6 +153752,7 @@ dijital-vakif-online-mobil.ml
 dijital-vakif.tech
 dijital-vakifanindaonay.com
 dijital-vakifkampanyasi.online
+dijital-varlik.online
 dijital-vkf-dijitalhayat.xyz
 dijital-vkf.com
 dijital-vkfbank.tk
@@ -210208,6 +210212,7 @@ gibgov.site
 gibgovern.biz.id
 gibgovern.my.id
 gibgovre.web.id
+gibgovrem.biz.id
 gibgovren.biz.id
 gibgovren.my.id
 gibgovtr.blogspot.com
@@ -213621,6 +213626,7 @@ goldajans.iceiy.com
 goldapple.156953coinbase.com
 goldass.fundeble.com
 goldauth.ddns.net
+goldavscar.com
 goldberg6.xyz
 goldblueapp.shop
 goldbutik.xyz
@@ -254360,6 +254366,7 @@ ilkevimlerimiztoki.org
 ilkevimlerimtokiler.app
 ilkevimlerimtokiler.org
 ilkevimlerimzctokim.org
+ilkevimmuracat.com
 ilkevimnet.com
 ilkevimproje.com
 ilkevimprojeleri.org
@@ -301352,6 +301359,7 @@ lnkralnsalmrasm.net
 lnksltmacepstr.strangled.net
 lnksp7vp.duckdns.org
 lnktab.net
+lnktaknsam.net
 lnktanra.net
 lnktans.net
 lnlapuswuvqrbxvyh.net
@@ -345884,6 +345892,7 @@ onlineupdate.duckdns.org
 onlineupsolaid00391039.duckdns.org
 onlineurun.com.tr
 onlineurunlerdeindirim.com.tr
+onlineurunlerim.blog
 onlineurunlerim.com.tr
 onlineurunlerimizi.com
 onlineurunsepeti.com.tr
@@ -435910,6 +435919,7 @@ tiendatresort.com.vn/klfhsyys
 tienes.ru
 tierapoonline.com
 tierbirgizlar.lol
+tierbirgizlar.sbs
 tieringservice.com
 tierracapital.co
 tierradom.com
@@ -487298,6 +487308,7 @@ xdpqrmmeqr.duckdns.org
 xdprogamer5.ddns.net
 xdqzpbcgrvkj.ru
 xdrive.store
+xdrivemagaza.com
 xdrivetr.com
 xdrmc.wxwdrxmlerx.xyz
 xdrmlrms.com.tr
@@ -494600,6 +494611,7 @@ yapan3de.click
 yaparsinizancaloglog.sbs
 yapasistan-onaybasvuru.vercel.app
 yapayppyapay-yapwwaf.shop
+yapayzekaanaliz.duckdns.org
 yapayzekailegezegentasimaprojesi.xyz
 yapayzekaileverianaliziyonetimrehberi.xyz
 yapayzekaveakilliekonomistratejisi.xyz
@@ -502903,6 +502915,7 @@ yolcuarackiralama.com.tr
 yolcuarackiralama.space
 yolcuarackiralayin.com
 yolcubest.blogspot.com
+yolcufilobayi.com
 yolcufilokirala.site
 yolcufilokiralama.site
 yolcufilom.com
