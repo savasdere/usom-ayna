@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511301
+# kaynak: api | kayıt: 511313
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -3694,6 +3694,7 @@
 102n38872gf327i29837.icu
 103-252-91-241.plesk.page
 103.1.224.58
+103.1.226.190
 103.101.178.203
 103.101.178.205
 103.101.178.206
@@ -20312,6 +20313,8 @@
 212.83.141.42
 212.83.190.143
 212.86.115.52
+212.87.194.246
+212.87.194.247
 212.87.204.103
 212.87.204.83
 212.87.212.115
@@ -75482,6 +75485,7 @@ asdfasdfa.ddns.net
 asdfasdfa.ml
 asdfasdfadsfasdfa.store
 asdfasdfasd.net
+asdfasdfasdfasdfasd.store
 asdfasdfasdfkickassdfassdfasdfsfd.com
 asdfasdfcsf.cc.dvrlists.com
 asdfasdfhasjdas.net
@@ -76468,6 +76472,7 @@ asrhd.com
 asri-as-alt-a.myonlineportal.ch
 asrin500projesi.com
 asrinorganizasyon.com/wp-includes/wp-config-ini.php
+asrinproje.com
 asrinprojeleri.com
 asrinprojesi.com
 asrinprojesi.org
@@ -192567,6 +192572,7 @@ filedporer4online.com
 filedrive.online
 filedwnld.top
 fileetnmilka.com
+fileexpress724market.rest
 filefactory.online
 filefastdata.com
 filegunsnubizhhizmet.giize.com
@@ -192601,6 +192607,7 @@ filemrktm.click
 filenav.net
 fileneopolo.online
 fileoceanhammer.sbs
+fileonline365market.shop
 fileonlinemagaza.b-cdn.net
 filepartallfunclub.com
 fileparteveryfun24.com
@@ -265648,6 +265655,7 @@ istanbulcard.net
 istanbulcardbakiye.org
 istanbulcardbakiyem.net
 istanbulcardx.net
+istanbulcicekci.net
 istanbulcihangir3d.xyz
 istanbulcokoolaya.xyz
 istanbulcokoolayd.xyz
@@ -287901,6 +287909,7 @@ kisfirsatlari.com.tr
 kisfirsatlari.xyz
 kisfirsatlari101.online
 kisfirsatlaricebinizdeyuzbir.duckdns.org
+kisfirsatlaricebinizdeyuzbir.xyz
 kisfrstlariikmpya.kmpnyysncerek534.online
 kisgunlerinde.cfd
 kisgunlerindeyiz.cfd
@@ -328211,6 +328220,7 @@ nasisiolcafak.info
 nasistemeafk.sc.ug
 nasivci.net
 nasiya.misecure.com
+nasiyani2212.duckdns.org
 nasjkdsa.net
 nasjxsuat.com.tr
 nask-pl.com
@@ -397505,6 +397515,7 @@ secimsorgu.online
 secitweb.com
 seciureonline.hopto.org
 seckinbutik.fun
+seckincicek.com
 seckinyardim.xyz
 seckinyardimm.xyz
 secknabisican.cfd
@@ -510678,6 +510689,7 @@ zubbydabby.duckdns.org
 zubeydehanimvakfi.com
 zubiechiso.duckdns.org
 zublin-sg.com
+zuccaciyekarca.store
 zuckkyrabi198-60433.portmap.io
 zucts.com
 zucutu.com
