@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511326
+# kaynak: api | kayıt: 511331
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -6961,6 +6961,7 @@
 1270323322.corolain.ru
 1270972488.corolain.ru
 1271143065.corolain.ru
+12712712712728821.duckdns.org
 1271772882038.duckdns.org
 127199292020199.servehttp.com
 1272374371273777177.webredirect.org
@@ -7090,6 +7091,7 @@
 1290626590.xyz
 1290626594.xyz
 12912929299292121212.webredirect.org
+1291919199191912.webredirect.org
 12919219919293129121.webredirect.org
 12919219919293129129.webredirect.org
 129249907.corolain.ru
@@ -142360,6 +142362,7 @@ datapush.shop
 dataqore.bond
 datario.digital
 datarioks.com
+dataroid.auth-service.info
 datasaharefile.ddns.net
 datasahrefile.ddns.net
 datasatinal.com.tr
@@ -294305,6 +294308,7 @@ ksaicynm.com
 ksajnahqa.com
 ksakjdkf.com.tr
 ksalink-mobil-tr.duckdns.org
+ksalnkcrfsagnlerim.cfd
 ksalotmrlk4.duckdns.org
 ksamtarihi.com
 ksaremdfngl.net
@@ -434629,6 +434633,7 @@ tgewyj.cfd
 tgfautomotive.kecifang.net
 tgfjswb.com
 tgg-t10.com
+tgg-t10x.com
 tggfdvtl-fdvt.com
 tghehelinesgs.duckdns.org
 tghgskarayolgcsbko.duckdns.org
