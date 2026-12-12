@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511177
+# kaynak: api | kayıt: 511231
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -6455,6 +6455,7 @@
 12213212254122455122455224595.sbs
 12213212254122455122455224596.sbs
 12213212254122455122455224597.sbs
+12213212254122455122455224598.sbs
 1222222222994949388.webredirect.org
 1222233122455666512255990.xyz
 1222233122455666512255991.xyz
@@ -6942,6 +6943,7 @@
 1263096933.corolain.ru
 1263217070.corolain.ru
 1263907385.corolain.ru
+1264341236234.sbs
 12652323.com
 1265708353.corolain.ru
 126607096.corolain.ru
@@ -7086,6 +7088,7 @@
 129.78.110.128
 1290626590.xyz
 1290626594.xyz
+12912929299292121212.webredirect.org
 12919219919293129121.webredirect.org
 12919219919293129129.webredirect.org
 129249907.corolain.ru
@@ -36746,6 +36749,7 @@
 7477768455.cloud
 747779847122.cloud
 74782378285.cloud
+748596prsmynnbsvr.info
 748596sonfrstlarmkn.online
 74955a38f93e6b15265178c47d766e0e.xyz
 74998.site
@@ -73633,6 +73637,7 @@ aralikkampyanlari.shop
 aralikkapida-firsatlargeldi.shop
 aralikkapida.com.tr
 aralikkapimda-online.shop
+aralikkayikmpnya43.pro
 aralikksonfirsatlar.com
 aralikksonfirsatlar.online
 aralikkta-bu-firsat-kacmazzz.com.tr
@@ -78536,6 +78541,7 @@ avantajkapida.click
 avantajkapinda.click
 avantajkapinda.info
 avantajkapinda.store
+avantajkaplda.com
 avantajkkapinda.click
 avantajlagelen1.xyz
 avantajlagelen5.xyz
@@ -87017,6 +87023,7 @@ basvurular1654345213.com
 basvurular1m.com
 basvurular235242324.sbs
 basvurular273413.sbs
+basvurular3457213.sbs
 basvurularacikbasvurrr.lat
 basvurularacikdenizv2denizbank.co.vu
 basvurularacikdenizv2denizbank.com
@@ -94242,6 +94249,7 @@ bilgilendirme-tr.online
 bilgilendirme-trxx.xyz
 bilgilendirmeamaclikurulansitemizdir.eth3.me
 bilgilendirmearayuzu.abrdns.com
+bilgilendirmebasvurus3124234.sbs
 bilgilendirmehizmetdijitalvakif.com
 bilgilendirmehizmetleri.xyz
 bilgilendirmelerimiz.abrdns.com
@@ -125045,6 +125053,7 @@ cepte-yapikredi-tr.cf
 cepte.ak-hizlikredi.com
 cepte.basvuruhizli-onay.xyz
 cepte.ceptesokzamanlari.top
+cepte.e-subemiz.com
 cepte.kredi-duragi.com
 cepte.qnb-basvuruburada.com
 cepte.qnb-basvurufirsati.com
@@ -138397,6 +138406,7 @@ crystal-mindlab.online
 crystal-pathshift.sbs
 crystalbally44210.duckdns.org
 crystalboycott.top
+crystalbrook.online
 crystalbrow.com
 crystalbyte.store
 crystaldisk24.ru
@@ -153452,6 +153462,7 @@ dijital-bireyselbasvurularim.sbs
 dijital-bireyselbasvurulariniz.sbs
 dijital-bireyselziraatweb.com
 dijital-birlik.org
+dijital-borsa.online
 dijital-coinim.online
 dijital-denizbank.com
 dijital-denizlili.tk
@@ -153858,6 +153869,7 @@ dijitalbasvuruonaylslemim.shop
 dijitalbasvuruweb-ziraat.com
 dijitalbayii2.shop
 dijitalbbva.com
+dijitalbbvaagirsim46523.top
 dijitalbilgi-giris.sbs
 dijitalbilgi-giriskampanya.sbs
 dijitalbilgi-girisnetkampanya.sbs
@@ -166965,6 +166977,7 @@ e-subem-deniz.com
 e-subem-online-yilbasi-akbank.cf
 e-subem-yapiikredi.com
 e-subem-yapikredii.com
+e-subemiz.com
 e-subemizdehizmet.org
 e-subemizpandemidestekgiris.com
 e-subemvakif.ml
@@ -175958,6 +175971,7 @@ ekstra-kampanya.xyz
 ekstra-karaca.net.tr
 ekstra-katalog.shop
 ekstra-limit.online
+ekstra-lndirim-firsatlari-kapinda.com
 ekstra-nisanfirsat.online
 ekstra-ozel-firsat.org
 ekstra-ozel-firsatlar.xyz
@@ -189850,6 +189864,7 @@ fast-havale.com
 fast-ilan.com
 fast-ilanlar.com
 fast-islem-merkezi.com
+fast-market.cfd
 fast-mob.com
 fast-notify.com
 fast-page.shop
@@ -197244,6 +197259,7 @@ flrsatahapazargunlerindealir.store
 flrsatahasendekatmaherkeskos.store
 flrsatalarimhemendasali.shop
 flrsatalarimhemendasengel.shop
+flrsataralikta.com
 flrsatbakin.com
 flrsatbayramgunlerindeherkesle.store
 flrsatbenisikaetmeolumsenkimswa.world
@@ -211027,6 +211043,7 @@ giris.dnz-ack.online
 giris.drc-tsl.online
 giris.e-devlet-turkiyegiris-kapisi.com
 giris.e-onlinebirim.com
+giris.e-subemiz.com
 giris.edevlet.109-207-172-103.plesk.page
 giris.edevlet.45-138-27-40.plesk.page
 giris.edvlt.tk
@@ -232640,7 +232657,9 @@ hemenanlikkayit.xyz
 hemenapaortal.lol
 hemenappr2.is-best.net
 hemenarabakirala.com.tr
+hemenarabakirala.net.tr
 hemenarabakiralama.com
+hemenarabakiralama.com.tr
 hemenarabakiralama.net
 hemenarabakm.com
 hemenarabanburada.net
@@ -232651,6 +232670,7 @@ hemenaracinikirala.com.tr
 hemenaracinikirala.xyz
 hemenarackirala-yolcu360.com
 hemenarackirala.net
+hemenarackirala.net.tr
 hemenarackirala.online
 hemenarackirala360dan.online
 hemenarackiralama.com
@@ -233163,6 +233183,7 @@ hemenkilometresorgum.sa.com
 hemenkiraladim360.net
 hemenkiralafilo.com
 hemenkiralagarenta.com
+hemenkiralama.com.tr
 hemenkiralarim.com
 hemenkiralarim.online
 hemenkiralarim.xyz
@@ -240244,10 +240265,12 @@ hizlianindaalisveris.com.tr
 hizlianindaalisveris.online
 hizlianindaalisveris.xyz
 hizlianlikserilkampanyalarimburada.xyz
+hizliarabakirala.com.tr
 hizliarabakirala.net
 hizliarabakirala.site
 hizliarabakirala.tk
 hizliarabakiralama.com
+hizliarabakiralama.com.tr
 hizliarabakiralama.net
 hizliarabakiralama.site
 hizliarabalarkirala.com.tr
@@ -240263,6 +240286,7 @@ hizliaracinikirala.com
 hizliaracinikiralama.com
 hizliaracinikiralamak.com
 hizliarackirala.cloud
+hizliarackirala.com.tr
 hizliarackirala.net
 hizliarackirala.nl
 hizliarackiralama.bar
@@ -241298,6 +241322,7 @@ hizlikredimerkezi.com.tr
 hizliksasdfontorcun.net
 hizlikullan.app
 hizlikullanicigirisi.click
+hizlikurumsalfilo.com
 hizlilar.gay
 hizlilar.name.tr
 hizlilargibiler.shop
@@ -241465,6 +241490,7 @@ hizliotomatikgecislerhgsgecisle.blogspot.com
 hizliotomatikgecislersizlerle.blogspot.com
 hizliotomatkgeciscilik.net
 hizliotomobilimizyerlivemilli.net
+hizliotomobilkiralama.com
 hizliotomotivfilo.com
 hizliotomotivkirala.net
 hizliotomotivkiralama.net
@@ -289711,6 +289737,8 @@ kmpnyaprmsynnnncklss.live
 kmpnyaprmsynnnncklss.pro
 kmpnyapromosyonmrkzzz.art
 kmpnyapromosyonmrkzzz.info
+kmpnyaprsmynnbsvr534.info
+kmpnyaprsmynnbsvr534.online
 kmpnyaprsmynnktsii.info
 kmpnyasdias1c.cfd
 kmpnyasizlerle.blogspot.com
@@ -293310,6 +293338,7 @@ kredihaberleri.site
 kredihaberleri.store
 kredihazirlimitsorgulamahizmeti.net
 kredihesaplamaakbank.blogspot.com
+kredihesaplamaaraci.click
 kredihesaplamagaranti.blogspot.com
 kredihesaplamahalkbank.blogspot.com
 kredihesaplamaisbankasi.blogspot.com
@@ -306058,6 +306087,7 @@ magazam.shop
 magazama1o1.com
 magazambenim.short.gy
 magazamda-ilanim.com
+magazammonline.org
 magazampasajturkcell.store
 magazamsanal.store
 magazamtrmobiletisim.duckdns.org
@@ -316179,6 +316209,7 @@ mintgrove.cfd
 minthor.com
 mintmecha.com
 mintora.gifts
+mintorae.com
 mintoria.cfd
 mintoryx.com
 mintsranch.com
@@ -322572,6 +322603,7 @@ msagsdgv.art
 msagzxbwqrsq.net
 msahibinden.com
 msahibinden.com.tr
+msaksapakmsla-samksaapsas.sbs
 msalvinicontractors.com
 msanchez.com.au
 msantencere.lat
@@ -341084,6 +341116,15 @@ onaylanir-onaylanir.com
 onaylanmis-ilan.com.tr
 onaylanmis-ilanlar.com.tr
 onaylanmis-ilanlarim.com.tr
+onaylarbasvurular.cfd
+onaylarbasvurular.click
+onaylarbasvurular.cyou
+onaylarbasvurular.homes
+onaylarbasvurular.lat
+onaylarbasvurular.lol
+onaylarbasvurular.online
+onaylarbasvurular.rest
+onaylarbasvurular.sbs
 onaylarbasvurular.xyz
 onaylarialalinddenizzden.duckdns.org
 onaylarim.com.tr
@@ -348707,6 +348748,7 @@ otokockurumsaltr.com
 otokockutahya.com
 otokoclakirala.com
 otokoclakiralama.com
+otokocmerkez.com
 otokoconline.com.tr
 otokoconline.net
 otokoconline.net.tr
@@ -383443,6 +383485,7 @@ rex2017.hopto.org
 rex2018.hopto.org
 rex2020.hopto.org
 rexafajay.axfree.com
+rexalix.com
 rexcarfilo.com
 rexfbn.duckdns.org
 rexj.ru
@@ -384739,6 +384782,7 @@ rnuayjqlufvdols.cn
 rnvcxisksfnr.com
 rnvdbrhsdmburds.store
 rnvduilbasldimh.cfd
+rnvduvlriskhznda.cfd
 rnvdvm-rmzan.blogspot.com
 rnvjxzxsrewl.com
 rnvtkxwslqpe.sa.com
@@ -389354,6 +389398,7 @@ sahanelirimibirakinaliyimkacairmadan.com
 sahaneonline.com.tr
 sahanepersbmcell.com
 sahaneyeniliklergeldi.com
+sahaninyi-ldizlari.ph
 sahanlerinsahanesikacmazsinalirisin.com
 sahanneindirimleri.com
 sahaportali.net
@@ -389817,6 +389862,8 @@ sahibinden-get.mobilservis-1.sbs
 sahibinden-get.mobilservis-15.com
 sahibinden-get.mobilservis-25.sbs
 sahibinden-get.mobilservis-26.sbs
+sahibinden-get.mobilservis-36.sbs
+sahibinden-get.mobilservis-37.sbs
 sahibinden-get.mobilservis-39.sbs
 sahibinden-get.mobilservis-84.sbs
 sahibinden-get.mobilservis-92.sbs
@@ -393751,6 +393798,7 @@ sahiblnden-paramgvnde.com
 sahiblnden-parenguvende.online
 sahiblnden.com.tr
 sahiblndendestek.com
+sahiblndendestekparamguvende.com
 sahiblndenguvende.com
 sahiblndenkaskodestek.com
 sahibnden-get-satin-al.shop
@@ -393941,6 +393989,7 @@ sahribinden-odeme.com
 sahribindenget-online.com
 sahribindenn.com
 sahrr21.zapto.org
+sahsaninyildizlari.ph
 sahsibilgilendirme.com
 sahtediploma.com
 sahtediploma24.com
@@ -399629,6 +399678,7 @@ selekokeskaa.serveblog.net
 selektrkuurnu.shop
 selemane.net
 selemekeherfer.online
+selencicek.com
 selenden.xyz
 seleneletrrtk.site
 selenikaome.com
@@ -400128,6 +400178,7 @@ sendebundanyararlanhizmetedevlet.com
 sendebunlardanhepkazandin.com
 sendebunubilirsen.cfd
 sendeburadabizekatilirsin.com
+sendeburadabizimlle.com
 sendeburadagrantiniall.net
 sendeburadahepkalbizle.com
 sendeburadakal.net
@@ -413903,6 +413954,7 @@ sonfirsatlarkacmaz.sbs
 sonfirsatlarkcmazindirimlerle.com
 sonfirsatlarkcmazonline.com
 sonfirsatlarkmpnyaaa1200.info
+sonfirsatlarkmpnyaaa1200.pro
 sonfirsatlarsimd1burda23.com
 sonfirsatlarsizinlekacinilmazgunler.com.tr
 sonfirsatlarsizinlekacinilmazgunler.online
@@ -414001,6 +414053,7 @@ sonfrstlar.shop
 sonfrstlarburda1o1tukenyr.shop
 sonfrstlarburdatukenyr1o1.shop
 sonfrstlarkapindaburda1o1.shop
+sonfrstlarkmpbya421.info
 sonfrstlarkmpny418.online
 sonfrstlarrkmpnyaabasvrr478596.info
 sonfrstlarrkmpnyaabasvrr478596.pro
@@ -480597,6 +480650,7 @@ www-akbankyenilenensubemiz2021.com
 www-akparti-iade-hemenbasvur.com
 www-akparti-iade-hemenbasvuru.com
 www-akparti-kartiadesi.com
+www-aktifweb-cptb-weptan5.myonlineportal.ch
 www-aktiveetkatilgiris-tr.com
 www-aktue-a-101-tr.online
 www-aktue-a-101-tr.xyz
