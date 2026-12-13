@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: ayna:sgb-blocklist+flerabt | kayıt: 511340
+# kaynak: api | kayıt: 511366
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -5573,6 +5573,7 @@
 111111111111111.online
 111111111111111111.loseyourip.com
 111111111111111332.webredirect.org
+11111111111111221111111.webredirect.org
 111111111111rr-wq-ge-e-e-e-eerqewq-eqw-eqweqwsda.sbs
 111111111111uu11.xyz
 111111125.sbs
@@ -45594,6 +45595,7 @@ a101.alisveris-sepetinde-10.sbs
 a101.alisverisinkapinda.com.tr
 a101.alma.sa.com
 a101.aralikayinaozelfirsatlar.online
+a101.aralikayinineniyilerisiyiz.com
 a101.aralikfirsati.online
 a101.aralikfirsatlari.com
 a101.axlxzsvr-waary.xyz
@@ -47986,12 +47988,12 @@ a81agkjw.duckdns.org
 a820bll04.duckdns.org
 a83129c4843d6e88.info
 a839291774949-s9492828.online
+a83f:8110:0:0:30b9:b403:0:0
 a83f:8110:2000:5000:7200:6f00:7600:6900
 a83f:8110:4300:7200:7900:7000:7400:6f00
 a83f:8110:8dd6:ffff:3073:9b62:8dd6:ffff
-a83f:8110::30b9:b403:0:0
 a83f:8110:d19b:48ff:d09a:47ff:d09a:47ff
-a83f:8110:fb7f:0:d50a::
+a83f:8110:fb7f:0:d50a:0:0:0
 a83j9.inzoe.ru
 a89y32r-2380r.duckdns.org
 a89yk4.duckdns.org
@@ -79556,6 +79558,7 @@ avsarackiralamafilo.com
 avsarackiralamahizmet.com.tr
 avsarackiralamahizmet.xyz
 avsaraclarkirala.xyz
+avsaracmerkezi.com
 avsararabakirala.online
 avsarbkirala.xyz
 avsarbkiralama.xyz
@@ -94268,6 +94271,7 @@ bilgilendirme-tr.online
 bilgilendirme-trxx.xyz
 bilgilendirmeamaclikurulansitemizdir.eth3.me
 bilgilendirmearayuzu.abrdns.com
+bilgilendirmebasvurus12343123.com
 bilgilendirmebasvurus3124234.sbs
 bilgilendirmebasvurus323423.com
 bilgilendirmehizmetdijitalvakif.com
@@ -158471,6 +158475,7 @@ doseoul.com/bbs/data/hnc/update.php
 dosepatient.top
 doserebuilda.top
 dosewifea.top
+dosfilo.com
 dosfsfftzd.duckdns.org
 doshorake.com
 dosign.it.com
@@ -166738,6 +166743,7 @@ e-sahibinden.ilan-detay109.com
 e-sahibinden.ile-sepet-islemleri.info.tr
 e-sahibinden.ile-sepetten-islem.com
 e-sahibinden.online-odemelerim.sa.com
+e-sahibindenn.ile-sepet-islemleri.org.tr
 e-sanalhizmetler-yapikredi.com
 e-sanalhizmetler-yapikredi.org
 e-sanalp-ttmarket.com
@@ -188886,6 +188892,7 @@ facebooklogin-news.ph
 facebooklogin-pets.ph
 facebooklogin-za-zone.ph
 facebooklogin21.blogspot.com
+facebooklogin33bank.com.ph
 facebookloginaccess-tr.com.ph
 facebookloginadmin.blogspot.com
 facebookloginalpha.com.ph
@@ -188894,6 +188901,7 @@ facebookloginanimal.com.ph
 facebookloginapparel.com.ph
 facebookloginapponline.com.ph
 facebookloginapponline.ph
+facebookloginassistantphsssssss.com.ph
 facebookloginassistantphssssssss.com.ph
 facebookloginassistantphsssssssss.com.ph
 facebookloginassistantphssssssssss.com.ph
@@ -188919,11 +188927,13 @@ facebookloginconfirm-au.com.ph
 facebooklogindaily.com.ph
 facebooklogindatabases-login.ph
 facebooklogindatabases-media.ph
+facebooklogineditorbiz.ph
 facebooklogineditordeal.ph
 facebookloginentrada.com.ph
 facebookloginentrance.com.ph
 facebookloginentrancepage.com.ph
 facebookloginepsilon.com.ph
+facebookloginextrapage.com.ph
 facebooklogineye.com.ph
 facebookloginf.com.ph
 facebookloginfairbandfactory.org.ph
@@ -188952,6 +188962,7 @@ facebookloginfinance-rich.ph
 facebookloginfinanceforum.com.ph
 facebookloginfinancehelp.com.ph
 facebookloginfitnesspage.com.ph
+facebookloginflight.com.ph
 facebookloginfloristonline.com.ph
 facebookloginfranchise.com.ph
 facebookloginfriends-anime.com.ph
@@ -188959,6 +188970,7 @@ facebookloginfriends-art.com.ph
 facebookloginhelp-denmark.com.ph
 facebookloginideas-help.ph
 facebookloginideas-resourceguidebook.ph
+facebookloginideas-secure.com.ph
 facebookloginlabd.com.ph
 facebookloginlabe.com.ph
 facebookloginlabe.net.ph
@@ -188979,6 +188991,7 @@ facebookloginleads.com.ph
 facebookloginmysteryk.com.ph
 facebookloginnuzen.ph
 facebookloginonlinelegal.com.ph
+facebookloginonlineuser.com.ph
 facebookloginonlinezvr.com.ph
 facebookloginpage-interior.com.ph
 facebookloginparty.com.ph
@@ -189000,6 +189013,7 @@ facebookloginstellar.net.ph
 facebookloginstream.org.ph
 facebookloginstreamline.com.ph
 facebookloginstrends.net.ph
+facebookloginteam.com.ph
 facebookloginuser-confirm.ph
 facebookloginuser-updateinfo.ph
 facebookloginuser.com.ph
@@ -220653,6 +220667,7 @@ guvenodemeyap.com
 guvenodemeyaps.com
 guvenoto.xyz
 guvenotoydkpr.netlify.app
+guvenotoyedekparca.online
 guvenparamsahibinden.com
 guvenparamsahibindencom.com
 guvenpazari.net
@@ -241555,6 +241570,8 @@ hizliotorezervasyon.online
 hizliotoserviscilikmerkezleri.net
 hizliotoservisciliktebizlerle.blogspot.com
 hizliotoservisdegecis.blogspot.com
+hizliotoyedekparca.online
+hizliotoyedekparca.site
 hizliotoyolhgsyuklecorp.ga
 hizlioyun.cc.dvrlists.com
 hizlipaketler.cf
@@ -253802,6 +253819,7 @@ ile-sepet-islemleri.com.tr
 ile-sepet-islemleri.info.tr
 ile-sepet-islemleri.net
 ile-sepet-islemleri.net.tr
+ile-sepet-islemleri.org.tr
 ile-sepete-islemler.com.tr
 ile-sepetim.com.tr
 ile-sepetiniz.com.tr
@@ -290826,6 +290844,7 @@ kocs.top
 kocsigortam.com
 kocsigortla.net
 kocsistema.info
+koctas-lndirim-kampanyasi.opik.net
 koctas-torkun.com
 koctas.cyou
 koctas.icu
@@ -301925,6 +301944,7 @@ login-facebook-com.ml
 login-facebook-extra-data.ph
 login-facebook-facebook.blogspot.com
 login-facebook-login-data-secure.ph
+login-facebook-login-extra-data.ph
 login-facebook-login-extra-secure.ph
 login-facebook-login-secure.ph
 login-grupwhatsapp18xnxx.duckdns.org
@@ -329982,6 +330002,7 @@ neteller-garantibbva.ph
 netepadtee.com
 netf-lix2024.duckdns.org
 netf-lixusrd.help
+netfacebookloginassistantphsssssssss.com.ph
 netfaturaode.com
 netfaturaodeme.club
 netfaturaservis.com
@@ -348782,6 +348803,7 @@ otokocarackirala.net
 otokocarackirala.net.tr
 otokocarackirala.org
 otokocarackiralama.com
+otokocavis.com
 otokocaviskiralama.net
 otokocavs.org
 otokocavskiralama.com
@@ -353087,6 +353109,7 @@ paparaapp.com
 paparaapps.com
 paparaappssite.com
 paparabilgi.com
+paparaborsa.com
 paparacard.ml
 paparacashback.com.tr
 paparacekilis.com
@@ -392850,6 +392873,7 @@ sahibindenget.ga
 sahibindenget.guvenleodetr.com
 sahibindenget.guvenlialisverisiniz.com.tr
 sahibindenget.ilan-siparishzmetleri.sbs
+sahibindenget.ilanislemleri.com
 sahibindenget.ilanlar-m.com.pl
 sahibindenget.ilanlar.com.pl
 sahibindenget.ilanlarimiz.com.pl
@@ -445348,6 +445372,7 @@ trendyolicloud.com
 trendyolidn.org
 trendyolidn.vip
 trendyolilesiparis.com
+trendyolinc.com
 trendyolindirim.xyz
 trendyolj.com
 trendyolk.com
@@ -455578,6 +455603,7 @@ ulasamazsin.site
 ulasamazsin.space
 ulasamazsiniz.cfd
 ulasas.xyz
+ulasfilo.online
 ulasimimizmirim.net
 ulasimkartbilgi.xyz
 ulasimkarthediye.pro
