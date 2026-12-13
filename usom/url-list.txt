@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511380
+# kaynak: api | kayıt: 511397
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -5863,6 +5863,7 @@
 1152-698-785-985.site
 1152353721.corolain.ru
 115526875e47.com
+115535235.sbs
 115615161ll11451l1.duckdns.org
 11564694841326598450.duckdns.org
 115776615-884492032168661957.preview.editmysite.com
@@ -79182,6 +79183,7 @@ aviskiram.online
 aviskiramm.online
 aviskiraoto.online
 aviskoc.com
+aviskocrentacar.com
 aviskocturkiye.com
 aviskurumsal.com
 aviskurumsal.net
@@ -79272,6 +79274,7 @@ avisotokoc.com
 avisotokoc.net
 avisotokocfilo.com
 avisotokoconline.com
+avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
 avisotolistesi.site
@@ -153906,6 +153909,7 @@ dijitalbayii2.shop
 dijitalbbva.com
 dijitalbbvaagiiriisincepte36422.top
 dijitalbbvaagirsim46523.top
+dijitalbbvvaa3251.top
 dijitalbbvvaagirisincepte2531.top
 dijitalbilgi-giris.sbs
 dijitalbilgi-giriskampanya.sbs
@@ -163129,6 +163133,7 @@ e-devlet-kredisorgu.com
 e-devlet-kurumgovtr.com
 e-devlet-lslem-merkezim.com
 e-devlet-maliyebakanligigovtr.com
+e-devlet-merkez-raporu.xyz
 e-devlet-merkeziade.com
 e-devlet-merkezim.com
 e-devlet-mobil-giris.com
@@ -177280,6 +177285,7 @@ emeklikampanyasi.site
 emeklikredibasvuru.tk
 emeklilere-cepteteb-com.my-homeip.de
 emeklilere-promosyon.cloud
+emeklilerefirsatlar.com
 emeklilerenakitdenizden.xyz
 emeklilerenakityeni.xyz
 emeklilereozeldir.org
@@ -213695,6 +213701,7 @@ goldavscar.com
 goldberg6.xyz
 goldblueapp.shop
 goldbutik.xyz
+goldcaravsfilo.com
 goldcarsrental.com
 goldclick.net
 goldcrgvfv.com
@@ -253174,6 +253181,7 @@ ilan-detay.com
 ilan-detay.online
 ilan-detay102.com
 ilan-detay106.com
+ilan-detay109.com
 ilan-detaylari.com
 ilan-dolap-guvenli.com.tr
 ilan-dolapguvenliodeme.com
@@ -378579,6 +378587,7 @@ randevu-servislerimiz.net
 randevu-slsteml.com
 randevu-tapu.net
 randevu-tkgm-gov-tr.blogspot.com
+randevu-tkgm.lat
 randevu-tuvturk.net
 randevu.12855w652.cfd
 randevu.al-hizmetler.com
@@ -378791,6 +378800,7 @@ randevusuzgunlerden.duckdns.org
 randevutae.online
 randevutakipburada.com
 randevutarifleri.com
+randevutkgm.bio.link
 randevutkgm.cfd
 randevutkgmgov.blogspot.com
 randevutmogovtr.net
@@ -428453,6 +428463,7 @@ tarmkooparatif-market.blogdns.org
 tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
 tarmkoopmarhgh.blogdns.com
+tarmkoopmarhghdaakt.blogdns.com
 tarmkoopmarkdgh.from-ia.com
 tarmkoopmarket-onl.blogdns.com
 tarmkoopmarketonline.blogdns.com
@@ -428497,6 +428508,7 @@ tarmkopsdggq.dnsdojo.com
 tarmkopsdggqonline.dyndns-pics.com
 tarmkopsdggqonlinemah.doesntexist.com
 tarmkopsdsanaldaonlyn.is-certified.com
+tarmkopsdsanaldaonlynda.dyndns-office.com
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
 tarmkpmarkonlinsgg.dyndns-pics.com
@@ -433198,6 +433210,7 @@ temavirox.com
 temax.ddns.net
 temcity.rf.gd
 temelbilgi.name.tr
+temelgidasizkalmadiye.cfd
 temelonline.com
 temelow.host
 temelsepet.com.tr
@@ -447800,6 +447813,7 @@ trulitesupport.com
 trulkigh.xyz
 trulyfraudulent.top
 trumore-t0gg.com
+trumore-t10.com
 trumore.online
 trumore.org
 trumoredesign.com
@@ -481154,6 +481168,7 @@ www-ceptetep-com-kampanyalar.my-homeip.de
 www-ceptetepde-emekli.my-homeip.de
 www-ceptetepden-emekliye.my-homeip.de
 www-cf.com
+www-chargeweb-cptb-vptan1.myonlineportal.ch
 www-chase.top
 www-cimer-aidat-iadetr.com
 www-cimer-aidat-tr.com
@@ -500615,6 +500630,7 @@ yerinndenbirryuklerim.sg-host.com
 yerislem.22web.org
 yerkalenec.lol
 yerklast.com
+yerli-oto.com
 yerli-plakam34.store
 yerliarabaprojesi.com
 yerlibitcoin.xyz
@@ -502910,6 +502926,7 @@ yolcu360arackiralama.site
 yolcu360arackiralama.space
 yolcu360arackiralama.store
 yolcu360arackiralama.website
+yolcu360bayi.com
 yolcu360comtr.com
 yolcu360filo.com
 yolcu360filosu.com
