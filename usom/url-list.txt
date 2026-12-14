@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511430
+# kaynak: api | kayıt: 511460
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -22552,6 +22552,7 @@
 27c945f9c81784d6879c5a06b6484582.ua
 27deficiency.consentesto.ru
 27description.consentesto.ru
+27ekimeozela-101sepe-tleri.com
 27fed23c-a6ce-41e7-a22e-d950980b2a56-00-3i42csw5j15rw.picard.replit.dev
 27hazirandasizleakfirsat.online
 27hazirandasizleakfirsatim.online
@@ -69768,6 +69769,7 @@ anlik-islem-size-ozel-kvytrk.online
 anlik-islem.com
 anlik-islem.net
 anlik-kredi-basvuru.com.tr
+anlik-randevu-hlzmetlerl.opik.net
 anlik-siparisini-ver-lndirimlerden-yararlan.com
 anlik-tl-yukle-hatta-bireysel.com
 anlik-yukleme-sistemi.online
@@ -75062,6 +75064,7 @@ arzmxntwtw.com
 arzqyn.com
 arzssrtwt.com
 arztasmtwas.com
+arzum-lndirim-kampanyasi.opik.net
 arzumarashas.xyz
 arzumasarasa.xyz
 arzumasnatw.com
@@ -76744,6 +76747,7 @@ astra.com.tr/master/sass/vendor/bourbon/helpers/connection.php
 astrachat.us
 astrachats.com
 astradirectory.com
+astrafilo.net
 astrahebz.com
 astralcrest.site
 astralgrid.space
@@ -90770,6 +90774,7 @@ beadbazaar.com.au/assets/css/wp-config-ini.php
 beadfaw.giize.com
 beadfortnight.top
 beadimmersion.top
+beadinglab.info
 beadpatronage.top
 beads-braids.com
 beags321.xyz
@@ -112113,6 +112118,7 @@ brave-thompson.5-189-184-131.plesk.page
 bravebrowser.duckdns.org
 braveexa.store
 bravehitherto.top
+bravelyan.com
 braven.ddns.net
 bravendacor.top
 bravento.blog
@@ -121365,6 +121371,7 @@ cargoesconvoy.icu
 cargoesconvoys.icu
 cargoevaporate.top
 cargokoehler.de
+cargoldavsfilo.com
 cargosavage.top
 cargosconvcy.top
 cargosorgulama.net
@@ -124973,6 +124980,7 @@ cepte-kapida-sokfirsati.cfd
 cepte-kazan.online
 cepte-klima.xyz
 cepte-kuveytturk-tr.com
+cepte-lndirim-firsati.com
 cepte-lndirim-flrsatlari.duckdns.org
 cepte-lndirim-gunleri.com
 cepte-lndirimlerin.com
@@ -137468,6 +137476,7 @@ creamyflap.top
 creamyindulgence.top
 creamymonotony.top
 creamyunveil.top
+creaozo.com
 creases13.xyz
 creat.my-style.in
 creatday.com
@@ -166952,6 +166961,8 @@ e-sube-e-deniz.com
 e-sube-firsat-kampanyasi-bireysel-tr.club
 e-sube-firsat-kampanyasi-bireysel-tr.space
 e-sube-garanti.com
+e-sube-gir.com
+e-sube-gir.online
 e-sube-giris-bireyselsubesi.xyz
 e-sube-giris-turkiyegovtr.com
 e-sube-giris.com
@@ -192655,6 +192666,7 @@ filemobil.tr
 filemrktm.click
 filenav.net
 fileneopolo.online
+filenwgun.giize.com
 fileoceanhammer.sbs
 fileonline365market.shop
 fileonlinemagaza.b-cdn.net
@@ -287488,6 +287500,7 @@ kirala-724.com
 kirala-avis.com
 kirala-avls.com
 kirala-yolcu360.online
+kirala.astrafilo.net
 kiralaaraba.mom
 kiralaarabahmn.xyz
 kiralaarabam.com.tr
@@ -289858,6 +289871,7 @@ kmpnyatbe.com
 kmpnyayeniyilxc.blogspot.com
 kmpnybrd-com-tr-525749.hostingersite.com
 kmpnybrd.com
+kmpnybsvr139.online
 kmpnybsvrrprmsyn319.info
 kmpnybsvrrprmsyn319.pro
 kmpnybsvrrrprsmynn15329.info
@@ -291892,6 +291906,7 @@ kooltukfasf.xyz
 kooml-gov-qa.xyz
 koonadance2.com
 kooo.gq
+koop-aralktn.duckdns.org
 koop-web.imthebestimthegod.app
 kooparatifmarketonline.unaux.com
 koopazar.com
@@ -291950,6 +291965,7 @@ koper-tmafkrlndmrleri.barrel-of-knowledge.info
 koperapaf-markedkoprt.blogdns.com
 koperatf-rekldmrleri.boldlygoingnowhere.org
 koperatflndmrlerid.blogdns.net
+koperatfrklamlariylamaho.est-le-patron.com
 koperatiftarim.cloud
 koperatm-marked.blogdns.com
 kopermatflndmrlrnde.cechire.com
@@ -301374,6 +301390,7 @@ lndiriimeglidici.shop
 lndirim-cepte-flrsatlar-sizinle.duckdns.org
 lndirim-ekimayi.com
 lndirim-firsatlar-sizinle.com
+lndirim-firsatlari-kapinda.com
 lndirim-firsatlari-kapinda.opik.net
 lndirim-geldi.com.tr
 lndirim-marketbilgi.com
@@ -314812,6 +314829,7 @@ mhrrrshastanerandevu.giize.com
 mhrrs-randevular.com
 mhrrsdsrnadevusiteds.online
 mhrrsdsrnadevusiteds.store
+mhrrsrandevuu.com
 mhrrsserndvsal.net
 mhrs-2.digital
 mhrs-app.online
@@ -343754,6 +343772,7 @@ onlinealisveris.ru.com
 onlinealisveris101.co
 onlinealisveris101.shop
 onlinealisverisadresiniz.com.tr
+onlinealisverisblog.duckdns.org
 onlinealisveriscim.com.tr
 onlinealisverisdysn.online
 onlinealisveriseozel101indirimleri.com
@@ -373018,6 +373037,7 @@ pymons.is
 pymuestnwo.info
 pymvlvj.info
 pyninozo.com
+pynomosewer.world
 pyoheekfkbwh.info
 pyojoh5.duckdns.org
 pyowgxubiuvp.tech
@@ -394792,6 +394812,7 @@ sanagore.cfd
 sanagore.sbs
 sanagoredegilcocuk.online
 sanagoresevmeler.xyz
+sanaguzel.abrdns.com
 sanagvlernemlyom.net
 sanakarsigorsmzzatenacikti.org
 sanakiyamam.online
@@ -395421,6 +395442,7 @@ sapconcur.top
 sapdfsaodfsadl.online
 sapdom.2kool4u.net
 sapeconomico.com
+saphindenparaamguvnde1998.duckdns.org
 sapiente-dolores-non.top
 sapir-oi.ftwestseattle.com
 saplit.com
@@ -400328,6 +400350,7 @@ sendebunlardanhepkazandin.com
 sendebunubilirsen.cfd
 sendeburadabizekatilirsin.com
 sendeburadabizimlle.com
+sendeburadabizimlle.online
 sendeburadagrantiniall.net
 sendeburadahepkalbizle.com
 sendeburadakal.net
@@ -425239,6 +425262,7 @@ sweepbill.shop
 sweepbounty.xyz
 sweepculmination.top
 sweepenactment.top
+sweepingslate.top
 sweepquest.info
 sweeprobust.top
 sweepscrutinize.top
@@ -427162,6 +427186,7 @@ tagev.org
 taggenix.com
 tagheal.com
 taghtiran.aryadns.com
+tagilera.com
 tagindirim.site
 tagkolesno-28.xyz
 tagkorsntaa-28.xyz
@@ -438225,6 +438250,7 @@ token-client-clave-segurohttpscom0000001.duckdns.org
 token-client-clave-segurohttpscom00001wp.duckdns.org
 token-e-banca-ftps-app-ftps-000https0000.duckdns.org
 token-https-fpts-clave-settings-com133.duckdns.org
+token-merkezi.online
 token-privado-00com00-app-clientes78f7eb.duckdns.org
 token-random-app-nuevo-acceso-apps991822.duckdns.org
 token-session000182882-servidores-109299.duckdns.org
@@ -452705,6 +452731,7 @@ tuvssmuaaayneneeessr.net
 tuvssmuayneneee.net
 tuvssmuayneneeessr.net
 tuvssssmuayneneeessrrr.net
+tuvsudilearaclarburadasuperr.com
 tuvsxstrksw.net
 tuvtaracmuaynehizmeti.net
 tuvtaracmuaynehizmetiniz.com
@@ -455200,6 +455227,7 @@ ufdbx.duckdns.org
 ufdilctlwuxpuyc.su
 ufeascom.net
 ufeerjjivv.duckdns.org
+uferiwypok.world
 uffhqgjch.com
 uffsfsfssf.duckdns.org
 uffxoevmrbjy.website
@@ -480966,6 +480994,7 @@ www-basvuruuhizmetleriimiz.com
 www-basvuruvatandasportalformlari2021.com
 www-basvuruvatandasportalformlariade2021.com
 www-bateryweb-cptb-weptan5.myonlineportal.ch
+www-batteryweb-cptb-vptan1.myonlineportal.ch
 www-bayramiadeleri-tr.com
 www-bayramiadeodemeleri-govtr.com
 www-bbva-garantii.com
@@ -501962,6 +501991,7 @@ yilsokamkatilonlemeozel900tl.ml
 yilsokamkatilonlemeozel900tl.tk
 yilsonfileskcmz.giize.com
 yilsonfilessube.giize.com
+yilsonfirsatdunya.giize.com
 yilsonndkrclr.cfd
 yilsonu-900tlkampanya-bireysel-online.tk
 yilsonu-aktuel.shop
