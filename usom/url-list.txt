@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511574
+# kaynak: api | kayıt: 511580
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -114109,6 +114109,7 @@ btcturk-basvuru.net
 btcturk-basvuruform.com
 btcturk-bform.com
 btcturk-cc.com
+btcturk-cekilis.co
 btcturk-cekilis.com
 btcturk-cekilis.online
 btcturk-cekilisegiris.com
@@ -297079,6 +297080,7 @@ l65xb4t6.duckdns.org
 l67k8ur8k.duckdns.org
 l67ob70.duckdns.org
 l68gmt56y.duckdns.org
+l694hh23l9398e4e.mytunnel.org
 l6c0wr6.duckdns.org
 l6fzr.jwi2b.com
 l6i3x35ef.duckdns.org
@@ -387965,6 +387967,7 @@ s44vb9.duckdns.org
 s45fbsg.com
 s45fbsggfgffg.com
 s47bt0.duckdns.org
+s483h97e342l324s.flashhub.net
 s48u18vq.duckdns.org
 s4cureaccount.ddns.net
 s4edi8e.duckdns.org
@@ -394966,6 +394969,7 @@ sanal-platform-aidat-iade-basvurumuz.xyz
 sanal-platform-aidat-iadesi-basvurumuz.xyz
 sanal-pos-iyzico.online
 sanal-sube-yapikredi.com
+sanal-varlik.online
 sanal-ziraatbankasi.com
 sanal.denizbank.com.tr.xn--dijitlsubm-7gb4t.net
 sanal.gac.gov.lr
@@ -428668,6 +428672,7 @@ tarmkpmarkonlinsgg.dyndns-pics.com
 tarmkpmarkonlinsggq.dnsdojo.com
 tarmkpmarkonlinsggq.dyndns-remote.com
 tarmkposdg.is-found.org
+tarmkposdgagakto.hobby-site.com
 tarmksdonlnsddgf.dontexist.com
 tarmlkbayi.net
 tarmlkbayim.net
@@ -445676,6 +445681,7 @@ trendyolyeniadresim.net
 trendyolyeniadresim.org
 trendyolyilbasihediyesi.com
 trendyolz.net
+trendyolzh.com
 trendyool.cc
 trendyool.click
 trendyooll.cc
