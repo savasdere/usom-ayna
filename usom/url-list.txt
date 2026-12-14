@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511556
+# kaynak: api | kayıt: 511565
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -167812,6 +167812,7 @@ e4c0660414bf.eu.ngrok.io
 e4d82d53f047.com
 e4e4a4ynulobwnsxkl34m6y.ddns.net
 e4f8c1b9a2d7e3f6c0b5a8d9e2f1c4d.com
+e4h3l93l2789392h.mywire.org
 e4h83n1.duckdns.org
 e4j2m.com
 e4jzv3.duckdns.org
@@ -176736,6 +176737,7 @@ eliteride.limo
 elitesurroundfish.top
 elitetoki.site
 eliteworldhotelsapancca.com
+eliteworldsresorts.com
 elitgsm.com
 elitiorecfreetoo.cc
 elitizm11.com
@@ -177157,6 +177159,7 @@ emaliyebildirim.org
 emaliyebilgi.com
 emaliyebilgi.net
 emaliyebilgi.org
+emaliyebirim.org
 emaliyebtk.com
 emaliyecbs.com
 emaliyecbs.org
@@ -177187,6 +177190,7 @@ emaliyeizleme.org
 emaliyekamu.com
 emaliyekontrol.com
 emaliyekurum.com
+emaliyekurum.org
 emaliyemasak.com
 emaliyemerkezi.org
 emaliyeportal.org
@@ -222013,6 +222017,7 @@ h70hi9jw.duckdns.org
 h71eih.duckdns.org
 h7234834843.click
 h72482478.click
+h72849el23hl3394.accesscam.org
 h72vn3jtpt5.icu
 h72wi1.duckdns.org
 h730h.zapto.org
@@ -307932,6 +307937,7 @@ maliyebilgi.org
 maliyebilgitr.org
 maliyebirim.net
 maliyebirim.org
+maliyebirimi.org
 maliyeborc.org
 maliyeborcsorgu.com
 maliyeborcsorgula.pages.dev
@@ -308043,6 +308049,7 @@ maliyehukuk.org
 maliyehukukcezasi.com
 maliyehukukuceza.com
 maliyeidaribirim.org
+maliyeidariceza.com
 maliyeidariceza.org
 maliyeinfaz.com
 maliyeinfaz.net
@@ -308440,6 +308447,7 @@ maliyevatandas.com
 maliyevatandasportal.org
 maliyevehazinebakanligi.com
 maliyevergi.com
+maliyevergi.org
 maliyevergiformu.com
 maliyevezne.com
 maliyevezne.org
@@ -446560,6 +446568,7 @@ trmaliyeceza.net
 trmaliyeceza.org
 trmaliyedosya.com
 trmaliyehazine.org
+trmaliyekamu.org
 trmaliyekurum.net
 trmaliyekurum.org
 trmaliyeportal.com
