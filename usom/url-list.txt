@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511477
+# kaynak: api | kayıt: 511488
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -37988,6 +37988,7 @@
 7kgg157.cn
 7kjsdio.duckdns.org
 7kktweg.duckdns.org
+7klyvox.cyou
 7kodtwc.duckdns.org
 7kontravolta.cfd
 7kp181hh.duckdns.org
@@ -73689,6 +73690,7 @@ araliksezonsonnuindirimler.xyz
 araliksezonsonuindirimleer.xyz
 araliksezonsonuindirimler.xyz
 araliksiz-firsatlarimiz.shop
+araliksnlndirimleri.com
 araliksomarket.biz.tr
 araliksomarket.net.tr
 aralikson17aralik.com.tr
@@ -76112,6 +76114,7 @@ asijdasldakdask.de
 asik37df.xyz
 asikkkkbucocuk.xyz
 asikoldumbenmetininannesine.net
+asilbuket.com
 asilcarfilo.com
 asilfinansbankasi.com
 asilhaber.club
@@ -161238,6 +161241,7 @@ dybek.duckdns.org
 dybep.fun
 dybgiris.com
 dybgirisim.com
+dybinvest.com
 dybkatilim.com
 dybohqlxws.duckdns.org
 dybportfoy.com
@@ -167758,6 +167762,7 @@ e3ldun1p.duckdns.org
 e3mdxt3vv.duckdns.org
 e3oa4wglvd21xa.com
 e3sas6tzvehwgpak.tk
+e424h23l42l469ss.flashhub.net
 e42d078d.com
 e43f9b8319d4.com
 e43jdjd.epizy.com
@@ -289581,6 +289586,7 @@ kmnpyaagarantbasvurusu.pro
 kmnpyabsvrpsmyn43.online
 kmnpyfirsatemeklisendemony.shop
 kmnpyfrstlarrbsvr139154.online
+kmnpysbsvrsofnrslt4315.online
 kmnsamcsamc246sac.digital
 kmnsdalkjnelk.net
 kmntpcanyacan23.cfd
@@ -291249,6 +291255,7 @@ kolayodemeonline.com
 kolayotokirala.com
 kolayotokiralama.net
 kolayotokiralama.online
+kolayotorentacar.net
 kolaypaneltr.com
 kolayparakazanci.xyz
 kolayparakazanmak.online
@@ -381054,6 +381061,7 @@ refermandate.top
 refferalstaff.com
 refgnbn.click
 refhnbn.click
+refiabletb-cpt3-vptan.myonlineportal.ch
 refikeh.world
 refikengin.com//db_template.php
 refikengin.com/db_template.php
@@ -388823,6 +388831,7 @@ sadgfjw.click
 sadgsdagadggaa.hopto.org
 sadhashdahsd22asdh12sahdhashd88.click
 sadhgsz.com
+sadhhashdhshdasd01a.click
 sadhsahdhashd4asdhashdh4sadhhas4.click
 sadhvsbdhjvsdhbvs.site
 sadhvssdvsdbdhjvsdhbvs.site
@@ -391826,6 +391835,7 @@ sahibinden.guvenli-alimlarin.com.tr
 sahibinden.guvenli-alis.com.tr
 sahibinden.guvenli-alisveris-bilgi.online
 sahibinden.guvenli-alisveris-detay.online
+sahibinden.guvenli-alisveris-hizmet.com
 sahibinden.guvenli-alisveris-hizmeti.online
 sahibinden.guvenli-alisveris-hizmetleri-tr.com
 sahibinden.guvenli-alisveris-ilan.online
@@ -428982,6 +428992,7 @@ tazebitki.net
 tazecicek.net.tr
 tazecicek.org.tr
 tazecicek.website
+tazecicekaltrgn.com
 tazecicekci.online
 tazecicekcim.com.tr
 tazecicekcim.xyz
