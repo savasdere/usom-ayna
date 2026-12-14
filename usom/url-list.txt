@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511588
+# kaynak: api | kayıt: 511596
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -22165,6 +22165,7 @@
 2565pkav.duckdns.org
 25665.club
 25665.me
+256659166120572.cloud
 25675.nafay.org
 2568544854.site
 2569858477prmsynnkmpnyaabsvr.online
@@ -114187,6 +114188,7 @@ btcturk.com.mx
 btcturk.eu.com
 btcturk.gr.com
 btcturk.kampanyadetay.app
+btcturk.kriptom.cc
 btcturk.kriptom.info
 btcturk.kriptom.pro
 btcturk.ltd
@@ -196955,6 +196957,7 @@ flashbasvurularceptehemenbasvur12523446435.com
 flashbasvurularceptehemenbasvur125342346435.com
 flashbasvurularceptehemenbasvur2354334.com
 flashbasvurularceptehemenbasvur3453412.sbs
+flashbasvurularceptehemenbasvur6542334.com
 flashbasvurularincepte1546322.sbs
 flashbasvurun495633.sbs
 flashbelg.today
@@ -297069,7 +297072,9 @@ l587432t-caixanow.ddns.net
 l58jj0.duckdns.org
 l5ehhssejzm7lyhh.freeddns.org
 l5h0yybua.duckdns.org
+l5h9698e34lh3544.accesscam.org
 l5hexdk6d.duckdns.org
+l5hhl39h345l6584.flashhub.net
 l5hqxewf.duckdns.org
 l5ig2fdnt.duckdns.org
 l5izsv.duckdns.org
@@ -350003,6 +350008,7 @@ oxzam345.xyz
 oxzq80u.duckdns.org
 oxzzqpccgg.duckdns.org
 oy-pttgov.top
+oy.kestrelroute.blog
 oy03u04mfgj2m96.toscarshop.com
 oy3nq6y2z.duckdns.org
 oy45nuq1.duckdns.org
@@ -409943,6 +409949,7 @@ sizleree-ozel.com.tr
 sizleree-ozel.online
 sizlereenguzelhizmetdevlet.com
 sizlereguzel-haberiverenleriz.com
+sizlereguzel.abrdns.com
 sizlerehizmet.online
 sizlerekampanyamizvar.shop
 sizleremobiiiiliiiimteeeeeb.net
@@ -487828,6 +487835,7 @@ xfd4saru.duckdns.org
 xfd74y2ha226fd.click
 xfedgvdd45gd23ame.com
 xfescjuvvjop.space
+xff570c7.odemehizmetleri.forum
 xff6zn7.duckdns.org
 xffhiebzec.duckdns.org
 xffk.zapto.org
