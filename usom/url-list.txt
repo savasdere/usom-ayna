@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511460
+# kaynak: api | kayıt: 511466
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -9211,6 +9211,7 @@
 149.202.83.171
 149.210.156.198
 149.22.94.37
+149.245.194.70
 149.248.0.82
 149.248.14.53
 149.248.2.160
@@ -12652,6 +12653,7 @@
 178.44.229.74
 178.54.230.164
 178.54.238.73
+178.62.118.56
 178.62.123.25
 178.62.196.61
 178.62.196.82
@@ -19470,6 +19472,7 @@
 205.147.101.170
 205.147.96.80
 205.164.235.48
+205.166.28.193
 205.169.39.55
 205.169.39.58
 205.185.113.151
@@ -37117,6 +37120,7 @@
 77.239.124.131
 77.239.124.136
 77.239.124.14
+77.239.124.140
 77.239.124.162
 77.239.124.167
 77.239.124.181
@@ -242931,6 +242935,7 @@ hl24vtq.duckdns.org
 hl27bhu.duckdns.org
 hl2m1j9.duckdns.org
 hl2sq1mmz.duckdns.org
+hl3s426l94246se7.opik.net
 hl4mh9q4.duckdns.org
 hl53s54h462lee3s.ipv64.de
 hl55polisi.online
@@ -384772,6 +384777,7 @@ rndhsvizdsfj.store
 rndmhrsalbrdn.cfd
 rndmrmrnsdezlere.giize.com
 rndmsadnsadbzlere.giize.com
+rndnmlsmzlere.giize.com
 rndsbhrizmetburds.store
 rndsbvjhrizmrbuds.online
 rndsglk.cfd
