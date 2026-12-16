@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: ayna:sgb-blocklist+flerabt | kayıt: 511877
+# kaynak: api | kayıt: 511920
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -4880,6 +4880,7 @@
 107.189.12.178
 107.189.14.198
 107.189.14.87
+107.189.16.215
 107.189.19.52
 107.189.24.181
 107.189.24.227
@@ -4887,6 +4888,7 @@
 107.189.26.194
 107.189.26.225
 107.189.27.179
+107.189.27.46
 107.189.28.251
 107.189.29.12
 107.189.3.174
@@ -5123,6 +5125,7 @@
 109.238.6.18/all
 109.238.86.112
 109.238.87.111
+109.238.87.4
 109.244.69.102
 109.248.144.175
 109.248.144.244
@@ -5706,6 +5709,7 @@
 11234jkhfkujhs.top
 1124111123.com
 11241garant.duckdns.org
+112424256.sbs
 11243242524324423.com
 112445325.life
 11245100102101.duckdns.org
@@ -5884,6 +5888,7 @@
 116.110.220.34
 116.114.95.176
 116.114.95.186
+116.127.131.229
 116.171.106.3
 116.176.19.199
 116.178.28.2
@@ -7045,6 +7050,7 @@
 128.90.141.158
 1280x1024cnc.r4000.net
 128147-coinbase.com
+128181281818218812.webredirect.org
 12838871784399.cloud
 12852005602525.online
 12855w652.click
@@ -7287,6 +7293,7 @@
 130.94.102.111
 130.94.102.52
 130.94.108.151
+130.94.123.86
 130.94.16.97
 130.94.19.168
 130.94.19.204
@@ -8598,6 +8605,7 @@
 145.14.145.53
 145.14.145.99
 145.223.116.66
+145.223.22.195
 145.232.235.222/usr/users/dwem.cert
 145.232.235.222/usr/users/mini.ps1
 145.239.202.110
@@ -10548,6 +10556,7 @@
 158.118.218.193
 158.160.123.117
 158.160.81.26
+158.173.51.187
 158.220.107.65
 158.220.80.157
 158.220.80.167
@@ -11853,6 +11862,7 @@
 172.245.79.3
 172.245.8.102
 172.245.88.197
+172.245.89.35
 172.245.95.146
 172.247.116.155
 172.247.127.210
@@ -12601,6 +12611,7 @@
 178.16.54.109
 178.16.54.129
 178.16.54.141
+178.16.54.222
 178.16.54.253
 178.16.54.31
 178.16.54.33
@@ -12729,6 +12740,7 @@
 179.228.181.231
 179.253.227.97
 179.43.134.154
+179.43.138.14
 179.43.140.169
 179.43.146.227
 179.43.146.90
@@ -15613,6 +15625,7 @@
 193.57.138.41
 193.57.40.38
 193.57.9.155
+193.57.9.17
 193.58.122.50
 193.63.58.83
 193.8.131.223
@@ -20602,6 +20615,7 @@
 216.126.225.156
 216.126.229.166
 216.126.229.216
+216.126.231.122
 216.126.231.240
 216.126.237.71
 216.128.179.235
@@ -21037,6 +21051,7 @@
 22200002201202.duckdns.org
 2220212548220.duckdns.org
 22213212254122455122455224590.xyz
+22213212254122455122455224592.xyz
 222135434.cloud
 222152145212511.duckdns.org
 2221545225622.duckdns.org
@@ -29822,6 +29837,7 @@
 46.183.221.104
 46.183.221.234
 46.183.221.59
+46.183.222.32
 46.183.223.21
 46.183.223.6
 46.183.25.232
@@ -37173,13 +37189,17 @@
 77.239.124.14
 77.239.124.140
 77.239.124.145
+77.239.124.147
 77.239.124.154
 77.239.124.162
 77.239.124.167
 77.239.124.181
 77.239.124.212
 77.239.124.225
+77.239.124.233
+77.239.124.237
 77.239.124.238
+77.239.124.240
 77.239.124.247
 77.243.181.10
 77.243.181.238
@@ -41242,6 +41262,7 @@
 91.107.150.184
 91.107.174.190
 91.107.221.88
+91.108.240.156
 91.108.240.52
 91.108.244.85
 91.108.82.101
@@ -48070,12 +48091,12 @@ a81agkjw.duckdns.org
 a820bll04.duckdns.org
 a83129c4843d6e88.info
 a839291774949-s9492828.online
+a83f:8110:0:0:30b9:b403:0:0
 a83f:8110:2000:5000:7200:6f00:7600:6900
 a83f:8110:4300:7200:7900:7000:7400:6f00
 a83f:8110:8dd6:ffff:3073:9b62:8dd6:ffff
-a83f:8110::30b9:b403:0:0
 a83f:8110:d19b:48ff:d09a:47ff:d09a:47ff
-a83f:8110:fb7f:0:d50a::
+a83f:8110:fb7f:0:d50a:0:0:0
 a83j9.inzoe.ru
 a89y32r-2380r.duckdns.org
 a89yk4.duckdns.org
@@ -55645,6 +55666,7 @@ afiliacikdenizv2denizbankgiris.co.vu
 afilidenizbank.com
 afilideniznew.magiclick.net
 afiliedenizbank.com
+afillaleminda.giize.com
 afilli-deniz.com
 afilli-denizim.com
 afilli-mobildenizbasvuru.com
@@ -63192,6 +63214,7 @@ aktuelfirsatlardunyasi.com.tr
 aktuelfirsatlardunyasi.online
 aktuelfirsatlardunyasi.xyz
 aktuelfirsatlari.com.tr
+aktuelfirsatlari.info.tr
 aktuelfirsatlari.net.tr
 aktuelfirsatlari.shop
 aktuelfirsatlari.xyz
@@ -67091,6 +67114,7 @@ alsclvt-scrt.com
 alsdud.r-e.kr
 alseermarine-training.com
 alsen-2021-destek.42web.io
+alsenbncrfsagfrsat.cfd
 alsende-ucretlerini-kartina-aktarilsin.xyz
 alsendehemenren.xyz
 alsendekpnda.sbs
@@ -68794,6 +68818,7 @@ anasalar.name.tr
 anasalharbi5821.ddns.net
 anasart1.abrdns.com
 anasart2.abrdns.com
+anasart3.abrdns.com
 anasayfa-a101.xyz
 anasayfa-coviddestegi-basvuruwebtr.com
 anasayfa-dyson.com.tr
@@ -124740,6 +124765,7 @@ cepdenz2mobilislemler.net
 cepdeqnbfinansci.com
 cepdesubeindir.com
 cepdesubeyukle.com
+cepdeteb-internet-sube.my-homeip.de
 cepdeteb-promosyon.my-homeip.de
 cepdeteb-sube.com
 cepdeteb.com
@@ -125693,6 +125719,7 @@ cepteteb-emekli-kampanyaniz.my-homeip.de
 cepteteb-emekli-sube.my-homeip.de
 cepteteb-emekli-teb.my-homeip.de
 cepteteb-emekli.myonlineportal.de
+cepteteb-emeklinin-yaninda.my-homeip.de
 cepteteb-emekliye.my-homeip.de
 cepteteb-emekliyle.my-homeip.de
 cepteteb-esube.com
@@ -168109,6 +168136,9 @@ eadlicezasorgu.org
 eadlicezasorgulama.org
 eadlidava.org
 eadlisorgu.org
+eadliyebirim.org
+eadliyekurum.org
+eadliyesorgu.org
 eadliyetr.org
 eadlres-turkiyegovtr.com
 eadres-barsvur-turkiyegovttr.com
@@ -189141,6 +189171,7 @@ facebooklogineditorbiz.ph
 facebooklogineditordeal.ph
 facebookloginentrada.com.ph
 facebookloginentrance.com.ph
+facebookloginentranceloginpage.ph
 facebookloginentrancepage.com.ph
 facebookloginepsilon.com.ph
 facebookloginextrapage.com.ph
@@ -287101,6 +287132,7 @@ kilometreessorugzzgorvptt.duckdns.org
 kilometrefcker.cfd
 kilometregecmisi.cfd
 kilometregecmisikolay.lol
+kilometregecmisogren.web.app
 kilometregovsorgulama.org
 kilometregulyan.shop
 kilometrehasar.shop
@@ -293927,6 +293959,7 @@ kredim-aidat.com
 kredim-aidat.com/aidat
 kredim-akbank-ile-guncell.net
 kredim-akbank-ta-guvende.net
+kredim-cepteteb.my-homeip.de
 kredim-garanti.com.tr
 kredim-guvende-ak.net
 kredim-hazir.online
@@ -306702,6 +306735,7 @@ mahjongcube.com
 mahjonglio.com
 mahjongsplayers.com
 mahkeme-dosya.com
+mahkemeadliye.org
 mahkemearabulucu.org
 mahkemeasliye.org
 mahkemebelgearsivi.org
@@ -315197,6 +315231,7 @@ mhrsgovvtr.net
 mhrsgovvtrr.lol
 mhrsgovvtrr.online
 mhrsgovvtrrr.online
+mhrsgovvttrr.lol
 mhrsgvtr.lol
 mhrsgvtr.online
 mhrshekimarandevusu.vercel.app
@@ -324976,6 +325011,7 @@ muayenetuvs.com
 muayenetuvs.net
 muayenetuvturk.co
 muayenexarc.blogspot.com
+muayeneyanindaaaa.loseyourip.com
 muayeneyap.net
 muayensaese.net
 muayne-almak.shop
@@ -361885,6 +361921,7 @@ pkqcvhmxqc.duckdns.org
 pkqont.com
 pkqqsl.com
 pkrdela.com
+pkrotafmreklam.blogdns.com
 pks65u.duckdns.org
 pksaonracalara.xyz
 pkserverkeyfisi.xyz
@@ -367235,6 +367272,7 @@ promookmpnya4914.online
 promoonayekrandenizde.duckdns.org
 promopulses.info
 promoreclame.nl
+promos-cepteteb-sube.my-homeip.de
 promos-cepteteb.my-homeip.de
 promos-teb-sube.my-homeip.de
 promos.my-homeip.com
@@ -444371,6 +444409,7 @@ tramhsrperz.net
 tramites-sat.com.mx
 tramixer.net
 tramkmnktsi.com
+tramkoopsf.is-a-patsfan.org
 tramkoopsfikk.dyndns-wiki.com
 tramkoopsfikkk.boldlygoingnowhere.org
 tramkoopsfikkki.dyndns-at-home.com
@@ -453106,6 +453145,7 @@ tuvrtrkm-islem.net
 tuvrtrlk.digital
 tuvrtuk.digital
 tuvs-turkoodeme.net
+tuvsadvebirliklerileburadamuane.com
 tuvsaraccmuyenee.net
 tuvssmuaaayneneeessr.net
 tuvssmuayneneee.net
@@ -460145,6 +460185,8 @@ uzernzta.hopto.org
 uzfmav.com
 uzgrode.hopto.org
 uzgroup.net
+uzgroupcorp.com
+uzgroupinternational.com
 uzidomains.page.link
 uzielchavoa.net
 uzipool.pw
@@ -511645,6 +511687,7 @@ zydalafobyxo.tk
 zydivo.site
 zye785yv.duckdns.org
 zyecbujql.com
+zyeni99902sadasd.top
 zyenibvruu00.click
 zyenibvruu10.click
 zyenibvruu20.click
