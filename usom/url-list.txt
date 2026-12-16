@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511975
+# kaynak: api | kayıt: 512009
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -7436,6 +7436,7 @@
 134.122.200.87
 134.122.200.91
 134.122.203.148
+134.122.203.179
 134.122.30.157
 134.122.38.73
 134.122.9.255
@@ -9803,6 +9804,7 @@
 154.16.3.99/~trafkislemleri
 154.16.49.252
 154.160.64.122
+154.17.12.184
 154.18.12.125
 154.18.239.20
 154.183.237.31
@@ -9979,6 +9981,7 @@
 154.90.47.77
 154.90.58.164
 154.91.0.196
+154.91.0.50
 154.91.183.174
 154.91.196.185
 154.91.227.32
@@ -10903,6 +10906,7 @@
 160.250.180.208
 160.251.137.214
 160.251.178.104
+160.3.221.54
 160.30.136.51
 160.30.173.87
 160.34.222.86
@@ -12929,6 +12933,7 @@
 180.215.194.24
 180.232.162.18
 180.242.203.249
+180.244.0.124
 180.251.159.243
 180.253.161.150
 180.254.244.47
@@ -15189,6 +15194,7 @@
 192.3.247.119
 192.3.251.67
 192.3.255.169
+192.3.255.47
 192.3.3.153
 192.3.31.141
 192.3.31.212
@@ -15243,6 +15249,7 @@
 192.74.236.35
 192.74.236.36
 192.74.254.229
+192.77.248.15
 192.81.208.169
 192.81.209.168
 192.95.1.179
@@ -15528,6 +15535,7 @@
 193.29.104.83
 193.29.13.148
 193.29.13.167
+193.29.13.199
 193.29.13.202
 193.29.13.60
 193.29.187.41
@@ -19619,6 +19627,7 @@
 206.188.197.86
 206.189.112.94/bins
 206.189.116.234
+206.189.117.150
 206.189.118.55/bins
 206.189.120.50
 206.189.123.156
@@ -19651,6 +19660,7 @@
 206.237.30.232
 206.237.4.54
 206.238.115.207
+206.238.178.71
 206.238.179.173
 206.238.196.32
 206.238.196.96
@@ -21054,6 +21064,7 @@
 2220212548220.duckdns.org
 22213212254122455122455224590.xyz
 22213212254122455122455224592.xyz
+22213212254122455122455224593.xyz
 222135434.cloud
 222152145212511.duckdns.org
 2221545225622.duckdns.org
@@ -29845,6 +29856,8 @@
 46.183.223.6
 46.183.25.232
 46.185.116.2
+46.19.138.202
+46.19.138.203
 46.19.141.122
 46.19.143.14
 46.19.143.69
@@ -35402,6 +35415,7 @@
 69.64.147.10
 69.64.32.119
 69.64.35.1
+69.67.151.204
 69.67.172.210
 69.67.173.30
 69.73.144.225
@@ -36929,6 +36943,7 @@
 75489snfrsltar.pro
 7549834-20112.com
 754ek9fc.duckdns.org
+75511.site
 755231535835601.com
 755578.xyz
 755856013.goloser.ru
@@ -38684,6 +38699,7 @@
 80.93.220.238
 80.94.92.35
 80.94.93.119
+80.94.95.125
 80.94.95.211
 80.94.95.252
 80.96.109.107
@@ -41197,6 +41213,7 @@
 903182s-coinbase.com
 903333com.com
 903jxp.duckdns.org
+9042314252.sbs
 90514sus.site
 905342.cloud
 905342.online
@@ -79848,6 +79865,7 @@ avsotokirala.net
 avsotokirala.online
 avsotokiralama.net
 avsotokiralama.online
+avsotokiralik.com
 avsotokoc.net
 avsotokockiralama.com
 avsotomobilkirala.com
@@ -147955,6 +147973,7 @@ denizgirisyapmobil.ink
 denizgirisyapmobil.ml
 denizgirisyapmobil.store
 denizgirisyapmobil.tech
+denizgiyimist.store
 denizgiyimmagaza.duckdns.org
 denizglobal.shop
 denizglobal.tk
@@ -148717,6 +148736,7 @@ denizmconlinekontrolsistemi.com
 denizmedyam.xyz
 denizmeet.com
 denizmenkul.pro
+denizmenumglrls.vercel.app
 denizmet.com
 denizmobb.com
 denizmobibankdoviz.com
@@ -153644,6 +153664,7 @@ dijiden.my-homeip.com
 dijihizlicebinde.click
 dijiistkartim.net
 dijiitaalbbvva4124.top
+dijiitaalbbvvaa4658.top
 dijiital-fines.com
 dijiital-vakifbireysellgra.cf
 dijiital-vakifbireysellgra.ga
@@ -258103,6 +258124,7 @@ info.ackng.com
 info.amynx.com
 info.coreders.com
 info.merysof.am
+info.portfoy.info
 info.printerupdates.online
 info.tradepanel.vip
 info.v-pn.co
@@ -292316,6 +292338,7 @@ kopratf-mrkat.blogdns.com
 koprdrflndmrlreklmar.dyndns-blog.com
 koprofili.cfd
 koprtafnrmleklekle.dyndns.tv
+koprtarmmarkegrp.from-ct.com
 koprtarmmarket.from-ma.com
 koprtf-onlinemarket.blogdns.com
 koprtfmarklndmrleri.does-it.net
@@ -348424,6 +348447,7 @@ os4p3t.duckdns.org
 osaam2015.zapto.org
 osadashasathn.net
 osadasnastas.net
+osahibinden.com.tr
 osaismuel.cfd
 osajagms.click
 osakmencatdsv.gleeze.com
@@ -363951,6 +363975,7 @@ portforward.hopto.org
 portfoward.ddns.net
 portfoy.1000yatirim.org
 portfoy.anadolumenkuldegerler.com
+portfoy.info
 portfoyakademi.online
 portfoyakis.online
 portfoyakis.today
@@ -408897,6 +408922,7 @@ siparisadresim.app
 siparisaktif.online
 siparisalim.net
 siparisbildirimlerim.xyz
+siparisbilgilendirmeniz.duckdns.org
 siparisbilgitr.online
 sipariscepte.net.tr
 sipariscepte.org.tr
@@ -427401,6 +427427,7 @@ ta404fkqv.duckdns.org
 ta4n643o3p3ar.com
 ta53.xyz
 ta6zbz.duckdns.org
+ta823e5r15w085x.cfd
 taaaaaaaakbet90.click
 taaaaaaakbet90.click
 taahht.com
@@ -428948,6 +428975,7 @@ tarmkoopmarhghdaaktto.blogdns.com
 tarmkoopmarkdgh.from-ia.com
 tarmkoopmarket-onl.blogdns.com
 tarmkoopmarketccv.blogdns.com
+tarmkoopmarketcecev.blogdns.com
 tarmkoopmarketonline.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
@@ -428995,6 +429023,7 @@ tarmkopsdggqonlinemah.doesntexist.com
 tarmkopsdsanaldaonlyn.is-certified.com
 tarmkopsdsanaldaonlynda.dyndns-office.com
 tarmkopsghkm.serveftp.org
+tarmkosgmark.shacknet.biz
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
 tarmkpmarkonlinsgg.dyndns-pics.com
@@ -429844,6 +429873,7 @@ tc525ctup.duckdns.org
 tc62be09ndlu4mhoikx.duckdns.org
 tcache.ml
 tcadalet.com
+tcadaletbirim.org
 tcadli.org
 tcadlimahkeme.org
 tcadliye.net
@@ -437373,6 +437403,8 @@ tkkoopalisveris.app
 tkkoopjet.com
 tkkoopmarket.cfd
 tkkooponline.vercel.app
+tkkopindrimson.giize.com
+tkkopsongun.giize.com
 tkksgabasvuru.work
 tkktkktkklnsslnkknn.com
 tkktktklaspsrlurklm.com
@@ -446908,6 +446940,7 @@ trmagazafirsat.org.tr
 trmahkemeadliye.org
 trmali.net
 trmali.org
+trmalibirim.net
 trmaliceza.net
 trmaliceza.org
 trmalidosya.net
@@ -470764,6 +470797,7 @@ vt.livehost.live
 vt0cpe.duckdns.org
 vt26g5e2.duckdns.org
 vt5kgci4.duckdns.org
+vta823e5r15w085x.cfd
 vtagp.com
 vtalorkgy.com
 vtarimbakanim.net
