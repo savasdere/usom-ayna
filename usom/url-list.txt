@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511800
+# kaynak: api | kayıt: 511832
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -4880,6 +4880,7 @@
 107.189.12.178
 107.189.14.198
 107.189.14.87
+107.189.16.215
 107.189.19.52
 107.189.24.181
 107.189.24.227
@@ -4887,6 +4888,7 @@
 107.189.26.194
 107.189.26.225
 107.189.27.179
+107.189.27.46
 107.189.28.251
 107.189.29.12
 107.189.3.174
@@ -5123,6 +5125,7 @@
 109.238.6.18/all
 109.238.86.112
 109.238.87.111
+109.238.87.4
 109.244.69.102
 109.248.144.175
 109.248.144.244
@@ -10457,6 +10460,11 @@
 157.173.118.27
 157.173.127.76
 157.180.93.7
+157.20.104.111
+157.20.104.120
+157.20.105.100
+157.20.105.107
+157.20.105.98
 157.20.182.167
 157.20.182.172
 157.20.182.177
@@ -10543,6 +10551,7 @@
 158.118.218.193
 158.160.123.117
 158.160.81.26
+158.173.51.187
 158.220.107.65
 158.220.80.157
 158.220.80.167
@@ -12545,6 +12554,7 @@
 178.128.202.28/ab4g5
 178.128.204.138
 178.128.207.153/lmaowtf
+178.128.208.35
 178.128.214.44/kuso69
 178.128.226.79/lmaowtf
 178.128.229.154/bins
@@ -12595,6 +12605,7 @@
 178.16.54.109
 178.16.54.129
 178.16.54.141
+178.16.54.222
 178.16.54.253
 178.16.54.31
 178.16.54.33
@@ -15607,6 +15618,7 @@
 193.57.138.41
 193.57.40.38
 193.57.9.155
+193.57.9.17
 193.58.122.50
 193.63.58.83
 193.8.131.223
@@ -20596,6 +20608,7 @@
 216.126.225.156
 216.126.229.166
 216.126.229.216
+216.126.231.122
 216.126.231.240
 216.126.237.71
 216.128.179.235
@@ -29208,6 +29221,7 @@
 45.76.182.154
 45.76.184.214
 45.76.184.227
+45.76.191.94
 45.76.193.171
 45.76.195.38
 45.76.206.51
@@ -41235,6 +41249,7 @@
 91.107.150.184
 91.107.174.190
 91.107.221.88
+91.108.240.156
 91.108.240.52
 91.108.244.85
 91.108.82.101
@@ -68783,6 +68798,7 @@ anariding.site
 anas.zapto.org
 anasalar.name.tr
 anasalharbi5821.ddns.net
+anasart1.abrdns.com
 anasayfa-a101.xyz
 anasayfa-coviddestegi-basvuruwebtr.com
 anasayfa-dyson.com.tr
@@ -72729,6 +72745,7 @@ aracininislemi.app
 aracinisechemen.com
 aracinisecvekirala.shop
 aracinisecyola.com
+aracinisenbelirle.com
 aracinisigortala.net
 aracinislemi.dev
 aracinizabakiyeyukleyin.world
@@ -79743,6 +79760,7 @@ avsgrouprent.com
 avsgrouprentcar.com
 avsgrouprentcar.online
 avsgrouprentfilo.com
+avsgrouprentgo.online
 avsguncel.com
 avsguncelkirala.com
 avshepyaninda.com
@@ -90146,6 +90164,7 @@ bchckyzbrmrkonli.cfd
 bchdrop.com
 bchdrop.net
 bchdrops.com
+bcihsxb8ep.ideiasinel.shop
 bcimvlilciiel.com
 bcixfqgrlwp.info
 bcjjmcellyukeleme.net
@@ -141209,6 +141228,7 @@ d37ajee9.duckdns.org
 d3913pfe.duckdns.org
 d396j.herr9x4.com
 d39f23jfph0ylk.cloudfront.net
+d39xdw70idetkz.cloudfront.net
 d3buyout.zapto.org
 d3co4r.duckdns.org
 d3f25a4c67a38ab4e76872bd98f4d648.au
@@ -255115,6 +255135,7 @@ imeisorgulamaburadan.xyz
 imekaslasiam.net
 imembers1st.duckdns.org
 imeniharconi.net
+imenkuldegerler.com
 imeowes.com
 imepki.com
 imerkezgeneleiadeleriniz.com
@@ -261592,6 +261613,7 @@ inxidiriim-aktuxell.com
 inxrmlermxfirstlarm.com.tr
 inxrmlermxfirstlarm.online
 inxrmlermxfirstlarm.xyz
+inygg5i7wd.green-pioneer.com
 inyourheadexp.com
 inzaghi.shop
 inzaghiapi.fun
@@ -291004,6 +291026,10 @@ koc-finans-tr.top
 koc-finans.online
 koc-finans.sbs
 koc-hold.pro
+koc-holding-tr.sbs
+koc-holding-tr.shop
+koc-holding.sbs
+koc-holding.shop
 kocadehre.xyz
 kocagelecegigoruyor.com
 kocakaractrafik.blogspot.com
@@ -333725,6 +333751,7 @@ nobilitylandmark.top
 nobilitystance.top
 nobilservislerim-2.sbs
 nobiweb.shop
+nobj4oztkz.roles-board.eu.cc
 nobledeals.co.ke
 noblehart.shop
 noblelinguistics.top
@@ -397787,6 +397814,7 @@ sec-check-it.top
 sec-connect00.ddns.net
 sec-connection00ch.ddns.net
 sec-connection01ch.ddns.net
+sec-journalists-customize-engines.trycloudflare.com
 sec-kabulet.website
 sec-p-t-t-a-v-m.shop
 sec-pttavm.com.tr
@@ -464453,6 +464481,7 @@ vaughn527.xyz
 vault-360-nexus.com
 vault-sentinel.com
 vault.appsuites.ai
+vault88x.secure-efficient2.su
 vaultally.com
 vaultdome.com
 vaultedchronicles.xyz
@@ -493913,6 +493942,7 @@ xx4pyyucxcghh.cn
 xx6dw5iwb.duckdns.org
 xx70w4.duckdns.org
 xx788c12f.site
+xx7dzdze4j.jailaarink.pics
 xx8chesid7.hopto.org
 xx8chesid8.hopto.org
 xx8kk1cc2.xyz
@@ -498091,6 +498121,7 @@ yatirimduyurusu.com
 yatirimegitimmerkezi.com
 yatirimekim-mobildenizbank.com
 yatirimfinans.com
+yatirimfinansman.pro
 yatirimfinansmanmenkuldegerler.net
 yatirimfirsariziraatte.com
 yatirimfirsati.top
@@ -511075,6 +511106,7 @@ zsdhi6.duckdns.org
 zsdkeb.com
 zsdlcvt-dcrt.com
 zsdyxhapgn.duckdns.org
+zsem5hkbld.thearyani.com
 zsernfl.com
 zseysmhcbr.duckdns.org
 zsf.red
