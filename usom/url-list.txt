@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 511882
+# kaynak: api | kayıt: 511888
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -68804,6 +68804,7 @@ anas.zapto.org
 anasalar.name.tr
 anasalharbi5821.ddns.net
 anasart1.abrdns.com
+anasart2.abrdns.com
 anasayfa-a101.xyz
 anasayfa-coviddestegi-basvuruwebtr.com
 anasayfa-dyson.com.tr
@@ -79851,6 +79852,7 @@ avsrentcar.net
 avsrentcarfilo.com
 avsrentfilocar.com
 avsrentkurumsal.com
+avsrezervasyon.com
 avsserradecor.com/katalog/mobile/styles/connection.php
 avssfilokiralama.com
 avsskiirala.com
@@ -92263,6 +92265,7 @@ berenfemnem.net
 berenjironi.ir
 beresor.store
 berff3788.com
+berfincicek.net
 berfinkurumu.com
 bergamasubelerinde.com.tr
 bergamasubelerinde.online
@@ -149279,6 +149282,7 @@ denizonlinektredihesapla.tk
 denizonlinem.com
 denizonlinem.net
 denizonlinem.org
+denizonlinemenum.vercel.app
 denizonlinemkontrolsistemii.gq
 denizonlineonaylikredibasvru.com
 denizonlineportal.tk
@@ -173988,6 +173992,7 @@ egibinfaz.com
 egibkamu.org
 egibkontrol.com
 egibmasak.com
+egibsicil.com
 egibsorgu.com
 egibsorgula.com
 egibsorgulama.com
@@ -315353,6 +315358,7 @@ mhrsvatandasportalekranlarimiz.duckdns.org
 mhrsvatandasportall.duckdns.org
 mhrsvatandasportalyonlendirme.duckdns.org
 mhrsvatandasrandevu.duckdns.org
+mhrsvcxbaf.sbs
 mhrsxrandevuxhxzmetleriniz3940.com
 mhrsxzcvzxc.com
 mhrsxzowskda.blogspot.com
