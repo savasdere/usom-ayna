@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 512253
+# kaynak: api | kayıt: 512270
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -5431,6 +5431,7 @@
 11.kobprastoniskarmonisyakrofbaslanmba.net
 11.olfaso.net
 11.zapto.org
+110.136.237.136
 110.143.8.89
 110.153.177.126
 110.164.57.4
@@ -8636,6 +8637,7 @@
 145.249.115.184
 145.40.126.81
 145.6.15.222
+145.63.134.94
 145.63.138.67
 145.68.65.106
 1451051634243118756.com
@@ -16489,6 +16491,7 @@
 196.251.118.205
 196.251.121.142
 196.251.122.23
+196.251.122.57
 196.251.66.201
 196.251.69.118
 196.251.69.180
@@ -39592,6 +39595,7 @@
 85.17.9.21
 85.17.9.73
 85.17.9.74
+85.187.195.76
 85.189.41.16
 85.192.37.173
 85.192.41.87
@@ -193016,6 +193020,7 @@ filegust.sbs
 filehingulsubes.sbs
 filehubspot.com
 filejurere23.hopto.org
+filekapindayiz.gleeze.com
 filekarlmilkkm.com
 filekeso.com
 filekonsonus.giize.com
@@ -338584,6 +338589,7 @@ obi3243.ddns.net
 obibayim.is-best.net
 obichniedonwload.com
 obiden.multifamilypurcheses.com
+obiiet.xyz
 obil3t.com
 obilet-app.vercel.app
 obilet-firsat.com
@@ -391993,6 +391999,7 @@ sahibinden-tr-online-alisveris.x10.mx
 sahibinden-tr-paramguvende.siparis-onayi.shop
 sahibinden-tr.e-odemeguvenli.sa.com
 sahibinden-tr.e-online-alisverislerim.sa.com
+sahibinden-tr.guvenli-alisveris-hizmet.com
 sahibinden-tr.guvenli-alisverislerim.sa.com
 sahibinden-tr.guvenlialisveris.sa.com
 sahibinden-tr.odeme-ilanlarim.sa.com
@@ -443616,7 +443623,9 @@ tractorsolicit.top
 tractprestigious.top
 tracttil.top
 tractvin.ml
+tradaletbilgi.org
 tradaletkurum.org
+tradaletsorgu.org
 traddxxx.com
 trade-analysis.info
 trade-forums.com
@@ -443730,6 +443739,7 @@ tradivexo.cfd
 tradiwiw.online
 tradli.net
 tradli.org
+tradlibilgi.org
 tradliceza.org
 tradlimahkeme.org
 tradliye.com
@@ -445174,6 +445184,7 @@ trbicense.click
 trbiinanc.com
 trbiinance.com.tr
 trbilgi.com
+trbilgikamu.org
 trbilgikaynagi.cfd
 trbilgimerkez.viewdns.net
 trbilgirehberi.cfd
@@ -446754,8 +446765,10 @@ trickyevacuation.top
 tricolissimo.ddns.net
 triconfabrication.com/wp-admin/db-config-ini.php
 tridari.org
+tridaribilgi.org
 tridaribirim.org
 tridariceza.org
+tridarikamu.org
 tridarikurum.org
 trident-sip-filter.ngrok-free.dev
 tridentgolfperformance.com
@@ -475624,6 +475637,7 @@ website6667589999.nicepage.io
 website6667809.nicepage.io
 website6668123.nicepage.io
 website66746745233.nicepage.io
+website6691572.nicepage.io
 website78855888.nicepage.io
 websitedesign.com.mm
 websitedesignhouston.com
@@ -501779,6 +501793,7 @@ yfgpbsxz.dvocacyc.ru
 yfhzmuaq.com
 yficdkonh.com
 yfifcyuiqn.duckdns.org
+yfirsatsaakmnpy.click
 yfjuapekrcofcwo.cn
 yfk3stx.duckdns.org
 yfmd.online
@@ -508374,6 +508389,7 @@ zir0ot-1ba4nks.click
 zir0ot-51b4anks.click
 zir0ot-bank1s5.click
 zir1at.fun
+zir360finans.com
 zira-a-t-bireysel-basvuru-ekran.my-homeip.de
 zira-a-t-login-page.my-homeip.de
 zira-at-basvuru-sureci.my-homeip.de
@@ -511601,6 +511617,7 @@ ztrasattass.nicepage.io
 ztrattata.nicepage.io
 ztrcdbjzha.wcnv20.cn/instagram-me
 ztrolieawt.duckdns.org
+ztrrestes.giize.com
 ztrrkt-katlim.cfd
 ztrtrtdsryl.cfd
 ztrtrtryl.cfd
