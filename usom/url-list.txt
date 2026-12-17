@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 512303
+# kaynak: api | kayıt: 512308
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -253822,6 +253822,7 @@ ilan-sepetleri-burda.com
 ilan-sepetlerimiz-alisveris.com
 ilan-sepetlerimiz-burada.com
 ilan-servis.com.tr
+ilan-servisi.online
 ilan-siparis-servisi.online
 ilan-siparis-tr.online
 ilan-siparis.com
@@ -290275,6 +290276,7 @@ kmpnyaasnnnfrsattlrrrbsvrr.live
 kmpnyaasonfirsaattbsvrr.art
 kmpnyaasonfirsaattbsvrr.info
 kmpnyaasonfirsaattbsvrr.online
+kmpnyabasv4523.online
 kmpnyabasvr4219.online
 kmpnyabasvurckls.live
 kmpnyabasvurckls.pro
@@ -400831,6 +400833,7 @@ sen-yeterki-benimse.com.tr
 sen3dn.is-best.net
 sen8yukleme.22web.org
 senabutik.online
+senacicek.net
 senaclient.ddns.net
 senafreecs.ddns.net
 senaidatiadenial.net
@@ -440404,6 +440407,7 @@ top21subatsiparisleri.cloud
 top30b.duckdns.org
 top5value.com
 topacecourt.com
+topadi.com
 topaktuella101urunm.com
 topametek.com
 topanswertips.info/psndhftwd
@@ -503252,6 +503256,7 @@ ykmspvu.com
 ykndaasncaerece543.online
 ykndaasncaerece543.pro
 ykndaasonacerecek5263.online
+ykndasnaserecek4214789.online
 ykndasonace45430.online
 ykndasonacerece5436.online
 ykndasonaecekkj4328.online
