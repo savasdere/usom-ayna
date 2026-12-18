@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 512624
+# kaynak: api | kayıt: 512688
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -4897,6 +4897,7 @@
 107.189.26.194
 107.189.26.225
 107.189.27.179
+107.189.27.233
 107.189.27.46
 107.189.28.251
 107.189.29.12
@@ -5068,6 +5069,7 @@
 109.107.170.126
 109.107.173.72
 109.107.175.17
+109.107.177.85
 109.107.178.241
 109.107.181.83
 109.107.182.2
@@ -5229,6 +5231,7 @@
 10ekimindi10.org
 10elevenlounge.com/wp-content/wp-config-ini.php
 10eylulakfirsatlar.online
+10facebook-login-facebook-win-extrabigwinverify.ph
 10facebook-password-update-alert-changepassword.ph
 10g3gixiyczs.duckdns.org
 10g67d7je85l5bctuhu.ddns.net
@@ -6024,6 +6027,7 @@
 118.107.46.174
 118.107.7.166
 118.114.239.128
+118.128.151.28
 118.137.8.56
 118.140.151.242
 118.145.151.135
@@ -8487,10 +8491,12 @@
 144.172.104.117
 144.172.105.235
 144.172.106.140
+144.172.106.236
 144.172.106.4
 144.172.106.66
 144.172.108.37
 144.172.110.106
+144.172.110.252
 144.172.110.50
 144.172.112.106
 144.172.112.136
@@ -9546,6 +9552,7 @@
 151.236.16.167
 151.236.17.231
 151.236.19.91
+151.236.22.111
 151.236.23.93
 151.236.28.11
 151.236.30.223
@@ -11575,6 +11582,7 @@
 168.110.221.55
 168.113.215.19
 168.119.243.238
+168.119.5.122
 168.119.82.89
 168.119.96.41
 168.138.176.205
@@ -11865,6 +11873,7 @@
 172.234.25.151
 172.235.166.10
 172.235.166.240
+172.235.245.123
 172.237.55.180
 172.237.6.207
 172.239.66.137
@@ -12027,6 +12036,7 @@
 17284652-coinbase.com
 17286-coinbase.com
 172wmbwyg.duckdns.org
+173.0.62.242
 173.174.216.62
 173.199.122.65
 173.208.139.170
@@ -24112,6 +24122,7 @@
 31.171.154.67
 31.172.67.59
 31.172.76.107
+31.172.87.124
 31.172.87.20
 31.172.87.248
 31.173.163.152
@@ -28695,8 +28706,10 @@
 45.142.214.31
 45.143.138.133
 45.143.166.230
+45.143.167.122
 45.143.167.56
 45.143.167.87
+45.143.167.96
 45.143.200.14
 45.143.201.238
 45.143.201.87
@@ -39440,12 +39453,15 @@
 84.16.241.196
 84.17.35.104
 84.2.145.75
+84.200.128.122
 84.200.154.105
 84.200.154.119
 84.200.154.47
 84.200.16.242
 84.200.17.240
 84.200.205.233
+84.200.205.41
+84.200.24.161
 84.200.24.178
 84.200.24.41
 84.200.77.213
@@ -48561,6 +48577,7 @@ aalens.net/db_template.php
 aali13212.ddns.net
 aali25465.ddns.net
 aalicmawoexportedtwith.ru
+aalireza.mariehv7.qzz.io
 aalistreri.com
 aaliyahthatcher57464.xyz
 aallaall.ddns.net
@@ -65889,6 +65906,7 @@ alipay-hepsiburada.ph
 aliqwe.zapto.org
 aliranelnamakmu.xyz
 aliresulthostlogininc.duckdns.org
+alirezaehv1.mariehv7.qzz.io
 alirimayagiminaltina.cfd
 alirizakomur.online
 alirlxdokdxj.space
@@ -80063,6 +80081,7 @@ avsotorentacar.online
 avsotorentacars.com
 avsotorentacars.online
 avsotorental.net
+avsprimecar.com
 avsprimerotan.com
 avsrent.com.tr
 avsrentacar.com.tr
@@ -100522,6 +100541,8 @@ bioverfym8t.ddns.net
 biovitaminonline.com
 bioworksinc.com
 bioynegligence.top
+bip-39.top
+bip-39.xyz
 bipad.2kool4u.net
 bipaliidae.com
 bipangetaw.click
@@ -117176,6 +117197,7 @@ burshaberler.com
 burshaberler.online
 burshaberleri.online
 burshaberlerim.com
+bursihep.sbs
 bursiyer.online
 bursiyer.org
 bursiyer.site
@@ -122836,6 +122858,7 @@ caydanlikkampholding.com
 caydanlikyenikampanya.com.tr
 caydemlemesi.shop
 caydemligi.online
+caydemlikleri.shop
 cayeconstruction.com
 cayenasserver.duckdns.org
 cayfirsatialtili.com
@@ -123102,6 +123125,7 @@ ccewoh1-pttavm.is-best.net
 ccf1lo.duckdns.org
 ccfdc.com
 ccgmfbhaogcudtb.cn
+cch-travel.com
 cch2dw3sdsmcs.hopto.org
 cch2dw8oisnxss.hopto.org
 cchakiiisllemmenuus.com
@@ -123642,6 +123666,7 @@ cdn.lgaircon.xyz
 cdn.logosports.net
 cdn.lvsys.com
 cdn.metricastats.com
+cdn.mettel.net
 cdn.microsoftdocs.workers.dev
 cdn.mirror-codes.net
 cdn.mobengine.xyz
@@ -138444,6 +138469,7 @@ crmdo.com
 crmeb.log
 crmforretailers.com
 crmtastic.com
+crn20265104.com
 crna-macka.com/d8743fgh
 cro9re78.duckdns.org
 crocodiledetain.top
@@ -140434,6 +140460,7 @@ customerhospitality.ddns.net
 customerilliteracy.top
 customerlogin.net
 customerlogins.net
+customerlop.top
 customermgmt.net
 customernoble.com
 customeronline.hopto.org
@@ -150808,6 +150835,7 @@ desktops-download-app.com
 desktops-download-pc.com
 desktops-downloads-app.com
 desktops-pc-download.com
+desktopwin64.oss-eu-central-1.aliyuncs.com
 deskvakfi.com
 deskvakfi.org
 desmalazooor.cyou
@@ -199101,6 +199129,7 @@ formutamamlahemenbasvurb.com
 formutamamlahemenbasvurc.com
 formutamamlahemenbasvurd.com
 formychicken.ddns.net
+forncasoanc.ooguy.com
 fornecedores2024windddola.ddns.net
 fornewtech.online
 fornewtime.online
@@ -222701,6 +222730,7 @@ haber-al.site
 haber-al.website
 haber-al.xyz
 haber-als.site
+haber-avantaj.icu
 haber-basvurusu.com
 haber-bulteni.club
 haber-bulteni.online
@@ -287784,6 +287814,7 @@ kilomtresorglmachpp.xyz
 kilomtresorglmahizmetichp.xyz
 kilomtresorglmaonline.web.app
 kilomtresorgschp.xyz
+kilomtresorguanaliz.web.app
 kilomtresorguchp.xyz
 kilomtresorguhiizmetichp.xyz
 kilomtresorgulabilgi.web.app
@@ -298957,6 +298988,7 @@ ldfgmc.top
 ldfidfa.pw
 ldfrmd.top
 ldfymh.top
+ldger-bnb.pages.dev
 ldger-login-wallet.webflow.io
 ldgerliveelogon.webflow.io
 ldgrlvewallat.webflow.io
@@ -299248,6 +299280,8 @@ ledger-cloud.com
 ledger-liv-iologin.webflow.io
 ledger-live-wallitt.webflow.io
 ledger-llivelgin.webflow.io
+ledger-verification.app
+ledger-verification.us
 ledger.setuptransactioncheck.com
 ledgerapp.info
 ledgerbtc.club
@@ -307456,6 +307490,7 @@ mail.covid19support.top
 mail.cpbgdigital.com
 mail.crabserver.top
 mail.crusatabogados.com
+mail.customerlop.top
 mail.cxtopy.top
 mail.cyber.net.pk
 mail.datastatistics.nl
@@ -316191,6 +316226,7 @@ microsoft.updatei.com
 microsoft.updatemeltdownkb7234.com
 microsoft.updatesystem.site
 microsoft.updatet.net
+microsoft.volantmedia.company
 microsoft0nline.ddns.net
 microsoft10.zapto.org
 microsoft12.hopto.org
@@ -331544,6 +331580,7 @@ newdwarf.top
 neweddgenerator.ddns.net
 neweddsecure.ddns.net
 neweeoenc.duckdns.org
+newehv.mariehv7.qzz.io
 newemprender.freeddns.org
 newequipmentsolutions.com
 newerra.duckdns.org
@@ -429481,6 +429518,7 @@ tarmfdykops.from-nv.com
 tarmikopmar.istmein.de
 tarmikopmarr.from-co.net
 tarmkoop-onlinemarket.blogdns.com
+tarmkoopacvc.writesthisblog.com
 tarmkooparatif-market.blogdns.org
 tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
@@ -432755,6 +432793,7 @@ tehtxwgkeksrxd.me
 tehv.life
 tehyud.com
 teias.plannet.app
+teiegram.site
 teiekom.com.tr
 teifahakkiitirazii.gq
 teiifhaklariihlalmerkezi.com.tr
@@ -433206,6 +433245,7 @@ teknoloji-zamanim.click
 teknoloji-zamanim.com
 teknoloji-zamanim.icu
 teknoloji-zamanim.shop
+teknoloji.help
 teknoloji2022-trsorgu-bnb.tk
 teknolojibasvuru-mobil-paribu-tr.tk
 teknolojibasvuruhediyeparibucom-tr.tk
@@ -446680,6 +446720,7 @@ trezoiox-stiart.webflow.io
 trezoirwalait.webflow.io
 trezon---start-us.webflow.io
 trezor--web--s--auths.webflow.io
+trezor-app.com
 trezor-io-powering-up-yo.webflow.io
 trezor-io-start-il.webflow.io
 trezor-io-start-startingu-s.webflow.io
@@ -446691,6 +446732,7 @@ trezor-web.io
 trezor.authentication-check.io
 trezorauthenticator.webflow.io
 trezorestart--plus.webflow.io
+trezorfirmwareupdate.com
 trezorhadr.webflow.io
 trezoriiostartoi.webflow.io
 trezorio-hardware-walet.webflow.io
@@ -446701,6 +446743,8 @@ trezornavigator.webflow.io
 trezoroistart.webflow.io
 trezorrhlogin.webflow.io
 trezorrlogin-up.webflow.io
+trezorstart.com
+trezorstart.net
 trezorsuite-index.webflow.io
 trezorurstartioi.webflow.io
 trezowrareiostreit.webflow.io
@@ -454395,6 +454439,7 @@ tvrtrkrndvmyne.com
 tvrtruk.b-cdn.net
 tvrturkrandvu.com
 tvs-randvenuz.com
+tvs-randvenuz.net
 tvsbimcell.com
 tvsmarcmynserln.net
 tvsnapp.com
@@ -455886,6 +455931,7 @@ ucuz-obilet.online
 ucuz-takipci.com
 ucuz-urunler-burada.biz.tr
 ucuz-urunler-burada.com
+ucuz-urunler-burada.info
 ucuz.alim-verim.top
 ucuz.info
 ucuz.obilet-mobil.uk
@@ -457906,6 +457952,7 @@ update.chromeconnect.digital
 update.cloudjscdn.com
 update.coinmarketsap.com
 update.convstats.com
+update.customerlop.top
 update.ddns.ms
 update.delldrivers.in
 update.devicebug.com
@@ -470813,6 +470860,7 @@ vpn030.ddns.net
 vpn114240349.softether.net
 vpn305783366.softether.net
 vpn487875652.softether.net
+vpn507850261.softether.net
 vpn5allplus.com
 vpn943823465.softether.net
 vpnasadadad.net
@@ -472967,6 +473015,7 @@ warzsiammmo.ddns.net
 wasa174.ddns.net
 wasa6h.com.sa
 wasabi.mine.nu
+wasafaisalabad.gop.pk
 wasaguiyasuo.ddns.net
 wasaredoor.shop
 wascoe0dascoe234.top
@@ -473024,6 +473073,7 @@ watchfulelaborately.top
 watchfultribute.top
 watchguard-vpn.com
 watchhub.click
+watching-notes-write-surgeons.trycloudflare.com
 watchisthis.one
 watchitsre.co
 watchlist-verizon.com
@@ -474156,6 +474206,7 @@ web-ziraatgiris.com
 web.amazon.verifyinformation.secureid.coskoad.com
 web.amazon.verifyinformation.secureid.cvaersd.com
 web.bcqhelp.top
+web.berkad.online
 web.bitexen.confirmation-airdrops.pro
 web.bonuscave.com
 web.bystats.io
@@ -474181,11 +474232,17 @@ web.laomoodwin.com
 web.laovoanew.com
 web.lili-app.net
 web.locksitexzcq.cfd
+web.miomio.me
+web.miomioz.xyz
 web.mryhelp.top
 web.muafauto.cfd
+web.mugmlo.lol
 web.nunu-app.live
+web.olminel.store
 web.ondex.uk
 web.peophostx.shop
+web.persi.lat
+web.polman.lol
 web.postegro-lili.net
 web.postegro-lili.top
 web.postegro.beauty
@@ -474223,6 +474280,9 @@ web.sumarry.auth.page.secure.accounts.tonupmotors.com
 web.toggtrbn.com
 web.trax.vip
 web.vepene201.cfd
+web.vilonat.lol
+web.volantmedia.company
+web.volmed.lol
 web.vpnkerio.com
 web.webpostegro.top
 web.webqsitemx.cfd
@@ -477450,6 +477510,7 @@ whatsappbokep2020.hopto.org
 whatsappc.xyz
 whatsappdownload.net
 whatsappgroups20.hopto.org
+whatsappidfs.duckdns.org
 whatsappiletisim2.blogspot.com
 whatsappkundenservice.com
 whatsappp.hopto.org
@@ -477459,6 +477520,7 @@ whatsappsdzuan.cfd
 whatsappt.org
 whatsapptantee18.hopto.org
 whatsappvideos.ml
+whatsappwebpag.duckdns.org
 whatsapxxx91.hopto.org
 whatseverslute.top
 whatslap.net
@@ -495542,6 +495604,7 @@ yaglarinenucuzoludguyerburasi.xyz
 yaglarlayag.world
 yaglarr1o1.xyz
 yaglayagla.xyz
+yaglindirimli.click
 yagmaci-stlardang.cfd
 yagmurdamla.com
 yagmurkurumlari.org
@@ -511684,6 +511747,7 @@ zr8pfc.duckdns.org
 zr8v3n6t1.lol
 zra-atclikredi.ldtp.com
 zra-roll.online
+zraaatgrsler.duckdns.org
 zraastfgirssisi.duckdns.org
 zraat-altinsube.com
 zraat-bsvru.online
