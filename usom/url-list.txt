@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 512849
+# kaynak: api | kayıt: 512859
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -74926,6 +74926,7 @@ arorasatisonline.com
 aroratr.com
 aroraturkiyesatis.com
 aroraurunleri.com
+arorayedekparcalarim.com
 arorayedekparcalarisatis.com
 arorayedekparcalistesi.com
 arorayedekparcamagaza.com
@@ -152223,6 +152224,7 @@ devletbasvuru-kanalimiiz.com
 devletbasvuru-kanaliniz.com
 devletbasvuru.org
 devletbasvuruformugiris.com
+devletbasvurukapisigovtr.cfd
 devletbasvurukapisigovtr.sbs
 devletbilgikapisi.blog
 devletbizim-destekleri.com
@@ -217622,6 +217624,7 @@ grsislmlrikzndakbnk1.online
 grskmpnyduyurular.cloud
 grsldnm1.dnmdesashdas.click
 grslerbnlogintronline.com
+grsleronlna.duckdns.org
 grslritrdvvtl-onlinebasvur.com
 grslrnbsvrldgekrn50.com
 grsmgirisbllmenuonlineislem.net
@@ -239537,6 +239540,7 @@ hhhkekkekkek.hopto.org
 hhhmach.ddns.net
 hhhomesterooid.com.tr
 hhhommenestlerdeqnbfirsatlarr.cloud
+hhhphle6ksvvehh.mytunnel.org
 hhhttpmarktalisalisgrouptr.com
 hhhxgggssss--yuklemeler.blogspot.com
 hhhzlcasrgulama.click
@@ -243947,6 +243951,7 @@ hmlgsx-hwsxptav.com
 hmlink.cloud
 hmlknat.net
 hmllnaknta.net
+hmlnktan.net
 hmlsu61fh.duckdns.org
 hmm-asskpnya-stari-hfta.xyz
 hmm2235.zapto.org
@@ -429584,6 +429589,7 @@ tarimkooperatifmarketi.cfd
 tarimkooperatifmarkette.cfd
 tarimkoopmarket.sbs
 tarimkoopmarketalisverisi.online
+tarimkoopmsfc.blogspot.com
 tarimkooptegel.duckdns.org
 tarimkoperatfmarketonlinee.blogspot.com
 tarimkoperatifi.online
@@ -444989,6 +444995,7 @@ traktor-kampanyasi.online
 traktor65dsaf.nicepage.io
 traktordestek.com.tr
 traktordestek.xyz
+traktorfamlla.duckdns.org
 traktorfirsat20ekim.duckdns.org
 traktorherzamanso.duckdns.org
 traktoricingir.duckdns.org
@@ -453905,6 +453912,7 @@ tuvaracmuaynesistemleri.com
 tuvarascmuy.it.com
 tuvaslaturtuv.com
 tuvastuvastuv.com
+tuvastuvlaaatuv.com
 tuvayashepexida.com
 tuverandevuolustur.com
 tuvexlo.cfd
@@ -471691,6 +471699,7 @@ vufrgunzamanidir.tk
 vufyqa.asia
 vugca.cn
 vugufere-filospdere.lol
+vugufueredesedelilosede.pics
 vuguhudere-redesede.lol
 vuguhuferedelilosed.lol
 vuguhufuere-redesedeli.lol
@@ -498284,6 +498293,7 @@ yapkredi-internet.com
 yapkredi-internetsubesi.com
 yapkredi-iweb.com
 yapkredi-online-sube.com
+yapkredi-tr.com
 yapkredi.com
 yapkredi.com.tr
 yapkredi.net
