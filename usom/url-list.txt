@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 512799
+# kaynak: api | kayıt: 512817
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -53995,6 +53995,7 @@ adaminhasidd.store
 adamity-elseyou.xyz
 adamn765.ddns.net
 adamnews.for.ug
+adamodam.com
 adamolunlaaan.cfd
 adamolunlennn-8ab123501587.herokuapp.com
 adampender.com//db_template.php
@@ -72914,6 +72915,7 @@ aracim360-portal.online
 aracim360.vercel.app
 aracim360.xyz
 aracim360bakiye.cfd
+aracim360portal.online
 aracimadreseteslim.xyz
 aracimadresimde.xyz
 aracimadresimdeolurmu.store
@@ -83239,6 +83241,7 @@ baehbro.duckdns.org
 baekran.net
 baekwoonvill.com
 baelandworld.com
+baerbdfb.giize.com
 baerhcbc.giize.com
 baeumer.duckdns.org
 baew.info
@@ -102762,6 +102765,7 @@ birniluferferverdim.blogspot.com
 biroalsiaktu.com
 birolalimisterdim.sbs
 birosanfkgv.site
+birotofilo.com
 biroulementres.zapto.org
 biroybirhayatsiddeteson.com
 birpaparasitesi.com
@@ -193231,6 +193235,7 @@ fileetnmilka.com
 fileexpress724market.rest
 filefactory.online
 filefastdata.com
+filegenelurunler360market.rest
 filegunsnubizhhizmet.giize.com
 filegunsonuhizmetleri.giize.com
 filegust.sbs
@@ -195713,6 +195718,7 @@ firsatkuyrugular2.com
 firsatkwtrytncamp.net
 firsatkwttyoudat.net
 firsatkwtyoulikeday.net
+firsatl-kapidalarsimdi.click
 firsatl-kapidalarsimdi.online
 firsatlab.xyz
 firsatlakampanyam.net
@@ -199096,6 +199102,7 @@ formjack.top
 formkapisi.com
 formlar-devlethibeleri.com
 formlar-edevletiadebasvuru.com
+formlartokibasvuru.info
 formm.xyz
 formmerkezi-iade.com
 formolustur.info.tr
@@ -210944,6 +210951,7 @@ gibgov.com
 gibgov.site
 gibgovern.biz.id
 gibgovern.my.id
+gibgovernn.web.id
 gibgovre.web.id
 gibgovrem.biz.id
 gibgovrem.my.id
@@ -228403,6 +228411,7 @@ hangten.tech
 hangwhirl.top
 hangxiki.hopto.org
 hanheningwil.com
+hanhirdavat.com.tr
 hani-gectik-geldikten-onceden-gorun-bakin-yetis.online
 hani-nerden-gectigimizi-onceden-gorun-karar-verin.online
 hanianufs4.net
@@ -274188,6 +274197,7 @@ jh9mga.duckdns.org
 jhabv.com
 jhalkbank.com
 jhasgla3ncfer.com
+jhashdhsahdas.online
 jhasnzbnx.click
 jhbghlmjhfejbaj.top
 jhbjbhh.duckdns.org
@@ -281340,6 +281350,7 @@ kapida-youvia.cyou
 kapida-zenlora.cfd
 kapida-zenorix.cfd
 kapida.mobi
+kapida.workers.dev
 kapida1-0-1.store
 kapida10.store
 kapida101-firsatlar.site
@@ -292677,6 +292688,7 @@ koonadance2.com
 kooo.gq
 koop-aralktn.duckdns.org
 koop-web.imthebestimthegod.app
+koop.life
 kooparatifmarketonline.unaux.com
 koopazar.com
 koopera-afmarketlnd.dynathome.net
@@ -300875,6 +300887,7 @@ linda991.duckdns.org
 lindabungalov.com
 lindacarmical.com
 lindacolor.com
+lindafilorentacar.com
 lindafromhr.ddns.net
 lindarentacar.com
 lindawolfe32.xyz
@@ -379872,6 +379885,7 @@ randuman.webredirect.org
 randumanduman.co
 randumanduman.net
 randumhemn.b-cdn.net
+randuvuturturk.lol
 randv-kontlr-etmek-m.web.app
 randvalsanaxd.net
 randvcerlas.net
@@ -384687,6 +384701,7 @@ rezervasyon.loan
 rezervasyonanindasizle.net
 rezervasyonaracbirimi.online
 rezervasyonbirimileri.nl
+rezervasyonchide.com
 rezervasyongarenta.com
 rezervasyonkiralamaislemi.online
 rezervasyonkonuma.online
@@ -429296,6 +429311,7 @@ tapsdrsndabursds.store
 tapswapusdt.vip
 taptapsendapk.com
 taptapsendexchange.com
+taptapss.web.app
 taptaptap.online
 taptaptappp.web.app
 tapthetap.store
@@ -460739,6 +460755,7 @@ uygunode.com
 uygunodeme.tk
 uygunodemelidestek.click
 uygunoranaltayertsfrdkndkz.page
+uygunotocar.com
 uygunotokiralama.net
 uygunotokiralama.online
 uygunpaket.store
@@ -468092,6 +468109,7 @@ vesasasan.net
 vesecase.com/support/form.php
 vesinhchavi.com
 vesirapolgo-tudore.lol
+vesorskansca23.theworkpc.com
 vespatch-lybr.ink
 vesperavillas.com
 vesperiskindagoated.hopto.org
