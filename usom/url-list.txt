@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 512880
+# kaynak: api | kayıt: 512898
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -125156,6 +125156,7 @@ cepkontoryuklemeci.net
 cepkotnroykleme.net
 cepkurulumu.com
 cepledirekal.com
+ceplesokyanlnda.com
 ceplicepgirisi.com
 ceplte-sok.lol
 cepltesolkmalrktl.lol
@@ -154592,6 +154593,7 @@ dijitalekranziraat.sbs
 dijitaleozel-denizacik.com
 dijitalesube-denizacik.com
 dijitalesubegiris.com
+dijitaletkinlik.online
 dijitalfast-hizal.duckdns.org
 dijitalfast-hizlikampanya.duckdns.org
 dijitalfast-kampanya.sbs
@@ -219331,6 +219333,7 @@ guncelsubem-halkbank.com
 gunceltanitimlireklam.xyz
 gunceltarife.com
 gunceltasitvergisiodeme.com
+guncelteklifimiz.abrdns.com
 gunceltelefonindirm.online
 gunceltrendyoladres.com
 gunceltrendyoladresi.com
@@ -251403,6 +251406,7 @@ ibo.ddns.net
 ibodktpyok.duckdns.org
 ibofdeocsuic.ddns.net
 ibolwh.duckdns.org
+ibotatlisescigkofte1454nk.duckdns.org
 ibotaxi.za.com
 ibovelidarsdsa.online
 iboxmit.com
@@ -292758,6 +292762,7 @@ kooperatiftenhalka.sbs
 kooperatifweb.sbs
 kooperttarim.dnsalias.com
 kooperttarimd.dnsdojo.com
+koopguntkmey.duckdns.org
 koophandelregister.ddns.net
 koophandelweb.ddns.net
 koopmarket.sbs
@@ -292765,6 +292770,8 @@ koopmarkett2024.com
 kooponline.vercel.app
 koopt.cyou
 koopt.tr
+kooptkabsntremy.duckdns.org
+kooptkgunmartin.duckdns.org
 kooptrmgunbin.giize.com
 koopuretim.online
 koora-egypt.com
@@ -292794,6 +292801,7 @@ koperatflndmrlerid.blogdns.net
 koperatfrklamlariylamaho.est-le-patron.com
 koperatiftarim.cloud
 koperatm-marked.blogdns.com
+koperatmdlerd.blogdns.com
 kopereretfnifmarked.dyndns-blog.com
 kopermatflndmrlrnde.cechire.com
 kopermatfmarketd.dnsalias.com
@@ -293295,6 +293303,8 @@ kpkhgss.com
 kpkkxbj12477569.ua
 kpkpejy5137640.ua
 kpkqrbb13526248.ua
+kpkratafirmrtarmarkekkvk.blogdns.com
+kpkratafirmrtarmmrarked.blogdns.com
 kpksjoy5399784.ua
 kpksplcgccdfkfl.su
 kpkxbcr6448257.ua
@@ -315512,6 +315522,7 @@ mhbn59g.duckdns.org
 mhbsvurum2.net
 mhburdagln.shop
 mhbwrlftxs.duckdns.org
+mhcanmhhzli.cfd
 mhcbsdfgs.art
 mhcese.netlify.app
 mhcjuvqrehgradmbkv10qri.ddns.net
@@ -315820,6 +315831,7 @@ mhrsgovvtr.net
 mhrsgovvtrr.cfd
 mhrsgovvtrr.lol
 mhrsgovvtrr.online
+mhrsgovvtrr.xyz
 mhrsgovvtrrr.online
 mhrsgovvttrr.lol
 mhrsgvtr.lol
@@ -398308,6 +398320,7 @@ sdgsdgds.duckdns.org
 sdgsdgsdgsd.click
 sdgtmq.top
 sdhafdhafa1.lol
+sdhahshdhasd992sad.click
 sdhbqhjbhlu.org
 sdhdfbdfg.conparstraknolaskinorya.net
 sdhfjksdhfjksdh.biz.ua
@@ -411625,6 +411638,7 @@ skojkaskaa.cfd
 skok2w.servegame.com
 skokcepuygulamasi.lat
 skolibri13.azureedge.net
+skolterna.one
 skoltmkrkmckmzyfkymxc.org
 skool.ddns.net
 skoop.ddns.net
@@ -429673,6 +429687,7 @@ tarmikopmar.istmein.de
 tarmikopmarr.from-co.net
 tarmkoop-onlinemarket.blogdns.com
 tarmkoopacvc.writesthisblog.com
+tarmkoopacvckurtlarvadi.cechire.com
 tarmkooparatif-market.blogdns.org
 tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
@@ -429739,6 +429754,7 @@ tarmkopsdsanaldaonlyn.is-certified.com
 tarmkopsdsanaldaonlynda.dyndns-office.com
 tarmkopsghkm.serveftp.org
 tarmkopsmar.duckdns.org
+tarmkopson.giize.com
 tarmkopsvcc.is-found.org
 tarmkosgmark.shacknet.biz
 tarmkpmarkonlin.blogdns.com
@@ -498297,6 +498313,7 @@ yapkrdi.com
 yapkrdiiyniyll.vercel.app
 yapkrdiyniyill.vercel.app
 yapkrdl40000-swkekwdskdks.com
+yapkrdl40000-swkekwdskdks.shop
 yapkred-9yan.com
 yapkred-izae.com
 yapkred.com
@@ -502392,6 +502409,7 @@ yfgpbsxz.dvocacyc.ru
 yfhzmuaq.com
 yficdkonh.com
 yfifcyuiqn.duckdns.org
+yfilekalsin.giize.com
 yfirsatsaakmnpy.click
 yfjuapekrcofcwo.cn
 yfk3stx.duckdns.org
