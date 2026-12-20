@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 512943
+# kaynak: api | kayıt: 512955
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -47839,6 +47839,7 @@ a1o1indir.duckdns.org
 a1o1indirim.blogspot.com
 a1o1indirim.com.tr
 a1o1indirim.online
+a1o1indirim.vercel.app
 a1o1indirimburada.shop
 a1o1indirimburalardadir.click
 a1o1indirimkapinda.com
@@ -66042,6 +66043,7 @@ alisveris-market.online
 alisveris-marketi.online
 alisveris-marketplace.online
 alisveris-merkezi.com
+alisveris-mobil-extra-tr.mobilalisveristr.top
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
 alisveris-mobil-sepet-online-siparis.onlinesepet.store
 alisveris-mobil-sepet-tr.cebimde.store
@@ -154308,6 +154310,7 @@ dijital-mobilvakif.tk
 dijital-online.website
 dijital-onlinehizlisiparis.sbs
 dijital-onlinesiparis.sbs
+dijital-para.online
 dijital-paribu.cf
 dijital-paribu.ga
 dijital-passwordentrypersonal.click
@@ -154494,6 +154497,7 @@ dijitalbireyselweb-ziraat.com
 dijitalbireyselweb-ziraatmobil.com
 dijitalbirlik.art
 dijitalbirysel.net
+dijitalblok.online
 dijitalborsa-tr.com
 dijitalborsa.online
 dijitalborsatr.com
@@ -190407,6 +190411,7 @@ farketmez36.sbs
 farketmez37.cfd
 farketmez37.cyou
 farketmezalbi.xyz
+farketmezccaffetmez.xyz
 farketmezkkatilimkatiliminiziyapinan.cloud
 farketmezlerdeyizbasvuru.com
 farketttasfsaggg.com
@@ -197557,6 +197562,7 @@ flashbasvurugiris234633243.sbs
 flashbasvurugiris451203.sbs
 flashbasvurugiris543453.sbs
 flashbasvurular1212356.sbs
+flashbasvurular123413256.sbs
 flashbasvurular1254356.sbs
 flashbasvurular234653256.sbs
 flashbasvurular89456.sbs
@@ -294934,6 +294940,7 @@ krinzhodom.com
 kripto-btc-turkbonus20.com
 kripto-btcturk.com
 kripto-btcturkpro.com
+kripto-coin.online
 kripto-hesap.com
 kripto-token.online
 kripto.ac
@@ -299872,6 +299879,7 @@ leqxruw1mcwf.storage.googleapis.com
 lerarabidinc.ru
 leravindatone.top
 lerazalupahohol.ddns.net
+lerek12.site
 lererikal.org
 lergc.com
 lerhgss.com
@@ -302655,6 +302663,7 @@ loc2-caixabank.ddns.net
 loc20-caixabank.ddns.net
 loc9-caixabanke.ddns.net
 locaal.navybd-gov.info
+locachecker.site
 local-agreeable-parrotfish.glitch.me
 local-ak-basvuru.com
 local-invest.info
@@ -333617,6 +333626,7 @@ nitix.click
 nitlebuf.com
 nitrahud.shop
 nitranyypg.duckdns.org
+nitrodevran.sbs
 nitrog.ddns.net
 nitrogenbureaucracy.top
 nitrogencollide.top
@@ -353981,6 +353991,7 @@ panel.vargakragard.se
 panel.x00x.online
 panel.yilmazpanel.xyz
 panel33.beget.tech
+panelabi-52345.top
 panelabi.top
 panelabi.xyz
 panelabi1.xyz
@@ -418237,6 +418248,7 @@ speedtransport.in
 speedv12knup.ddns.net
 speedvip1.click
 speedy.sbs
+speedydevran.sbs
 speedygonzales.xyz
 speedymarker.com
 speedymax.shop
