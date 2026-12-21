@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 513181
+# kaynak: api | kayıt: 513219
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -12848,6 +12848,7 @@
 179.43.176.17
 179.43.176.41
 179.43.176.60
+179.43.185.226
 179.43.186.214
 179.43.187.133
 179.43.187.84
@@ -18241,6 +18242,7 @@
 2-wave.com
 2-yilbinancekilismobilbasvuru-com.ml
 2.14.82.210
+2.152.86.245
 2.178.120.112
 2.21.7.180
 2.222.167.138
@@ -20631,6 +20633,7 @@
 213.209.159.55
 213.21.220.222
 213.21.239.62
+213.210.58.97
 213.226.100.140
 213.226.117.55
 213.226.123.104
@@ -21198,6 +21201,7 @@
 22213212254122455122455224595.xyz
 22213212254122455122455224596.xyz
 22213212254122455122455224597.xyz
+22213212254122455122455224598.xyz
 222135434.cloud
 222152145212511.duckdns.org
 2221545225622.duckdns.org
@@ -28785,6 +28789,7 @@
 45.144.31.57
 45.144.52.239
 45.144.53.145
+45.145.12.163
 45.145.185.17
 45.145.185.229
 45.145.185.85
@@ -35717,7 +35722,9 @@
 6ayfaizresize.xyz
 6aypfizersiz.xyz
 6b04000.consent-verify.pages.dev
+6b0424dac48f7180cfdf7931--fibabanka-pro-lp-faz2.netlify.app
 6b06e8pe.duckdns.org
+6b180712c6e4a77b483da9c4--fibabanka-pro-lp-faz1.netlify.app
 6b238205-7.b-cdn.net
 6b40b612.ns-u629df.shop
 6b4l8bm.duckdns.org
@@ -36589,6 +36596,7 @@
 71yilsizeozel.com
 72.11.140.243
 72.12.115.90
+72.128.36.36
 72.14.188.71
 72.15.201.15
 72.167.101.137
@@ -37701,6 +37709,7 @@
 78.153.149.90
 78.153.155.152
 78.153.5.183
+78.154.103.33
 78.155.199.199
 78.159.97.56
 78.16.53.193
@@ -40625,6 +40634,7 @@
 89.34.26.123
 89.34.26.204/fattymcgee8667
 89.34.27.168
+89.34.90.33
 89.34.90.99
 89.34.96.56
 89.35.130.116
@@ -43145,6 +43155,8 @@
 96.46.103.232
 96.62.214.212
 96.62.214.32
+96.62.217.74
+96.62.217.75
 96.62.218.59
 96.62.224.81
 96.68.219.131
@@ -91517,6 +91529,7 @@ bedavamobilinternetkampanya.blogspot.com
 bedavanetmet.com
 bedavaoyun.online
 bedavapakett.online
+bedavapanel.alwaysdata.net
 bedavapanel.com
 bedavapanel.cyou
 bedavapanel.net
@@ -115938,6 +115951,7 @@ bugunu-daha-guzel-kilmak-icin.top
 bugunu-daha-guzel-kilmak.top
 bugunucuzunualdim.cfd
 bugunuis-garanti.shop
+bugunun-alisveris-listesi.new.tg
 bugunun-indirimi-turkcell.com
 bugunun-kampanyasi.xyz
 bugunun-ozel-indirimleri.com
@@ -125313,6 +125327,7 @@ cepservisuygulamam.com
 cepservisuygulamasi.com
 cepservisyukle.com
 cepsesli.my.canva.site
+cepshop24.online
 cepsifre-bildirimonay.xyz
 cepsifre-bildirimonayi.xyz
 cepsifre-destekonay.xyz
@@ -177957,6 +177972,7 @@ emek3d.xyz
 emekcisin.shop
 emekemekgarti.com.tr
 emekemekgartim.xyz
+emekhaber.yzz.me
 emekieytbasvur.com
 emekieytbasvuru.com
 emekieytbasvurum.com
@@ -185480,6 +185496,7 @@ evde-ekisleryap.online
 evde-fiber-internetibasvuru.com
 evde-hayatdahaguzel.com
 evde-hayatvar20gb.com
+evde-hesapli-olursan-iyidir.com
 evde-internet-abonelik-basvurulari.click
 evde-internet-abonelik-basvurusu.click
 evde-internet.kampanyasi.web.tr
@@ -190402,6 +190419,7 @@ fancarsfilo.com
 fanciklar.cfd
 fancli.com
 fanclubez.com
+fancy-peony-9fdf1b.netlify.app
 fancycake.net
 fancylawsuit.top
 fancymissa.top
@@ -190486,6 +190504,7 @@ fardasvara.com
 fardi2076.hopto.org
 fareades-gusloaders.com
 fareapp.com.br
+farecosdc.help
 fareluaceze.click
 farenapolia.sbs
 farenulo.com
@@ -191298,6 +191317,7 @@ fb-metabrowser.click
 fb-nameserver.com
 fb-online-yapicep.vercel.app
 fb-onlinecepyapi.vercel.app
+fb-pro-faz1.muddy-dust-6102.workers.dev
 fb-profile27183.today
 fb-profile5910962.sbs
 fb-profileid11137532.com
@@ -193509,6 +193529,7 @@ fileview.ddns.net
 fileview1.ddns.net
 filexsharex.ddns.net
 filexsharxe.ddns.net
+fileyilbasi.cfd
 filez4.ddns.net
 filez4.hopto.org
 filezila-project.com
@@ -197278,6 +197299,7 @@ fitolmakistermisin.com
 fitomin.live
 fitptfrmmm.com
 fitpulsean.com
+fitrecorscs.help
 fitroom.weebly.com
 fitrtefast.com
 fitstation.name.tr
@@ -198420,6 +198442,7 @@ flstskcmzhqrn111.duckdns.org
 flsvabpdvnalfbpeq.org
 fltaiy.com
 fltduty.ca/mnvgfdf4
+fltrecorscs.help
 flu.cc
 flu67r7.rdaj8.ru
 fluanxis.com
@@ -201689,6 +201712,7 @@ futurehorizon.world
 futureintrinsic.top
 futureinvestmant.com
 futurelevel.vip
+futureme-juri-demo.vercel.app
 futurenow24.online
 futureoutlook.org
 futureoverstate.top
@@ -259167,6 +259191,7 @@ ingeniouswear.top
 ingenuitypropaganda.top
 ingenuitystatutory.top
 ingervolus.erophyderb.ru
+ingest.zki.lol
 ingesube.com
 ingexion.ddns.net
 ingfirsatlari.tk
@@ -269299,6 +269324,7 @@ itive.totalh.net
 itizen.duckdns.org
 itj6lydif7.com
 itjrbmx.com
+itkeyhelp.com
 itl-capital04set.ddns.net
 itlebirseyler.net
 itlinks.com.cn
@@ -286596,6 +286622,7 @@ keysyncos.com
 keytrxlink.xyz
 keytwocode.wordpress.com
 keywordsance.com
+keywordstatic.com
 keywvt.duckdns.org
 keyxydugkeyy.duckdns.org
 keyzone.ws/auth
@@ -308531,6 +308558,7 @@ main-confirmchk.hopto.org
 main-login.sbs
 main-side-193258.framer.app
 main.d1donrzp70jfih.amplifyapp.com
+main.d2cvbqvb5is5dc.amplifyapp.com
 main.html-5.me
 main.retrousszx.com
 main.servecounterstrike.com
@@ -339790,6 +339818,7 @@ ocmtancmi2c4t.xyz
 ocnkasdtwt.duckdns.org
 ocoansnv.net
 ocomp.click
+oconlrol.help
 oconner.biz
 oconnnll.com
 ocotoprinthugo.ddns.net
@@ -386302,6 +386331,7 @@ roaststewardess.top
 roatanforareason.com
 robberystrain.top
 robbiewilliams-tickets.com
+robbyxs.duckdns.org
 robdmrcupk.duckdns.org
 robedimoda.hopto.org
 rober.clayfenrirhuy.top
@@ -391350,6 +391380,7 @@ sahibinden-get.mobilservis-1.sbs
 sahibinden-get.mobilservis-15.com
 sahibinden-get.mobilservis-25.sbs
 sahibinden-get.mobilservis-26.sbs
+sahibinden-get.mobilservis-35.sbs
 sahibinden-get.mobilservis-36.sbs
 sahibinden-get.mobilservis-37.sbs
 sahibinden-get.mobilservis-39.sbs
@@ -393283,6 +393314,7 @@ sahibinden.id45732.com
 sahibinden.id46088.com
 sahibinden.id51452.cfd
 sahibinden.id53131.cfd
+sahibinden.id56087.com
 sahibinden.id64827.cfd
 sahibinden.id72662.cfd
 sahibinden.ikinci-el-sepetim.com.tr
@@ -393681,6 +393713,7 @@ sahibinden.ozelilan-tr.com
 sahibinden.ozelilan.com
 sahibinden.ozelilanpay.com
 sahibinden.p-sendy.top
+sahibinden.pages.dev
 sahibinden.paketleme-servisi.com.tr
 sahibinden.param-guvende-ilan.com
 sahibinden.param-guvende-ilanim.com
@@ -429866,6 +429899,7 @@ tarimkoopmarket.sbs
 tarimkoopmarketalisverisi.online
 tarimkoopmsfc.blogspot.com
 tarimkoopmsfcfff.blogspot.com
+tarimkoopmsfcfffsvs.blogspot.com
 tarimkooptegel.duckdns.org
 tarimkoperatfmarketonlinee.blogspot.com
 tarimkoperatifi.online
@@ -429973,6 +430007,7 @@ tarmkoopmonlinds.blogdns.com
 tarmkoopmonlindsbur.dyndns-at-work.com
 tarmkoopmonlindsvukk.blogdns.com
 tarmkoopmsd.blogspot.com
+tarmkooponlnvcn.blogdns.com
 tarmkoopsd-markt.blogdns.com
 tarmkoopsfhd.blogdns.com
 tarmkoopsfmarksonln.blogdns.com
@@ -452073,6 +452108,7 @@ turkishairlines.cometodubai.club
 turkishairlines.flights
 turkishairlines.fly
 turkishairlines.istanbul
+turkishairlines.jetexiga.com
 turkishairlines.lavidaloka.click
 turkishairlines.net.ph
 turkishairlines.net.ru
@@ -503973,6 +504009,7 @@ ykb-ebdkiade-basvurular-form1.com
 ykb-eiade-bdkform1-basvuru.com
 ykb-firsatim.ml
 ykb-firsatlarim.gq
+ykb-kampanya-test.freyavoice.workers.dev
 ykb-kampanya.com
 ykb-kredi-dusukfaiz.com
 ykb-m2-ozel-giris.com
@@ -510484,6 +510521,7 @@ ziraatci.ml
 ziraatci.tk
 ziraatciftcidestegibasvuru.online
 ziraatciftcileri.sbs
+ziraatciftcilerle.xyz
 ziraatcim.net
 ziraatcininbankasiziraatbankasi.com
 ziraatcity.com
