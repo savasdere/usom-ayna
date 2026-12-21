@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 513014
+# kaynak: api | kayıt: 513031
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -5550,6 +5550,7 @@
 111.53.23.141
 111.67.201.159
 111.67.206.87
+111.68.105.45
 111.68.4.13
 111.7.106.105
 111.7.68.222
@@ -5970,6 +5971,7 @@
 117.172.221.13
 117.175.185.81
 117.18.4.6
+117.193.167.185
 117.198.150.114
 117.20.41.87
 117.201.250.194
@@ -9656,6 +9658,7 @@
 152.53.209.147
 152.53.39.53
 152.53.53.142
+152.55.176.70
 152.59.118.233
 152.89.168.220
 152.89.170.100
@@ -18383,6 +18386,7 @@
 200.153.11.82
 200.170.189.69
 200.178.96.86
+200.205.232.178
 200.251.23.57
 200.31.254.235
 200.4.220.172
@@ -21176,6 +21180,7 @@
 22213212254122455122455224594.xyz
 22213212254122455122455224595.xyz
 22213212254122455122455224596.xyz
+22213212254122455122455224597.xyz
 222135434.cloud
 222152145212511.duckdns.org
 2221545225622.duckdns.org
@@ -63158,6 +63163,7 @@ aktuel-sepet.org.tr
 aktuel-sok.com.tr
 aktuel-sok.info.tr
 aktuel-urunler-aldin-aldinonline.com
+aktuel-urunler-burada-tr.ccwu.cc
 aktuel-urunleri.sa.com
 aktuel-urunummsokta.com
 aktuel-urununde-aldin-aldin-kampanyasi.site
@@ -151184,6 +151190,7 @@ destekalben.wixsite.com
 destekalgovtr.org
 destekalpandemi2021.com
 destekapapara.com
+destekartibasvuru.com
 destekazerikardesinis.site
 destekbancebasvurukampanyasindabugun.tech
 destekbankvakifmobilg.tk
@@ -169657,6 +169664,7 @@ ecezaegm.org
 ecezagovtr.com
 ecezahazine.com
 ecezahukuk.org
+ecezaidari.org
 ecezainfaz.com
 ecezainfaz.org
 ecezakontrol.org
@@ -177710,6 +177718,7 @@ emakihabar24.lovable.app
 emakverg.blogspot.com
 emaleblunder.top
 emaliasliye.com
+emalibilgi.org
 emalibirim.org
 emalicezasorgu.com
 emalidosya.com
@@ -196535,6 +196544,7 @@ firsatlarziraatte.com
 firsatlarzpttr.shop
 firsatli-gunler.com.tr
 firsatli-odeme.com
+firsatli-siparisler.com
 firsatli-urunler.cfd
 firsatli-urunler.com
 firsatli-urunler.com.tr
@@ -218526,6 +218536,7 @@ gulfup.me
 gulgul.click
 gulivari.at
 gulizarcicek.com
+gulizarcicekcilik.com.tr
 gulizarteyze.com
 gulkigieresedere.xyz
 gulkrgoroot.net
@@ -281793,6 +281804,7 @@ kapindahafta.online
 kapindahaftanin.sbs
 kapindahersey.com
 kapindahersey.online
+kapindahizliteslim.ooguy.com
 kapindahizmet1o1firsati.shop
 kapindailebaharlardasiz.duckdns.org
 kapindaileyenidenbahar.duckdns.org
@@ -354057,6 +354069,8 @@ panelcik.online
 panelcik.org
 panelcik.us
 panelcik.xyz
+panelciler-1.xyz
+panelciler.xyz
 panelconviction.top
 paneldata.net
 panelexponential.top
@@ -383312,6 +383326,7 @@ rentinaonline.xyz
 rentinay.net
 rentirent.com
 rentiva.net
+rentivafilo.com
 rentjet.click
 rentjet.cloud
 rentjet.icu
@@ -438488,6 +438503,7 @@ tlahonzabica.zendesk.com
 tlaknasan.net
 tlaknasma.net
 tlaktar.com
+tlaltnlan.net
 tlannemya.dev
 tlast.online
 tlastweb.duckdns.org
@@ -441441,6 +441457,7 @@ topommhgs.net
 toponebenimizleyeceksin.org
 toponemoho.com
 topostock.shop
+topoz.online
 topp21lemain.top
 toppaperservices.com
 toppersaleclub.shop
