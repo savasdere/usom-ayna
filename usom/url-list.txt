@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 513045
+# kaynak: api | kayıt: 513081
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -14129,6 +14129,7 @@
 185.242.161.217
 185.242.226.104
 185.242.235.224
+185.242.3.103
 185.242.3.151
 185.242.3.36
 185.242.84.24
@@ -69044,6 +69045,7 @@ ananium5.dns.army
 ananium9.dns.army
 anankeslkoq.duckdns.org
 ananlabulustum.online
+ananlayiz12915891.duckdns.org
 anansvnsvsvisv.com
 ananyaherbals.store
 ananzmrqpc.duckdns.org
@@ -69498,6 +69500,7 @@ aniindaislemleriniz.com
 anik1122-44318.portmap.host
 anikimogy.klontrek.org
 anilara-sakli-kaldik-degerli-olan-bu.com
+anilcicek.com
 anilebit34c83j3lehcre8e.ddns.net
 aniljoseph.com/servermon/db_template.php
 anilkramer63.xyz
@@ -76202,6 +76205,7 @@ aselsanhealthcare.com
 aselsaninvestmentprogram.live
 aselsankayit.com
 aselsanlr.xyz
+aselsanplatformu.pro
 aselsanprogrami.com
 aselsansystems.com
 aselsantrade.com
@@ -88982,6 +88986,7 @@ baykar-investment-opportunity.com
 baykar-investment-program-com.pages.dev
 baykar-investment-program.com
 baykar-investmentopportunity.com
+baykar-investprogram.pro
 baykar-news-invest.com
 baykar-news.com
 baykar-news.info
@@ -89111,6 +89116,7 @@ baykarinvestment.com
 baykarinvestment.net
 baykarinvestment.org
 baykarinvestmentopportunity.net
+baykarinvestmentplatform.digital
 baykarinvestmentprogram.live
 baykarinvests.info
 baykaritalia.shop
@@ -111526,6 +111532,7 @@ boostcreatives-ai.com
 boostcreatives.ai
 boostdaphic.top
 boosterjuices.com
+boostforteo-ark.com
 boosthurricane.top
 boostlyyy.store
 boostora.click
@@ -159077,6 +159084,7 @@ dorukabe.ddns.net
 dorukiralama.com
 dorukk.digital
 doruklarasevdalancaz.blogspot.com
+doruksermayit-ai.com
 doruksl.store
 dorukticaretltdsti.com
 dorukyol.com
@@ -169660,6 +169668,7 @@ ecewm6gg7x.duckdns.org
 eceyeasigim.cyou
 eceza-sorgu.site
 eceza.org
+ecezaadalet.com
 ecezaadalet.org
 ecezabayiode.com
 ecezabildirim.org
@@ -170011,6 +170020,7 @@ ed4f-178-233-93-165.ngrok-free.app
 ed5ce47d835f-endpoint.com
 ed6cb332883c0f635a69d0a49c320548.site
 ed6f8bc4b4e7ab8a469ecb1b6c6a47b6.cf
+ed748.site
 ed7sn51te.duckdns.org
 ed9101d8.com
 ed9g26fiz.duckdns.org
@@ -184383,6 +184393,7 @@ eth-kampanyasi.com
 eth2288.com
 ethacarkurumlari.com
 ethairdrops.com
+ethamg26-tr.com
 ethbasvuru-btcturk.com
 ethbasvurublcturk.com
 ethbasvurubtc-turk.com
@@ -220162,6 +220173,7 @@ guvende-satinal.com
 guvende-satinal.xyz
 guvende-satinaltr.ru.com
 guvende-satis.ru.com
+guvende-sepetin-online-24.sbs
 guvende-sepetin-online-5.sbs
 guvende-servis.com
 guvende-servis.online
@@ -227168,6 +227180,7 @@ halkfirsatlarim.ml
 halkfirsatlarim.tk
 halkfirsatlarin.com
 halkfirsatvakti.com
+halkfonu-ai.com
 halkformdoldur.com
 halkgir.com
 halkgiris-online.com
@@ -252007,6 +252020,7 @@ icrypex-login.mznxn.com
 icrypex.boats
 icrypex.bybitts.com
 icrypex.icu
+icrypexai-tr.com
 ics-beveiligde-verificatie.com
 ics-cards.org
 ics-factuur.ddns.net
@@ -269097,6 +269111,7 @@ italianololas.fit
 italypayments.site
 italyprego.com
 italzformendinggallores.duckdns.org
+itamiwouppin.store
 itamoikoja.duckdns.org
 itanbulkarttlyukleme-kasimindirim.ga
 itascmasi.net
@@ -286384,6 +286399,7 @@ kestelse.com
 kestrelbreeze.site
 kesucxia1.net
 kesug.com
+kesvandrel-tr.com
 ket.1001gacor.org
 ket.sm188daftar.mom
 ket583232.shop
@@ -318029,6 +318045,7 @@ ml22krz.com
 ml3.freeddns.org
 ml55polisi.online
 mlabgp.top
+mlakratop-tr.com
 mlanlmanmla.net
 mlasanna.net
 mlasnan.net
@@ -330734,6 +330751,7 @@ nequeidet.com
 nequienttroll.com
 ner-hepsiburada.ph
 ner1do67tm6etoxypirw.ddns.net
+neracicek.com
 nerakar.duckdns.org
 nerape4774.ddns.net
 nerapo.com
@@ -332119,6 +332137,7 @@ newsbandelandersa.duckdns.org
 newsbeacon.today
 newsbeaconer.com
 newsbeast.gr.com
+newsbereandelat.duckdns.org
 newsbizshow.net
 newsbizupdates.net
 newsbox-2026.co.com
@@ -332246,6 +332265,7 @@ newspapercomet.top
 newspaperoptical.cn
 newspaperrevolt.top
 newspeakly.com
+newspeppardel.duckdns.org
 newspk.ddns.net
 newsplaing.digital
 newspointview.com
@@ -359222,6 +359242,7 @@ payconiq8507.ddns.net
 payconique.ddns.net
 payculminate.top
 payday27.duckdns.org
+paydevletai-tr.com
 paydevletai.com
 paydocka.com
 paye-lebcoinline.duckdns.org
@@ -362722,6 +362743,7 @@ pkrotafmreklam.blogdns.com
 pks65u.duckdns.org
 pksaonracalara.xyz
 pkserverkeyfisi.xyz
+pksf.cc
 pkslabc.cn
 pkslacmynlraintbrdyz.mooo.com
 pksthkldssds.com
@@ -362975,6 +362997,7 @@ plasante.net
 plascobril.com.br
 plasenta.app
 plasenta.n-cdn.space
+plasmanai-tr.com
 plasmavpn.zapto.org
 plasmob.pics
 plasmosome.com
@@ -384578,6 +384601,7 @@ retrospectlocomotive.top
 retrospectspotlight.top
 retry.server.dynamicdns.biz
 retsigorta.net
+retsuchecker.xyz
 rettg.ddns.net
 rettobasicimhrswsynx.duckdns.org
 rettvollmar.shop
@@ -420704,6 +420728,7 @@ stairsubsidize.top
 stairsuppllies.com
 stairychronic.top
 stakaima.ddns.net
+stakelotemax-fin.com
 staketree.net
 stakexwallets.com
 staking-wallets.com
@@ -431702,6 +431727,7 @@ tcmb-helps.com
 tcmb-online.com
 tcmb-ref.online
 tcmb-tr.com
+tcmb-tr.live
 tcmb3985sayili-pan-de-mi-devlet-destek-paketi.ml
 tcmbank-tr.org
 tcmbb-gov.qnbfinansiadeler2021basvurusu.xyz
@@ -442343,6 +442369,7 @@ tr-aktarim-dagitim-cepte-devlet-cep.com
 tr-aktarim-dagitim-devlet-cep-tr.com
 tr-aktif.com.tr
 tr-aktuel.com.tr
+tr-akyatirim.com
 tr-al-facebook.com
 tr-alim-yap.net
 tr-alim.com
@@ -442397,6 +442424,7 @@ tr-app.com.tr
 tr-aracplakasim.blogspot.com
 tr-aselsan.com
 tr-aselsan.site
+tr-aselsanai.com
 tr-avis-arac-kirala.com
 tr-avis-hizmeti.com
 tr-avis-kirala.com
@@ -442876,6 +442904,7 @@ tr-gateio.com
 tr-gazhubtech.com
 tr-gb-g.my-homeip.com
 tr-gbrn-btr.my-homeip.com
+tr-genatrixai.com
 tr-get-guvenli-odeme.online
 tr-get-ilanlar.com
 tr-get-ilanlarim.com
@@ -443295,6 +443324,7 @@ tr-linkin.website
 tr-links.online
 tr-links.site
 tr-linkurun.online
+tr-lirax.com
 tr-lng.com
 tr-lock-docs-build.net
 tr-login-grup.digital
@@ -443360,6 +443390,7 @@ tr-mrkeziprtalim.com
 tr-mrkziprtal.com
 tr-mturkiye-gov-aidat-iade-sorgu-sistemi.com
 tr-n11.shop
+tr-nakelovin.com
 tr-name-f.website
 tr-name-h.website
 tr-name-i.website
@@ -451959,6 +451990,7 @@ turkishairlines.ooo
 turkishairlines.sbs
 turkishairlines.support
 turkishairlines.truf.tr
+turkishairlines.xyz
 turkishairlinesadmin.ph
 turkishairlinesair.com
 turkishairlinesais.com.ph
@@ -453450,6 +453482,7 @@ turkkan.online
 turkkarakuvvetler.com
 turkkarakuvvetleri.com
 turkkarborsa.com
+turkkayit.site
 turkkbassvuurukkuuveeyyttturkkmoonlinn.link
 turkkep.org
 turkkeyhaber.online
@@ -460505,6 +460538,7 @@ uyapcezasorgulat.com
 uyapcezasorgulatma.com
 uyapcezasorgusu.com
 uyapcezauzlasmasi.com
+uyapcoktumu.com.tr
 uyapdacezan.com
 uyapdava.com
 uyapdavaceza.com
@@ -460569,6 +460603,7 @@ uyapgovtr.online
 uyapguncel.vercel.app
 uyaphazine.com
 uyapikredi.com
+uyapindirici.org
 uyapinstagram.net
 uyapkontrol.com
 uyapkontrol.org
@@ -505397,6 +505432,7 @@ youthful-rhodes.5-180-182-58.plesk.page
 youthfulrotten.top
 youthfultopple.top
 youthpraise.click
+youthside.co
 youthsprout.com
 youthsyndicate.top
 youthworksindy.org
