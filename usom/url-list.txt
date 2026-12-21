@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 513219
+# kaynak: api | kayıt: 513241
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -5446,6 +5446,10 @@
 11.olfaso.net
 11.zapto.org
 110.136.237.136
+110.136.4.5
+110.136.5.243
+110.136.53.228
+110.136.58.232
 110.143.8.89
 110.153.177.126
 110.164.57.4
@@ -29714,6 +29718,7 @@
 45.94.31.176
 45.94.31.224
 45.94.31.75
+45.94.31.90
 45.94.47.145
 45.94.47.146
 45.94.47.147
@@ -66061,6 +66066,7 @@ alisveris-bilgi.com
 alisveris-carrefoursa.vercel.app
 alisveris-carrefuorsa.online
 alisveris-cepte.net
+alisveris-detay.com
 alisveris-detay.online
 alisveris-detayi.com
 alisveris-dunyam.com
@@ -117210,6 +117216,7 @@ burialinsurancecalculator.com
 burikou.com
 burjkhalifa.shop
 burk.kocs.top
+burk43.site
 burka.esnom2.top
 burkadankakindmgn.cfd
 burkanileguvenliodeme.net
@@ -131505,6 +131512,7 @@ cnmdjmncv.click
 cnmehmrlxsc.com
 cnmnw.com.cn
 cnmrekgf.com
+cnmuglumcnmbenm.duckdns.org
 cnmxsss332.com
 cnmyukleme.22web.org
 cnmznerrdenezmn.net
@@ -154619,6 +154627,7 @@ dijitalcepmobil.com
 dijitalcepsube.com
 dijitalcepte.click
 dijitalcepvakifhizmet.com
+dijitalcoin.online
 dijitalcuzdanparbu.click
 dijitalde-denizacik.com
 dijitaldemobil-denizacik.com
@@ -197126,6 +197135,7 @@ firstparkcondos.com
 firstprolvdrec.com
 firstrandevu.net
 firstsasghak.com
+firstsepeti.sbs
 firstslabs.com
 firststopbusinesses.com
 firstt77kmpnyy.xyz
@@ -230252,6 +230262,7 @@ haveyeyou.buzz
 haveytv.com//db-config-ini.php
 haveytv.com/db-config-ini.php
 haveytv.com/wp-config-ini.php
+havij.cloud
 havijrat.zapto.org
 havilahglo.co.za/wpimages/db-config-ini.php
 havilahglo.co.za/wpscripts/db_template.php
@@ -234743,6 +234754,7 @@ hepbirlikteturkiyemiz20gb.com
 hepbirlikteturkiyeyiz.com
 hepbirlikteyizz5.xyz
 hepbirlikteyizz7.xyz
+hepbirliktteyiz.com
 hepbirlitkeyyizz.com
 hepbitki.online
 hepbizlekalanlar.com
@@ -284573,6 +284585,7 @@ katiporimanatram.work
 katkat-koop.duckdns.org
 katkatbimcelltlyukleme.ga
 katkatfirsatlar.com
+katkatla.duckdns.org
 katkatlahemen.duckdns.org
 katkatsigorta.net
 katki-saglamak-g.myonlineportal.ch
@@ -295111,6 +295124,7 @@ kripto-btcturk.com
 kripto-btcturkpro.com
 kripto-coin.online
 kripto-hesap.com
+kripto-merkezi.online
 kripto-token.online
 kripto.ac
 kripto.btcturk-ltc.com
@@ -321287,6 +321301,7 @@ mobilservis-4.com
 mobilservis-43.sbs
 mobilservis-44.sbs
 mobilservis-61.sbs
+mobilservis-62.sbs
 mobilservis-83.sbs
 mobilservis-84.sbs
 mobilservis-87.sbs
@@ -348850,6 +348865,7 @@ orevonet.net
 orevonet.xyz
 orevuc.com
 orfeum.hu
+orfinkredi.com
 orflhkyuw.duckdns.org
 orfrhl.duckdns.org
 orftifubf.duckdns.org
@@ -360607,6 +360623,7 @@ pelinfidancilik.com//db_template.php
 pelinfidancilik.com/ckeditor/db_template.php
 pelinfidancilik.com/db_template.php
 pelinkalmazkis.giize.com
+pelinkan21nur.mywire.org
 pelinkanaykl.giize.com
 pelkikanistanbl.xyz
 pellougned.click
@@ -396223,6 +396240,7 @@ sanal-cepte-market.online
 sanal-coin.online
 sanal-cudan-101-market.com
 sanal-cudan-101-market.xyz
+sanal-cuzdan.online
 sanal-firsatlari-yakala.com
 sanal-firsatlari-yakala.online
 sanal-firsatlari-yakala.xyz
@@ -401355,6 +401373,7 @@ selmiv.click
 selmonstudies.com
 selmuroq.com
 selneasigim.net
+selnikabal23sal.mywire.org
 selnora.cyou
 selo-can.com
 seloanaholdings.co.za/js/db-config-ini.php
@@ -401642,6 +401661,7 @@ sende-birey-bizde-var-basvur-com.ml
 sende-bize-bak.duckdns.org
 sende-bukadar-ileriye-kadar-gider.com
 sende-bukadar-iyisine-az-rastlarsin-bilin.cfd
+sende-bundan-aliran-ol.com
 sende-destek-payal2023.line.pm
 sende-evdekal.com
 sende-eventkmpanyasinakatil.com
@@ -402634,6 +402654,7 @@ sepetbi.com
 sepetbilgisi.online
 sepetbox-tr.online
 sepetburada.com.tr
+sepetdeindirim.loseyourip.com
 sepetdemons24v.vip
 sepete-ekle-hizlifirsat.shop
 sepete-ekle-mobilde-store-tr.cfd
@@ -446735,6 +446756,7 @@ trendy0l1.sbs
 trendy0l1.xyz
 trendy3.online
 trendyapp.top
+trendyasam.theworkpc.com
 trendybod.com
 trendycicek.com
 trendygiris.com
