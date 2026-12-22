@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 513530
+# kaynak: api | kayıt: 513556
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -2797,6 +2797,7 @@
 101010100101001101001.duckdns.org
 101010101-111222.cloud
 10101010111.cloud
+10101010111.viewdns.net
 1010101011101011011.webredirect.org
 101010119111333.cloud
 101010190101011019tr.cloud
@@ -10218,6 +10219,7 @@
 156.227.0.187
 156.233.225.159
 156.233.226.170
+156.233.231.135
 156.233.235.221
 156.234.114.122
 156.234.15.34
@@ -14656,6 +14658,7 @@
 186.233.27.194
 186.235.91.100
 186.240.199.73
+186.240.201.226
 186.241.107.138
 186.241.107.35
 186.241.115.236
@@ -25458,6 +25461,7 @@
 360billingservices.com
 360ekonomikkirala.space
 360float.com
+360gq.com
 360hizlikirala.com
 360ilekiralama.com
 360kampanya.com
@@ -41021,6 +41025,7 @@
 8h3k90so.duckdns.org
 8h5mkvco.duckdns.org
 8h7iatf.duckdns.org
+8h7k482tcsooqc8o9hvoy2ye.icu
 8h8oejg2u.duckdns.org
 8hcwiaqa.duckdns.org
 8hdbrsi.duckdns.org
@@ -153565,6 +153570,7 @@ dianakleyn.co.za/layouts/wp-config-ini.php
 dianaojeil.hopto.org
 dianganadores.duckdns.org
 dianoetically.com
+diaochaxxxx.top
 diaopshdjgoiwye-xcpovu8927urjfsd.duckdns.org
 diarycruise.top
 diaryheroin.top
@@ -179526,6 +179532,7 @@ enabizgovtr.website
 enabizgovtr.xyz
 enabizgovtrpcrtest.com
 enabizgovtrt.com
+enabizimmhrsandevu.lol
 enabizmhrsrandevun.lol
 enabiztr.com
 enabiztr.org
@@ -210803,6 +210810,7 @@ gfmxsrqpbwbc.com
 gfmzrsj.icu
 gfna9q21n.anondns.net
 gfnuw.top
+gfojh7pxbv33e3egmjzq.info
 gfpkwvnahs.duckdns.org
 gfraamm.duckdns.org
 gfrsttt2024grntsxds.com.tr
@@ -219975,6 +219983,7 @@ gunlukfirsatlarsizlerlebekliyorhemenfirsatlarhizlica.online
 gunlukfirsatlarsizlerlehemensatinal.online
 gunlukfirsatlarsizlerlehemensatinal.xyz
 gunlukfrsatkampanyalarle.blogspot.com
+gunlukgundempusulasi.live
 gunlukgundemrehberi.news
 gunlukgunes.com.tr
 gunlukguzelkampanyalar.com.tr
@@ -234027,7 +234036,9 @@ hemenev2025.com
 hemenevimbasvuru.com
 hemenevlen.blogspot.com
 hemenevlilikdestek.pw
+hemenfilokirala.com.tr
 hemenfilokirala.net
+hemenfilokiralama.com.tr
 hemenfilokiralama.net
 hemenfilorentacar.net
 hemenfilorentacar.online
@@ -249612,6 +249623,7 @@ i-ziraat.com
 i-ziraatbank-mobil.com
 i-ziraatbank.com
 i-ziraatbankasi.com
+i.189190.cfd
 i.265431knmslo123.pw
 i.3df3sf1ssdges6g.pw
 i.89zs3g4kio46q3x.pw
@@ -262631,6 +262643,7 @@ ios.msg
 ios.teegrom.top
 ios.test
 ios.vdvd2026.com
+ios.yunmeng999.store
 ios26.crowdsec.site
 ios33.crowdsec.site
 ios99.crowdsec.site
@@ -274305,6 +274318,7 @@ jet-urun.com.tr
 jetanabayi.blogspot.com
 jetanaortakbayi.net
 jetanaortakbayim.net
+jetarackirala.com.tr
 jetbrains-apps-group.gitlab.io
 jetcarfilo.com
 jetcarsfly.com
@@ -333599,6 +333613,7 @@ nikt0x.duckdns.org
 nikulin-circ.ru
 nikwana.xyz
 nikzee.ddns.net
+nil23gunkolonyasi.com
 nilaycicekcilik.com
 nilaykurumlari.com
 nilbort.online
@@ -375586,6 +375601,7 @@ qhzn967h1.duckdns.org
 qhztmp4h6q816uk8.com
 qhztu.com
 qi-pttgov.top
+qi.jisuyun.ca
 qi.l4bm89.info
 qi.limsjo.p-e.kr
 qi.limsjo.p-ekr
@@ -377465,6 +377481,7 @@ qns7yd.cfd
 qnsxsrcfkb5xyp3tw0onyfe.ddns.net
 qnvdptyssb.duckdns.org
 qnvercel.vercel.app
+qnvid.icu
 qnvvnjz.duckdns.org
 qnwedf4.duckdns.org
 qnwm3xr.duckdns.org
@@ -378437,6 +378454,7 @@ qvruunyyn.duckdns.org
 qvu9a1dpp.duckdns.org
 qvvaoz.com
 qvvmgn6vg.duckdns.org
+qvwkg.shop
 qvxwe.com
 qvy6ifcxulqlijs.ddns.net
 qw-at.top
@@ -390779,6 +390797,7 @@ saglamlikraporu.online
 saglamrandavu.net
 saglamsorgupaneli.xyz
 saglamtakipci.com
+sagldmm.duckdns.org
 saglibak-sosyaldestekkampanyasi.com
 sagligakavusmakicinbiradim.digital
 sagliikbakanliik.com
@@ -420013,6 +420032,7 @@ sqgmey.com
 sqgndqkjvcleak.com
 sqgzl.xyz
 sqgzvyc.com
+sqhd1kytsqd32h735vu02.site
 sqhdcywtrg.duckdns.org
 sqherpsrra.biz
 sqhmmwphen.biz
@@ -428581,6 +428601,7 @@ t4tr1s.gdn
 t50rcdc.duckdns.org
 t514ea.duckdns.org
 t516b3k.duckdns.org
+t52j093vfcgq3gi4fgi1iu.site
 t54grtytrgsrewt563.top
 t55343zm.duckdns.org
 t58va.com
@@ -429933,6 +429954,7 @@ tapu-randevu.app
 tapu-randevu.net
 tapu-randevu.org
 tapu-randevum-e-devlet.vercel.app
+tapu-randevum.lat
 tapu-randevumsu-tkgm-e-devlet.vercel.app
 tapu.basvurulari.org
 tapu.ink
@@ -430270,6 +430292,7 @@ tarmkoopmarktegqolinemah.blogdns.com
 tarmkoopmarktete.dvrdns.org
 tarmkoopmarkthonlinde.blogdns.com
 tarmkoopmarsdgh.blogdns.com
+tarmkoopmarsk.blogdns.com
 tarmkoopmonlinds.blogdns.com
 tarmkoopmonlindsbur.dyndns-at-work.com
 tarmkoopmonlindsvukk.blogdns.com
@@ -469236,6 +469259,7 @@ vibronmx.site
 viburasibskakcmahd.com.tr
 vicareu.su
 vicchk.com
+viccp.top
 vicdaninpusulasi.com
 vicecasualty.top
 vicehurl.top
@@ -489953,6 +489977,7 @@ xiewai.duckdns.org
 xif7nylsfw8s.ddns.net
 xifduueymulhknlxu.org
 xifonafu.ddns.net
+xifununozerarepine.online
 xigaofirtuinf.ddns.net
 xigkxc.xyz
 xigncodeservice.com
@@ -500523,6 +500548,7 @@ ydqriusovdajqcdwoicdl.pw
 ydqt54wl16spe2k4ef56kp3.ddns.net
 yds8cvcdofyp3xatmj5ni03.ddns.net
 ydshghulk47hmt3.ddns.net
+ydsysm.com
 ydtqdwgypm.duckdns.org
 ydufujkse.blasters.biz
 yduxb3.duckdns.org
