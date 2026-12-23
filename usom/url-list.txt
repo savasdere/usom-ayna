@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 513810
+# kaynak: api | kayıt: 513824
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -5970,6 +5970,7 @@
 116.62.174.16
 116.62.212.85
 116.63.177.49
+116.80.96.95
 116.98.243.14
 116.99.170.93
 116.99.173.50
@@ -12661,6 +12662,7 @@
 178-9595-4848-4445.site
 178-9595-4848-7585.site
 178.104.121.73
+178.104.223.220
 178.104.32.224
 178.107.169.25
 178.125.204.198
@@ -14739,6 +14741,7 @@
 187.170.65.227
 187.172.128.146
 187.172.31.52
+187.172.50.220
 187.18.210.139
 187.19.200.154
 187.190.116.59
@@ -15550,6 +15553,7 @@
 193.178.158.107
 193.178.158.61
 193.178.159.128
+193.178.159.151
 193.178.170.44
 193.178.210.226
 193.181.23.70
@@ -25747,6 +25751,7 @@
 37.18.88.6
 37.186.54.166
 37.186.58.99
+37.187.109.70
 37.187.115.15
 37.187.122.227
 37.187.142.187
@@ -28278,6 +28283,8 @@
 43.249.9.245
 43.250.174.250
 43.250.53.42
+43.250.54.165
+43.250.54.169
 43.251.225.160
 43.251.227.251
 43.252.228.179
@@ -30409,6 +30416,7 @@
 47.84.236.121
 47.84.79.46
 47.84.82.8
+47.85.161.37
 47.85.89.89
 47.86.33.195
 47.88.168.242
@@ -39648,6 +39656,7 @@
 84.200.80.8
 84.200.81.239
 84.201.4.120
+84.201.5.230
 84.209.52.11
 84.21.170.43
 84.21.189.20
@@ -77564,6 +77573,7 @@ ata-news.com
 ataba.click
 atabeymeneksehaliyikama.com.tr
 atacama69.ddns.net
+atacicekcilik.com.tr
 atacksonbom23.com
 atacoinc8897.hopto.org
 ataev.claybaster.top
@@ -81210,6 +81220,7 @@ aylikpaket-turkcell.com
 aylikpaket.xyz
 ayliktarife-turkcell.com
 aylincicekcilik.com
+ayliscicek.com
 ayliscicekcilik.com
 aylizcicekcilik.com
 aylluexpeditions.com
@@ -116360,6 +116371,7 @@ bukane.com
 bukephalon115.zapto.org
 buketdestekleri.site
 buketkatkidabulun.site
+buketkonagi.com
 buketozgunkarabrcodme.duckdns.org
 buketvadisi.com
 buketvakfi.site
@@ -125357,6 +125369,7 @@ cepdenz2mobilislemler.net
 cepdeqnbfinansci.com
 cepdesubeindir.com
 cepdesubeyukle.com
+cepdeteb-emekliye.my-homeip.de
 cepdeteb-internet-sube.my-homeip.de
 cepdeteb-promosyon.my-homeip.de
 cepdeteb-sube.com
@@ -327203,6 +327216,7 @@ mutluca.name.tr
 mutlucel.com.tr
 mutlucicek.net
 mutlucicek.store
+mutlucicekci.net
 mutlucivciv25.com
 mutludayanisma.online
 mutludestekfonu.com
