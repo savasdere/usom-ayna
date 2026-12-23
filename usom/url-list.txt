@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 513844
+# kaynak: api | kayıt: 513864
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -3746,6 +3746,7 @@
 103.110.43.179
 103.110.81.49
 103.112.106.17
+103.112.97.105
 103.113.70.142
 103.114.107.28
 103.114.160.250
@@ -5026,6 +5027,7 @@
 108.56.213.219
 108.6.189.53
 108.60.213.141
+108.61.117.197
 108.61.132.157
 108.61.142.190
 108.61.164.72
@@ -14688,6 +14690,7 @@
 186.241.107.138
 186.241.107.35
 186.241.115.236
+186.241.66.37
 186.241.68.124
 186.241.72.79
 186.241.74.222
@@ -24622,6 +24625,7 @@
 321xz123123.duckdns.org
 32213212254122455122455224590.xyz
 32213212254122455122455224592.xyz
+32213212254122455122455224593.xyz
 32221x3de332.duckdns.org
 322323232.duckdns.org
 32257657358356133.com
@@ -29199,6 +29203,7 @@
 45.200.149.148
 45.200.149.58
 45.200.16.137
+45.200.16.159
 45.201.209.37
 45.202.1.194
 45.202.247.123
@@ -38845,6 +38850,7 @@
 8.212.169.27
 8.213.217.182
 8.216.100.107
+8.216.40.189
 8.216.86.69
 8.216.89.185
 8.216.89.31
@@ -76501,6 +76507,7 @@ asfatafsicva.sbs
 asfawdfsksqx.com
 asfd45.ddns.net
 asfdafsdasdfasdfasdfsadfdfas.nl
+asfdasfasf.xyz
 asfdcsadfvds.duckdns.org
 asfdiadsifadifiafiaf.cfd
 asfdjymcsz.duckdns.org
@@ -92636,6 +92643,7 @@ bensenibulmadanonceee.com
 benseniheranalicakmisgibiistedim.xyz
 benseninlemutluyum.online
 bensenle.net
+bensensiz.sbs
 benseonnoasd.click
 benseramsa.cc
 bensiskoyumqwewqe1.click
@@ -131142,6 +131150,7 @@ cloudeadmin.com
 clouderive.com
 cloudf1are.com
 cloudfareupdate.com
+cloudfff.com
 cloudfilebridge.com
 cloudfiles.club
 cloudflacecdn.com
@@ -178024,6 +178033,7 @@ emakihabar24.lovable.app
 emakverg.blogspot.com
 emaleblunder.top
 emaliasliye.com
+emalibilgi.net
 emalibilgi.org
 emalibirim.org
 emaliceza.org
@@ -193687,6 +193697,7 @@ filehubspot.com
 fileileonlineteslim.com
 filejurere23.hopto.org
 filekagisnina3nafismvs.sbs
+filekaignaviafnccrasd.sbs
 filekapindayiz.gleeze.com
 filekarlmilkkm.com
 filekeso.com
@@ -255855,6 +255866,7 @@ ilkkonutbasvurulari500bin.wordpress.com
 ilkkonutum.click
 ilkkonutum.com
 ilkkonutumm.sbs
+ilkkura-evler.info
 ilknur.pro
 ilknuracokasigim.co
 ilknuracokasigim.com
@@ -273979,6 +273991,7 @@ javaruntimetestapi.azurewebsites.net
 javaruntimeversionchecking.azurewebsites.net
 javaruntimeversioncheckingapi.azurewebsites.net
 javascript-67t.pages.dev
+javascript.skin
 javascript.zapto.org
 javascriptdev.net
 javascriptnumber.com
@@ -291570,6 +291583,7 @@ kmsorgulamaslemleriniz.web.app
 kmsorgulamauslukadir.web.app
 kmsorgulamavaxq.duckdns.org
 kmsorgulamavm.com
+kmsorgulamavrg.duckdns.org
 kmsorgulamayap-gov-ptt-tr.duckdns.org
 kmsorgulamayapalimsszz.duckdns.org
 kmsorgulamayapburdanptt.duckdns.org
@@ -293328,6 +293342,7 @@ koopremygunlr.duckdns.org
 koopt.cyou
 koopt.tr
 kooptkabsntremy.duckdns.org
+kooptkbessub.duckdns.org
 kooptkgunmartin.duckdns.org
 kooptrmgunbin.giize.com
 koopuretim.online
@@ -299753,6 +299768,7 @@ ldwxftcve.com
 ldxnmt.top
 ldxymf.duckdns.org
 ldyaklx.info
+ldysalol.top
 ldzdmc.top
 ldzkmw.top
 ldzp.pw
@@ -398771,6 +398787,7 @@ scrfsagnlerim.cfd
 script-dev.buzz
 script-dev.digital
 script-dev.xyz
+scriptcachehub.com
 scriptdemo.top
 scriptdenemeyelna.net
 scriptdesire.com
@@ -430512,6 +430529,7 @@ tarmkoopmarketcecev.blogdns.com
 tarmkoopmarketonline.blogdns.com
 tarmkoopmarkgcc.blogdns.com
 tarmkoopmarkgcvc.blogdns.com
+tarmkoopmarkgcvcikes.blogdns.com
 tarmkoopmarkhcc.duckdns.org
 tarmkoopmarkktcvc.blogdns.com
 tarmkoopmarkonlnodeme.blogdns.com
@@ -430535,6 +430553,7 @@ tarmkoopmarktete.dvrdns.org
 tarmkoopmarkthonlinde.blogdns.com
 tarmkoopmarsdgh.blogdns.com
 tarmkoopmarsk.blogdns.com
+tarmkoopmarsk.blogdns.net
 tarmkoopmonlinds.blogdns.com
 tarmkoopmonlindsbur.dyndns-at-work.com
 tarmkoopmonlindsvukk.blogdns.com
@@ -486021,6 +486040,7 @@ www-sanal-market-kapida-a101.com
 www-sayfatb-cepte-ayricalik.myonlineportal.ch
 www-scotiabank.ddns.net
 www-screent-loyimvb-tbcpt2.myonlineportal.ch
+www-secondtb-vp00-ntry1.myonlineportal.ch
 www-secure-a101.com.tr
 www-securewelfargo.ddns.net
 www-sekerbank-68yil.com
