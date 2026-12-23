@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: ayna:sgb-blocklist+flerabt | kayıt: 513902
+# kaynak: api | kayıt: 513926
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -4209,6 +4209,7 @@
 103.67.199.209
 103.68.109.208
 103.68.62.229
+103.69.107.84
 103.69.129.92
 103.69.96.120
 103.69.97.45
@@ -7783,6 +7784,7 @@
 138.226.236.51
 138.226.236.52
 138.226.239.234
+138.226.239.31
 138.226.239.50
 138.226.239.51
 138.226.239.54
@@ -18334,8 +18336,12 @@
 2.26.53.194
 2.26.75.16
 2.26.80.51
+2.27.160.146
 2.27.160.29
+2.27.160.91
+2.27.160.93
 2.27.248.127
+2.27.248.61
 2.31.125.213
 2.37.149.230
 2.42.176.91
@@ -21702,6 +21708,7 @@
 23.94.136.170
 23.94.145.120
 23.94.145.224
+23.94.145.88
 23.94.159.207
 23.94.168.205
 23.94.171.239
@@ -28776,7 +28783,11 @@
 45.137.70.55
 45.137.99.214
 45.138.12.32
+45.138.12.38
 45.138.12.41
+45.138.12.42
+45.138.12.43
+45.138.12.44
 45.138.12.64
 45.138.157.144
 45.138.157.202
@@ -42557,15 +42568,19 @@
 93.127.200.211
 93.147.157.195
 93.147.212.206
+93.152.206.247
 93.152.209.21
 93.152.209.38
 93.152.210.28
+93.152.210.30
+93.152.211.44
 93.152.214.134
 93.152.220.44
 93.152.220.87
 93.152.221.199
 93.152.221.226
 93.152.221.74
+93.152.223.250
 93.152.223.30
 93.152.224.118
 93.152.224.167
@@ -42951,9 +42966,11 @@
 94.26.106.29
 94.26.106.30
 94.26.35.132
+94.26.36.150
 94.26.36.156
 94.26.41.221
 94.26.69.122
+94.26.83.79
 94.36.193.176
 94.46.114.114
 94.46.187.205
@@ -43299,6 +43316,8 @@
 96.62.217.75
 96.62.218.59
 96.62.224.81
+96.62.71.155
+96.62.71.89
 96.68.219.131
 96.80.68.193
 96.9.125.147
@@ -48488,12 +48507,12 @@ a81agkjw.duckdns.org
 a820bll04.duckdns.org
 a83129c4843d6e88.info
 a839291774949-s9492828.online
+a83f:8110:0:0:30b9:b403:0:0
 a83f:8110:2000:5000:7200:6f00:7600:6900
 a83f:8110:4300:7200:7900:7000:7400:6f00
 a83f:8110:8dd6:ffff:3073:9b62:8dd6:ffff
-a83f:8110::30b9:b403:0:0
 a83f:8110:d19b:48ff:d09a:47ff:d09a:47ff
-a83f:8110:fb7f:0:d50a::
+a83f:8110:fb7f:0:d50a:0:0:0
 a83j9.inzoe.ru
 a89y32r-2380r.duckdns.org
 a89yk4.duckdns.org
@@ -154340,6 +154359,7 @@ dijiital-vakifbireysellgrb.tk
 dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
 dijiitaldeniz-onlinekampanyav2.tk
+dijiitalkanal23465744234.sbs
 dijiitalkanal452344234.sbs
 dijiitalkanal4563231.sbs
 dijiitallbbvvaa2351235.top
@@ -302205,6 +302225,7 @@ liveoneonlinemusicservice.com
 liveonline.ddns.net
 livepayfix.com
 liveplatform-tr.com
+liveplayzr.forum
 livepolitical.sbs
 liveqz-post.com
 liverail.top
@@ -351925,6 +351946,7 @@ ozeldestekpaketleri.click
 ozeldestekyardimipandem.online
 ozeldigitalhediyebance.net
 ozele-ozel-destek-bireysel-basvurular.xyz
+ozelekran9.abrdns.com
 ozelesatisagustoskazanci.online
 ozeletkinlikler-bn.com
 ozeletkinliklerisorgula.net
@@ -391986,6 +392008,7 @@ sahibinden-get.sepet-onayi-15.sbs
 sahibinden-get.sepet-onayi-35.sbs
 sahibinden-get.servis-emobilim.com
 sahibinden-get.servis-islemler-15.sbs
+sahibinden-get.servis-islemler-20.sbs
 sahibinden-get.servis-islemleri-guvende-22.sbs
 sahibinden-get.servis-islemleri-guvende-26.sbs
 sahibinden-get.servis-islemleri-guvende-37.sbs
@@ -486010,6 +486033,7 @@ www-quicktb-cepte-ayricaweb.myonlineportal.ch
 www-ran-d-vu.blogspot.com
 www-realvnc.top
 www-reklam-firsatlari.xyz
+www-remaintb-vp22-nt1ry0.myonlineportal.ch
 www-requestwb-tb-cpt.myonlineportal.ch
 www-reviewweb-ayrica-cpttb.myonlineportal.ch
 www-ringcentral.top
