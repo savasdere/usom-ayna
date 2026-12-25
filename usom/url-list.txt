@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514360
+# kaynak: api | kayıt: 514378
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -10635,6 +10635,7 @@
 157.20.182.68
 157.20.182.72
 157.20.241.16
+157.20.27.124
 157.20.37.254
 157.22.126.128
 157.230.103.246/lmaowtf
@@ -35978,6 +35979,7 @@
 6asjl2oj00k.com
 6atrw5b.duckdns.org
 6aunl4.duckdns.org
+6axiontheravexultronicengineering.cyou
 6ayfaizcaliber.xyz
 6ayfaizcalibration.xyz
 6ayfaizcalibre.xyz
@@ -49003,6 +49005,7 @@ aamobil-akmobilislemlerin.shop
 aamousntw.work
 aamset-paris.com
 aan80na.duckdns.org
+aanarafvre.giize.com
 aandacompany.com//db_template.php
 aandacompany.com/connection.php
 aandevleterbeke.be
@@ -54665,6 +54668,7 @@ adfajhfja.click
 adffassann.net
 adffew.top
 adfgsdxghdh.click
+adfhadfhafdh.xyz
 adfhjadfbjadbfjkhad44jka.com
 adflowza.sbs
 adforum-bireyselkampanya-basvur-online.ml
@@ -85442,6 +85446,7 @@ basedok.at
 basedow-bilder.de
 baseeli.net
 basefaak.com
+basefhe.pics
 basefox.top
 baseislem.22web.org
 baselak.storage.googleapis.com
@@ -112693,6 +112698,7 @@ bozuldudengemxlzlx.com
 bozum.co
 bozum.site
 bozumhizmetleri.com
+bozumofisi.com
 bozuntiyz.site
 bozzl.top
 bp-certicodepluss.hopto.org
@@ -136939,6 +136945,7 @@ coremethodgroup.com
 corenavento.pro
 corendavia.com.ru
 corendon.prelive.xyz
+corendonairlinesrblx.nl
 corendonkemer.com
 corenext.site
 coreos.rest
@@ -179345,6 +179352,7 @@ emmllkkxx.com
 emmmlakverigilerin.net
 emmmmljbii.duckdns.org
 emmpara.com
+emnearabdf.giize.com
 emniyenisdentycen.site
 emniyenisdentycen01.site
 emniyet-anadolubank.ph
@@ -193792,6 +193800,7 @@ fighttherefore.net
 fightwa.biz
 figislem.22web.org
 figjf4fijhdifh.xyz
+figlagkvaizci1.sbs
 figma.lat
 figmacat.ru
 figmanets.in
@@ -193997,6 +194006,8 @@ filemanager.theworkpc.com
 filemarblegarden.sbs
 filemarket.sbs
 filemarket.teb.com.se
+filemarketalisverisrehberimarket.cfd
+filemarketalisverisrehberimarket.sbs
 filemarketi.com.tr
 filemarketkampanyalarimerkezi.shop
 filemarketsiparis.sbs
@@ -218257,6 +218268,7 @@ group-bokep-viral-wa.duckdns.org
 group-chathots.duckdns.org
 group-chika20jt.hopto.org
 group-content-gen2.s3.eu-west-3.amazonaws.com
+group-live.com
 group-policy-update.azurewebsites.net
 group-signal.com
 group-teneta.online
@@ -219671,6 +219683,7 @@ guncelhaberlers.com
 guncelhaberlertakip.homes
 guncelhabermedya.xyz
 guncelhaberportali.com
+guncelhaberportali.news
 guncelhaberzone.com
 guncelhaftaninyildizlari.com.tr
 guncelhakkindasikayetvar.vartr.ru.com
@@ -232465,6 +232478,7 @@ hdmq5a.duckdns.org
 hdmuzw.com
 hdmyf.com
 hdmzmt.top
+hdncpancc.giize.com
 hdntuqwcje.duckdns.org
 hdnval.com
 hdoggf.top
@@ -296318,6 +296332,7 @@ ktkb5rmnqj5lcno.ddns.net
 ktkhgss.com
 ktklbmoqkb.duckdns.org
 ktkoopmartn.duckdns.org
+ktkoopmeyl.duckdns.org
 ktkrdbsvr.com
 ktkylsfdpassolig.net
 ktld2f1t.storage.googleapis.com
@@ -371369,6 +371384,7 @@ ptt.govxc.cc
 ptt.govyr.cc
 ptt.govyu.vip
 ptt.gowt.top
+ptt.gunsg.eu.cc
 ptt.guvenle-ode.sbs
 ptt.gvo1.top
 ptt.gzjzu.qpon
@@ -428265,6 +428281,7 @@ sysbreaker.duckdns.org
 syscom.com.skies.tw
 syse-update-app4.com
 syseri.ru.com
+sysforge.pro
 sysiris.com
 sysldmu.com
 sysmailsidjpnco.hopto.org
@@ -445341,6 +445358,7 @@ tr4neword.ddns.net
 tr4rmmm.net
 tr4tm3r21sd.org
 tr4v3l.gdn
+tr5.basefhe.pics
 tr500usdtprb-bx2022sube.com
 tr500usdtprb-bx2022sube.net
 tr60412h54.click
