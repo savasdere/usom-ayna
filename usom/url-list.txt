@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514454
+# kaynak: api | kayıt: 514472
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -37,6 +37,7 @@
 0000.hopto.org
 000000--3.blogspot.com
 000000.hopto.org
+0000000--3.blogspot.com
 0000000.win
 00000000000.cloud
 00000000000.net
@@ -37700,6 +37701,7 @@
 77.239.124.102
 77.239.124.108
 77.239.124.110
+77.239.124.119
 77.239.124.13
 77.239.124.131
 77.239.124.136
@@ -43538,6 +43540,7 @@
 965464523723454234.com
 96547392031048.com
 96547kmnybasbrsnn.online
+9654sonfrlstarkmpny.online
 96574125sonfrstlarkmpnya.online
 9659684821.cloud
 96599aac.0.0.iy4uenbtinbdcmrsizbtirjtgu4dinrygezummbvim2tiojsg5asanzxfy3dolr.sgqyc4mrqg4qacaage7dw3zulzi4uewkg25t7i2eiua4ck2pecl5b4omuigurhq.7cyqr2jupqvp6drot3tc2kkzyv2hfu7inp2ine2j3hk4ebwfrdirznpyzljhlfe.j2oy67pjbhv6ezvu22nsgptk.xghumgiejcbgoch.ru
@@ -107363,6 +107366,7 @@ bloomprerequisite.top
 bloomribbon.com
 bloomridge.site
 bloomvella.gifts
+bloomvi.gifts
 bloomwarden.com
 bloomwpp.info
 bloonspace.com
@@ -114825,6 +114829,7 @@ bsvrrrrrkmpnyyyaafinss.click
 bsvrrrrronlinnnn.click
 bsvrrrrrrprmsynnkmpnnyaaa.info
 bsvrrrrrrprmsynnkmpnnyaaa.pro
+bsvrrsonfrstlarkpnya534.online
 bsvrrtokii.pro
 bsvrrtokii.sa.com
 bsvrrtokii.xyz
@@ -136652,6 +136657,7 @@ cook-tips.info
 cookab.com
 cookbook-closure-formal-weed.trycloudflare.com
 cookedu-online.com
+cookeloria.com
 cookeroutletstore.shop
 cookglamorous.top
 cookid.ddns.net
@@ -154648,6 +154654,7 @@ dijiitalbbvaa85432.top
 dijiitalbbvvaa23514.top
 dijiitaldeniz-onlinekampanyav2.tk
 dijiitalkanal22342344234.sbs
+dijiitalkanal22523124234.sbs
 dijiitalkanal23465744234.sbs
 dijiitalkanal452344234.sbs
 dijiitalkanal453426542631.sbs
@@ -198499,6 +198506,7 @@ flejae6h.duckdns.org
 flekkb.cn
 fleldsupply.com
 flelligunnler.duckdns.org
+flelmaslcmlxmc.basbayramohlu.com
 flemaergvy.duckdns.org
 flemmarrket.click
 flemmrktm.click
@@ -291337,6 +291345,7 @@ kmnpyaagarantbasvurusu.info
 kmnpyaagarantbasvurusu.pro
 kmnpyabsvrpsmyn43.online
 kmnpyfirsatemeklisendemony.shop
+kmnpyfirsatimsasende2027.online
 kmnpyfrstlarrbsvr139154.online
 kmnpysbsvrsofnrslt4315.online
 kmnsamcsamc246sac.digital
@@ -315639,6 +315648,7 @@ merv34i43i2ds.wiki
 mervchsmn.mywire.org
 mervcvacvde.giize.com
 mervd12-af.space
+mervddved.giize.com
 mervedenizbukulmez.online
 mervedursun.com
 mervekocoglu.com
@@ -344554,6 +344564,7 @@ online-cepte-sube-yapikredi-tr.cf
 online-cepte-teb-tr.com
 online-cepteb.myvnc.com
 online-ceptelefon-elektronik-paramguvende-pro-sahibinden.com
+online-cepteteb.my-homeip.de
 online-cepteteb.myonlineportal.de
 online-ceptetebde.my-homeip.de
 online-cevrimici-tr.xyz
@@ -392315,6 +392326,7 @@ sahibinden-get.eurunservisiniz.com
 sahibinden-get.guveli-hizmet.online
 sahibinden-get.guvencelmobil.com
 sahibinden-get.guvende-sepetin-online-10.sbs
+sahibinden-get.guvende-sepetin-online-12.sbs
 sahibinden-get.guvende-sepetin-online-32.sbs
 sahibinden-get.guvende-sepetin-online-5.sbs
 sahibinden-get.guvenilir-odeme.com
@@ -407874,6 +407886,7 @@ sifir2027araliksendepltfrm.click
 sifirbiradanashixy.duckdns.org
 sifirdan1o1gelin.online
 sifirdanindirimalin.com
+sifirdansendekmnpsadash0.click
 sifirdomainadlimananan.com
 sifirfaiz-firsatzamani.xyz
 sifirfaizaksbasvur.online
@@ -431063,6 +431076,7 @@ tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksgv.blogdns.org
 tarmkoopmarksgvitley.blogdns.org
+tarmkoopmarksgvitruy.blogdns.org
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com
@@ -431082,6 +431096,7 @@ tarmkoopmarkthonlinde.blogdns.com
 tarmkoopmarsdgh.blogdns.com
 tarmkoopmarsk.blogdns.com
 tarmkoopmarsk.blogdns.net
+tarmkoopmasrld.iamallama.com
 tarmkoopmonlinds.blogdns.com
 tarmkoopmonlindsbur.dyndns-at-work.com
 tarmkoopmonlindsvukk.blogdns.com
@@ -431107,6 +431122,7 @@ tarmkopmafrketonl.blogdns.com
 tarmkopmarkvcc.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkopmsrkdf.is-a-llama.com
+tarmkopmsrrkdflruyley.dontexist.org
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
 tarmkoppmarkonlsitecuk.blogdns.com
@@ -434798,6 +434814,7 @@ teknoloji-zamanim.click
 teknoloji-zamanim.com
 teknoloji-zamanim.icu
 teknoloji-zamanim.shop
+teknoloji.cam
 teknoloji.help
 teknoloji2022-trsorgu-bnb.tk
 teknolojibasvuru-mobil-paribu-tr.tk
@@ -493885,6 +493902,7 @@ xn--machinesymbol-gl6g.top
 xn--malbabymez-heb43b.net
 xn--maliyebakanl-20gbhediye-ned36bb.net
 xn--maliyeebakaniadekredikart1-j6d.com
+xn--maliyeilemtalepformu-92d.com
 xn--manisakartykleme-tzb.net
 xn--manulfe-kza.com
 xn--manysub-rfb.xyz
