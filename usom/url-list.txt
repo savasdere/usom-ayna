@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: ayna:sgb-blocklist+flerabt | kayıt: 514352
+# kaynak: api | kayıt: 514360
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -6981,6 +6981,7 @@
 1251255455589996.online
 125125klj21jk12.xyz
 1251310764.corolain.ru
+1251557647511726.net
 1251971548.corolain.ru
 12521321151.com
 1252521940.corolain.ru
@@ -48663,12 +48664,12 @@ a81agkjw.duckdns.org
 a820bll04.duckdns.org
 a83129c4843d6e88.info
 a839291774949-s9492828.online
+a83f:8110:0:0:30b9:b403:0:0
 a83f:8110:2000:5000:7200:6f00:7600:6900
 a83f:8110:4300:7200:7900:7000:7400:6f00
 a83f:8110:8dd6:ffff:3073:9b62:8dd6:ffff
-a83f:8110::30b9:b403:0:0
 a83f:8110:d19b:48ff:d09a:47ff:d09a:47ff
-a83f:8110:fb7f:0:d50a::
+a83f:8110:fb7f:0:d50a:0:0:0
 a83j9.inzoe.ru
 a89y32r-2380r.duckdns.org
 a89yk4.duckdns.org
@@ -122928,6 +122929,7 @@ carsond5.ddns.net
 carsond5.hopto.org
 carsrandvuma.app
 carsrento.com.tr
+carssentral.com
 carssolution24.com
 carssorgu.com
 carsus19.com
@@ -220183,6 +220185,7 @@ guncelvizyon.pro
 guncelvizyon.site
 guncelwep.forum
 guncelyasamdosyasi.info
+guncelyasamdunyasi.live
 guncelyasamportali.online
 guncelyatirim.online
 guncelyatirimlar.online
@@ -235429,6 +235432,7 @@ heposakanseb.net
 hepparalienparali.tk
 hepreklam-tr.redirectme.net
 heprkd.buzz
+heps-ima1guk.com
 hepsaldikamnpnlari.online
 hepsburdakutu.net
 hepsenal.sbs
@@ -285251,6 +285255,7 @@ katkatbimcelltlyukleme.ga
 katkatfirsatlar.com
 katkatla.duckdns.org
 katkatlahemen.duckdns.org
+katkatscnd.duckdns.org
 katkatsigorta.net
 katki-saglamak-g.myonlineportal.ch
 katkidabulunuyoruz.site
@@ -336441,6 +336446,7 @@ novetra.store
 novexaril.org
 novexavas.pro
 novfase.com
+novfilocar.com
 novgeo.online
 novges.com
 novgorod-basket.ru
@@ -354042,6 +354048,7 @@ palmiye-sultan.forum
 palmiye-sultan.help
 palmiye-sultan.net
 palmiye-sultan.org
+palmiyebuket.net
 palmiyesulltan.site
 palmiyesultam.site
 palmiyesultan.best
@@ -361474,6 +361481,7 @@ pelikansubelesindeindirim.xyz
 pelikansubesi.com.tr
 pelikansubesi.online
 pelin-yukleme.22web.org
+pelin23lokasyn.duckdns.org
 pelindanisman.com
 pelinfidancilik.com//db_template.php
 pelinfidancilik.com/ckeditor/db_template.php
