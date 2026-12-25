@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514416
+# kaynak: api | kayıt: 514442
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -18380,6 +18380,7 @@
 1zb4grry.duckdns.org
 1zc22red6.duckdns.org
 1zd8pj2d.duckdns.org
+1zentharo.cyou
 1ziraat.com
 1zm1rcxcm35yklemee.com
 1zm35k4rtbakiyey.net
@@ -28174,6 +28175,7 @@
 42213212254122455122455224591.xyz
 42213212254122455122455224592.xyz
 42213212254122455122455224594.xyz
+42213212254122455122455224595.xyz
 4226541e-3.b-cdn.net
 4231213213123.cloud
 423123543412312534234.online
@@ -41020,6 +41022,7 @@
 8938wgldi.duckdns.org
 893guncelgirisadreslerizz.blogspot.com
 8941nwvbn.duckdns.org
+89438942142.sbs
 8944655.cloud
 894561235864132.sbs
 8945646489.sbs
@@ -42863,6 +42866,7 @@
 93wb4.com
 93wnnww8j.duckdns.org
 93y8i5s7.duckdns.org
+93ymtz.dnslog.cn
 94-156-66-71.plesk.page
 94.100.18.4
 94.100.21.213
@@ -93768,6 +93772,7 @@ beyazbke.com.tr
 beyazbulut.xyz
 beyazdunyam.xyz
 beyazesyabir.site
+beyazesyavadisi.com
 beyazfilokiralama.com
 beyazftbl.org
 beyazgelinlik12.shop
@@ -125384,6 +125389,7 @@ central.suhypercloud.org
 centralassinante.ddns.net
 centralbancobb.hopto.org
 centralbancshares.com
+centralbankturkey.com
 centralbaptistchurchnj.org
 centraldecoleta.ddns.net
 centralderendaextra.com.br
@@ -178681,6 +178687,7 @@ emekyardim.com
 emekyardimvakfi.com
 emekyrasa.net
 emelarslanvakfi.org.tr
+emelcicekcilik.com
 emeldogusvakfi.org.tr
 emelekpnl.com
 emelenalike.com
@@ -179924,6 +179931,7 @@ enabiz-govtr.net
 enabiz-govtr.online
 enabiz-govtr.site
 enabiz-guv-tr.com
+enabiz-mhrsrandevu.lol
 enabiz-ov.com
 enabiz-tr.me
 enabiz-tr.net
@@ -193050,6 +193058,7 @@ fexxridmvcnfref.com
 feyas4.s3.eu-north-1.amazonaws.com
 feyerverk-fest.ru
 feyyzaislem.mywire.org
+feyzacicek.com
 feyzihancansdiag.ml
 feyzihangibisiyok.ml
 feyzyardim.com
@@ -194009,6 +194018,7 @@ filedownloaderservers.com
 filedporer4online.com
 filedrive.online
 filedwnld.top
+fileekonomikalisverisplatformumarket.shop
 fileetnmilka.com
 fileexpress724market.rest
 filefactory.online
@@ -242188,6 +242198,7 @@ hizlibudgetkampanya.space
 hizlibudgetnetkirala.space
 hizlibudgetnetkiralama.space
 hizlibuket.com
+hizlibuketler.com
 hizlibulduk.com.tr
 hizlibursum.net
 hizlibuzdolabisiparisi.xyz
@@ -303796,6 +303807,7 @@ logdayimknk.com
 logene-trzoree.webflow.io
 logentrzero-website.webflow.io
 logfriend.com
+logg-t10.com
 loggerderts.tk
 loggimate.com
 loggin-accountamazoneqmwoee.duckdns.org
@@ -315619,6 +315631,7 @@ meruytehhdrvctd.xyz
 merv33d4213dds33.wiki
 merv34i43i2ds.wiki
 mervchsmn.mywire.org
+mervcvacvde.giize.com
 mervd12-af.space
 mervedenizbukulmez.online
 mervedursun.com
@@ -316743,6 +316756,7 @@ mhmrsnzxmsn.mooo.com
 mhmsl.com
 mhmtensylmzrndvudm.com
 mhmtnrsylmz.net
+mhnbfsdfgs.sbs
 mhnckvxgwcomksj.ru
 mhnrs.net
 mhns.randevu-bilgi.it.com
@@ -316894,6 +316908,7 @@ mhrsgovtr.sbs
 mhrsgovtrr.lol
 mhrsgovtrr.online
 mhrsgovtrrr.org
+mhrsgovttr.sbs
 mhrsgovturkiye.online
 mhrsgovvtr.net
 mhrsgovvtrr.cfd
@@ -316955,6 +316970,7 @@ mhrsportalvatandasgirisimizdir.duckdns.org
 mhrsportalvatandasgirisimizdiranlik.duckdns.org
 mhrsprodevu.lol
 mhrsrandavu.net
+mhrsrandevu-edevlet.lol
 mhrsrandevu.art
 mhrsrandevu.com
 mhrsrandevu.ink
@@ -330201,6 +330217,7 @@ narananar.click
 nararaar.click
 naratosammb.xyz
 naratymena.com
+narbacvec.giize.com
 narbhaveecareers.com
 narbify.click
 narbrmewasv.com
@@ -345454,6 +345471,7 @@ online-tbank.world
 online-tbmmkartiadelerigovtr.tk
 online-teb-basvurular.my-homeip.net
 online-teb-bsvr.my-homeip.de
+online-teb-bsvrum.my-homeip.de
 online-teb-giris-tr.com
 online-teb-promosyon.my-homeip.de
 online-teb-sube-tr.com
@@ -392371,6 +392389,7 @@ sahibinden-get.mobilservis-35.sbs
 sahibinden-get.mobilservis-36.sbs
 sahibinden-get.mobilservis-37.sbs
 sahibinden-get.mobilservis-39.sbs
+sahibinden-get.mobilservis-64.sbs
 sahibinden-get.mobilservis-84.sbs
 sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
@@ -407841,6 +407860,7 @@ siffyivey.world
 sifiedlea54.xyz
 sifir-ikinci-el-alisveris-e-guvenli.com
 sifir-ikinciel-alisverislerim.com.tr
+sifir0firsatimaralikayi.click
 sifir2027araliksendepltfrm.click
 sifirbiradanashixy.duckdns.org
 sifirdan1o1gelin.online
@@ -431031,6 +431051,7 @@ tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksgv.blogdns.org
+tarmkoopmarksgvitley.blogdns.org
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
 tarmkoopmarksonlinea.cechire.com
@@ -448753,6 +448774,7 @@ trilogicworld.com
 trilogygg.ddns.net
 trim.cfd/-d/jyr1pado
 trimerite.com
+trimgunu23hil.duckdns.org
 triminget.com
 trimlivestock.top
 trimmediate.com
@@ -459546,6 +459568,7 @@ update-windows.zapto.org
 update-yandexbrowser.ru
 update-your-account-100747078478784309.com
 update-your-account-id1000037709.com
+update-your-data.com
 update.86wts86a8j.com
 update.adboeonline.net
 update.ajaxrenew.com
@@ -466920,6 +466943,7 @@ vavkeldopeldoedle1dvbabkeloepldedoqawe12ddcocldoea.com
 vavomgeving.ddns.net
 vavrava.net
 vavrava.xyz
+vawatybs.gleeze.com
 vawgxlsbcj.duckdns.org
 vawsfcafuc.duckdns.org
 vawzbd8.duckdns.org
@@ -489533,6 +489557,7 @@ wy9tv5shu.duckdns.org
 wyahka.help
 wyantgroup.com
 wyattotero.com
+wybot.vip
 wyc3nys2.duckdns.org
 wycetxw0.duckdns.org
 wycg2e45l.duckdns.org
@@ -510568,6 +510593,7 @@ ziraabasvuri.com
 ziraabasvurl.com
 ziraabasvurukayit.com
 ziraabasvurun.com
+ziraabk.com
 ziraacepmobil.com
 ziraadmunlesa.duckdns.org
 ziraaitbankamiz.com
