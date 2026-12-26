@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514621
+# kaynak: api | kayıt: 514622
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -457763,6 +457763,7 @@ ucuzaldimaldim.shop
 ucuzalhemen.space
 ucuzalisveris.cfd
 ucuzalisveris.duckdns.org
+ucuzalisveris.my-homeip.de
 ucuzalisveris101.com.tr
 ucuzalisveris101.online
 ucuzalisveris101.xyz
