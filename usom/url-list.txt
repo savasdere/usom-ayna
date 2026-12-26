@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514716
+# kaynak: api | kayıt: 514722
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -72761,6 +72761,7 @@ apsigninamzonde.duckdns.org
 apsknmj.duckdns.org
 apslmonest.duckdns.org
 apsnds.ddns.net
+apsojdfoisdjfads.store
 apsptt.xyz
 apspttgovtr.icu
 apsrvcehsbcsoprtt.hopto.org
@@ -76866,6 +76867,7 @@ asfdjymcsz.duckdns.org
 asfdkhjasds.net
 asfdkljfasjk215.com
 asfdsafdsadfasdfads.store
+asfdsagfadgfdasfsadfas.store
 asffaskjl2151.xyz
 asffsafsfsa.net
 asffsakjasfjkfas.xyz
@@ -83515,6 +83517,7 @@ babalarburadda.shop
 babalarburda.xyz
 babalarburdauzasen.cfd
 babalarchivasregalnet.net
+babalardanparagelirbabaladan.duckdns.org
 babalarfirar.pw
 babalarguenueneozel20gbhediye.online
 babalargunueozel20gbhediye.com
@@ -94753,6 +94756,7 @@ bihdell.com
 bihgs.sg-host.com
 bihgssistemi.sg-host.com
 bihimcellcigiris.tk
+bihtercicek.com
 bihteretiler.xyz
 bihtik.sbs
 bihuhzrmho.duckdns.org
@@ -348295,6 +348299,7 @@ onlinetechdesk.com
 onlinetemmuzfirsatlari.com
 onlinetepcebimde.cfd
 onlineticaretiniz.com.tr
+onlineticaretmagaza.com
 onlineticaretmerkezi.online
 onlineticaretmerkezi.xyz
 onlineticket724.com
@@ -424188,6 +424193,7 @@ stv-kgt-g-rnl.my-homeip.de
 stv-l-rn-g-b.myonlineportal.ch
 stv-mortg-ag-r-n-l.myonlineportal.ch
 stv-prv-gr-n-l.my-homeip.de
+stvalemhrle.cfd
 stvbimcellguncelll.com
 stvrqhecmo.duckdns.org
 stvse.com
