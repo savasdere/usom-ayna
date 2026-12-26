@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514648
+# kaynak: api | kayıt: 514668
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -69367,6 +69367,7 @@ anadolukoprusu.com
 anadolukultur.net
 anadolulinked.com
 anadolumahkeme.org
+anadolumcicek.netlify.app
 anadolumd-portfoy.com
 anadolumd.com
 anadolumdportfoy.com
@@ -70906,6 +70907,7 @@ anpagross.online
 anpagross.website
 anpagross.xyz
 anpagrossla.cfd
+anpalisveris.dns.army
 anpayilbasi.com
 anphmhqf.wcnv20.cn/instagram-me
 anpmnmxo.biz
@@ -80745,6 +80747,7 @@ avsotorentacars.com
 avsotorentacars.net
 avsotorentacars.online
 avsotorental.net
+avsotorentcar.com
 avsototurkiyetr.com
 avsprimecar.com
 avsprimerotan.com
@@ -85922,6 +85925,7 @@ basvrislm.sbs
 basvrkenralari12sgarnt.duckdns.org
 basvrkmnpya4145.online
 basvrkmpbya5343.online
+basvrkmpnya54363.online
 basvrkredinal.com
 basvrkreditrgroup.com
 basvrl-istlem.icu
@@ -93266,6 +93270,7 @@ berlynm98.duckdns.org
 bermrefsad.click
 bermudaa.cfd
 bernacvecv.giize.com
+bernadve.giize.com
 bernagulcicekcilik.com.tr
 bernardkhalil.com
 bernas198.ddns.net
@@ -157043,6 +157048,7 @@ divan-vrn.narod.ru
 divan.services
 divandomain.page.link
 divaroty4.xyz
+divascarfursz.online
 divashow.cfd
 divatuza.com
 divdnkkikc.duckdns.org
@@ -161830,6 +161836,7 @@ dunyabakis.online
 dunyabirligivakfi.com.tr
 dunyabiryanasenbiryanafani.xyz
 dunyacokguzel.netlify.app
+dunyadagundemler.news
 dunyadannevar.online
 dunyadernek.site
 dunyadevibasladi.best
@@ -194104,6 +194111,7 @@ fileaccessnow.com
 fileadobde.ddns.net
 filealisveris.com
 filealisveris.teb.com.se
+filealisverismarketworld.shop
 fileallot.top
 fileaslvgunleri.giize.com
 filebayisindenozeller.giize.com
@@ -195903,6 +195911,7 @@ firsatalraileqbm.com
 firsatalsifirfaizkamp.site
 firsatalvrkfonlinenet.com
 firsatanadenizbasvurularin.online
+firsatanindaakta2027sende.click
 firsatanindahepsikapinda.com
 firsatanindakampanyayiyakala.online
 firsataozelbugunbance.com
@@ -289030,6 +289039,7 @@ kilomtresrguchp.xyz
 kilomtresrlgmsabrda.click
 kilomtreustasi.cfd
 kilomtrezoryarisirlar.cfd
+kilomtrsorgulamaniz.web.app
 kilomtrsorgulmadetayi.web.app
 kilomunara.com
 kilomutresordu.autos
@@ -293879,6 +293889,7 @@ kooprmarktrk.blogdns.org
 kooprtarmmatifmarked.blogdns.org
 koopt.cyou
 koopt.tr
+kooptarmaratfmarkt.blogsite.org
 kooptkabsntremy.duckdns.org
 kooptkbessub.duckdns.org
 kooptkgunmartin.duckdns.org
@@ -293954,6 +293965,7 @@ kopmarktssss.leitungsen.de
 kopmenst.duckdns.org
 kopozkapalo.xyz
 kopping.duckdns.org
+koppratmatfmrkeded.blogdns.com
 kopr-fafmarkde.blogdns.com
 kopr-fafmarkdekav.blogdns.com
 kopr-fafmarkdevak.blogdns.com
@@ -297042,6 +297054,7 @@ kurtilast.top
 kurtlarvadisidarbe31.com
 kurtlarvadisiilk97.com
 kurtlarvadisisiber.cyou
+kurtlsnkc.mywire.org
 kurtoclar.com
 kurtosmanresele.net
 kurtpusuda.tech
@@ -303027,6 +303040,7 @@ lkrvmb.xyz
 lksacdlcakldakclasdaklsads.sbs
 lksadl213jfdsjfas3-sd12312.shop
 lksadnlkj.net
+lksdfanjmlkfjnasklodfnoksdf.store
 lksdlslnlknslnm.net
 lkslktrslktlstlskl.net
 lksltslktslktlskltnm.net
@@ -354279,6 +354293,7 @@ palmiye-sultan.forum
 palmiye-sultan.help
 palmiye-sultan.net
 palmiye-sultan.org
+palmiyebuket.com
 palmiyebuket.net
 palmiyesulltan.site
 palmiyesultam.site
@@ -431237,6 +431252,7 @@ tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksgv.blogdns.org
 tarmkoopmarksgvitley.blogdns.org
 tarmkoopmarksgvitruy.blogdns.org
+tarmkoopmarksgvitruykekr.blogdns.com
 tarmkoopmarksgvitruylke.blogdns.com
 tarmkoopmarksonl.blogdns.com
 tarmkoopmarksonline.blogdns.com
@@ -431284,6 +431300,7 @@ tarmkopmarkvcc.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
 tarmkopmsrkdf.is-a-llama.com
 tarmkopmsrrkdflleyey.endofinternet.org
+tarmkopmsrrkdflleykay.endofinternet.org
 tarmkopmsrrkdflruyley.dontexist.org
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
@@ -443576,6 +443593,7 @@ tpttgov.top
 tpttt.top
 tpttuicwxome.biz
 tpu.tvrksnresbhdczsmr.store
+tpumpuam.cfd
 tpupleco.duckdns.org
 tpurandevolstur.uk
 tpus20.net
@@ -449821,6 +449839,7 @@ trojinteste.ddns.net
 trojn444.ddns.net
 trokki.top
 trokpguhn.com
+trokpsna.gleeze.com
 trolaypfd.site
 trolitrader.pw
 trollbased1452.ddns.net
@@ -487168,6 +487187,7 @@ www-turkiyegovtr.com
 www-turkiyeisbankasi-kampanyakatilim-tc.com
 www-turkiyeisbankasi-kampanyakatilim-tr.com
 www-turkiyem-gov-tr.com
+www-turnvb-cptcareer-1ogin.myonlineportal.ch
 www-tuvturk.com
 www-tuvturkaracsistem.com
 www-tvbde-nerede-ayrica.myonlineportal.ch
