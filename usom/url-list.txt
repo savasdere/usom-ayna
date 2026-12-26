@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514733
+# kaynak: api | kayıt: 514743
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -2503,6 +2503,7 @@
 101-mayisozelfirsat.online
 101-mayisson.com
 101-mayissongun.com
+101-mobil-alisveris-online-extra-siparis-indirim-tr.vzz03331.site
 101-mobil-alisveris-online-tr.kasim-ozel.online
 101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
 101-mobil-alisvers-online-ozel-tr.sponsorda.online
@@ -57625,6 +57626,8 @@ ahlatcikuyumculukonline.com
 ahlatcimenkuldegerler.com
 ahlatcimenkuldegerler.xyz
 ahlatcimenkulkiymetler.com
+ahlatcimenkulonline.com
+ahlatcimenkultr.com
 ahlatcionline.com
 ahlatcistore.net
 ahlatciwebyatirim.com
@@ -67010,6 +67013,7 @@ aliviateconmigo.com.co
 alivockrepi.click
 aliwork.zapto.org
 aliydshoyow.com//db_template.php
+aliyecicek.com
 aliyenicenidengons.site
 aliyorsanindirimdenal.com.tr
 aliyorsanindirimdenal.xyz
@@ -76443,6 +76447,7 @@ asdddlvrt-dvrt.com
 asddfs333.nicepage.io
 asddfsdfs.ddns.net
 asddsa.site
+asddsadsadsadsatwea.store
 asddsdesdsdfsfdfebimcell444.net
 asddsdsdsasddbbmmmcelll.one
 asddsfzcxqwedfdsf.ddns.net
@@ -104754,6 +104759,7 @@ bizegelinoylegidin.net
 bizegelmeyenpisman.com.tr
 bizegidelim.net
 bizekimsegelemez.xyz
+bizekimsevuramaz.cfd
 bizendra.com.np
 bizenerjiweb.com
 bizeozelurunlerkapisgidiyor.com
@@ -348507,6 +348513,7 @@ onlinexz.hopto.org
 onlineyaninda.com.tr
 onlineyap.xyz
 onlineyapay.duckdns.org
+onlineyapay.org
 onlineyapi-basvuruceponay.vercel.app
 onlineyapicepavanjtajbasvurusu.vercel.app
 onlineyapicepbasvuruular.vercel.app
@@ -420553,6 +420560,7 @@ sponsorluonay.net
 sponsorluorganizasyon.online
 sponsorlupromosyon.com
 sponsorlur3.shop
+sponsorlur4.shop
 sponsorlureferans.com
 sponsorlureklam-16.xyz
 sponsorlureklam-30.xyz
@@ -431299,6 +431307,7 @@ tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
+tarmkoopmarksgitruykekre.blogdns.org
 tarmkoopmarksgv.blogdns.org
 tarmkoopmarksgvitley.blogdns.org
 tarmkoopmarksgvitruy.blogdns.org
@@ -470064,6 +470073,7 @@ veyronix.biz
 veyrouna.com
 veyselgeliyorumdiyarbakir.tk
 veytrmzdp.wcnv20.cn/instagram-me
+vez6174.site
 vezawahoy.com
 vezgecmemanadolu.online
 vezne-elekttronik.weebly.com
