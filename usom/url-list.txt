@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514814
+# kaynak: api | kayıt: 514830
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -28228,6 +28228,7 @@
 42213212254122455122455224596.xyz
 42213212254122455122455224597.xyz
 42213212254122455122455224598.xyz
+42213212254122455122455224599.xyz
 4226541e-3.b-cdn.net
 4231213213123.cloud
 423123543412312534234.online
@@ -41072,6 +41073,7 @@
 89.47.166.86
 89.64.70.69
 89.67.211.162
+89053253.sbs
 89113133.cloud
 891244.xyz
 89151111.com
@@ -65985,6 +65987,7 @@ alemdetek1.xyz
 alemdeyek1.xyz
 alemdeyok1.xyz
 alemencik1.ddns.net
+alemivo.online
 alemmcukur.com
 alemreson.com
 alemvnelff.duckdns.org
@@ -69379,6 +69382,7 @@ anadolukoprusu.com
 anadolukultur.net
 anadolulinked.com
 anadolumahkeme.org
+anadolumcicek.com
 anadolumcicek.netlify.app
 anadolumd-portfoy.com
 anadolumd.com
@@ -91797,6 +91801,7 @@ bdv-bsvcmpgn.lat
 bdv-bsvcmpgn.shop
 bdv-cmpgn.shop
 bdv-garanti-mobil-giris.com
+bdv-trvls.icu
 bdva-kampanyalar.net
 bdva.com.ru
 bdvimcceelll.com
@@ -144841,6 +144846,7 @@ deductiondrawback.top
 deductiveelastic.top
 deductshrubbery.top
 deduebofdupeops.ddns.net
+dedvanfd.blogspot.com
 dee-acik-dennizim.fun
 dee-dee-acikaciik.tech
 deedarchive.top
@@ -194026,6 +194032,7 @@ figuresubordinate.top
 figvan.com
 fihcaur.duckdns.org
 fihgdjhfdhffdf.net
+fihuvuv.shop
 fiiauediehduefuge.com
 fiiauediehduefuge.in
 fiiauediehduefuge.ru
@@ -204835,6 +204842,7 @@ garantibaharsurprizleri.ga
 garantibaharsurprizleri.gq
 garantibaharsurprizleri.ml
 garantibaharsurprizleri.tk
+garantibahis274.com
 garantibakimdayilbasi.com
 garantibambaska.top
 garantibanaozelkrdbbv.vercel.app
@@ -228030,6 +228038,7 @@ halkcepte.cf
 halkcepte.tk
 halkcepten2019firsatim.ml
 halkceptesube.tk
+halkcicek.com
 halkcimpatlamapls.ice.fo
 halkda--martsurprizleri.ml
 halkda--martsurprizleri.tk
@@ -234555,6 +234564,7 @@ hemenarackiralama.rest
 hemenarackiralama.shop
 hemenarackiralama724.online
 hemenarackiralamahizmeti.com.tr
+hemenaracmerkezi.com
 hemenaracmutlum.com.tr
 hemenaracmutlum.xyz
 hemenaracotokiralama.site
@@ -254960,6 +254970,7 @@ ikramiyesi.com
 ikramlari-prb.ml
 ikrammmmmm.xyz
 ikramonayparibuda.com
+ikramtarimda.theworkpc.com
 ikramtercih.xyz
 ikrea.or.kr/main/main_board.asp
 ikredi.online
@@ -314623,6 +314634,7 @@ megaboxes.store
 megabytesnow.online
 megacdn.ml
 megacdn.top
+megacicek.com
 megacitta190004.duckdns.org
 megadating333.top
 megadencer.top
@@ -330983,6 +330995,7 @@ nazargiyim.duckdns.org
 nazarvakfi.com
 nazazsfad.net
 nazchecker.com
+nazenincicek.com
 nazgroup0.com
 nazifeevdepaketleme.com
 nazihost.zapto.org
@@ -404774,6 +404787,7 @@ serverid-itm90124.duckdns.org
 serverinfo0verify.ddns.net
 serveriom.com
 serverjainpangwang.pw
+serverlane.pro
 serverlogs295.xyz
 serverlogs37.xyz
 serverlolxd.ddns.net
@@ -431359,6 +431373,7 @@ tarmkoopmarkltcv.blogdns.org
 tarmkoopmarkonlcn.blogdns.org
 tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksades.blogdns.org
+tarmkoopmarksadukesruy.doesntexist.org
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
@@ -434372,6 +434387,7 @@ techkveytpuangoldaltinfirsatalonline.com
 techlabproducts.com
 techlina.xyz
 techlucky-pro-deals.online
+techlumo.pro
 techmachin.com
 techmag.space
 techmaha.pw
