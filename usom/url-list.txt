@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514872
+# kaynak: api | kayıt: 514881
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -153294,6 +153294,7 @@ devletkapisi-hsgislem.gq
 devletkapisi-hsgyukleme.gq
 devletkapisi-onlinemobil-portal.tk
 devletkapisi.online
+devletkapisi.rf.gd
 devletkapisi.xyz
 devletkapisianindabasvuru.com
 devletkapisidestekbasvuru.com
@@ -154782,6 +154783,7 @@ dijicebinde.xyz
 dijicuucey.com
 dijiden.my-homeip.com
 dijihizlicebinde.click
+dijiiitaallkanal2331.top
 dijiistkartim.net
 dijiitaalbbvva4124.top
 dijiitaalbbvvaa325125.top
@@ -170127,6 +170129,7 @@ ebebebebek.xyz
 ebebek-store.ir
 ebebek.deepee.com
 ebebek.hediyegunleri.xyz
+ebebek.piglr.com
 ebebekbasvuru.site
 ebebekci.com
 ebebekdaindrm.net
@@ -222074,6 +222077,7 @@ guvenlik16.duckdns.org
 guvenlikampanyafirsatlariibance.tech
 guvenlikargo.com.tr
 guvenlikargo.online
+guvenlikaskobilgilendirmenoktaniz.duckdns.org
 guvenlikaskobilgilendirmenoktasi.duckdns.org
 guvenlikaskosigortaodemesi-s.duckdns.org
 guvenlikatil.com
@@ -235550,6 +235554,7 @@ henripizio.ddns.net
 henry123111.hopto.org
 henry1234.zapto.org
 henry180.ddns.net
+henry323silmi.com
 henryford.app
 hensoothe.top
 henstoun.com
@@ -431387,6 +431392,7 @@ tarmermera.net
 tarmfdykops.from-nv.com
 tarmikopmar.istmein.de
 tarmikopmarr.from-co.net
+tarmkofmarkt.blogsite.org
 tarmkoop-onlinemarket.blogdns.com
 tarmkoopacvc.writesthisblog.com
 tarmkoopacvckurtlarvadi.cechire.com
@@ -431412,6 +431418,7 @@ tarmkoopmarkltcv.blogdns.org
 tarmkoopmarkonlcn.blogdns.org
 tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksades.blogdns.org
+tarmkoopmarksadukesriy.boldlygoingnowhere.org
 tarmkoopmarksadukesruy.doesntexist.org
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
@@ -431472,6 +431479,7 @@ tarmkopmsrkdf.is-a-llama.com
 tarmkopmsrrkdflleyey.endofinternet.org
 tarmkopmsrrkdflleykay.endofinternet.org
 tarmkopmsrrkdflleykuy.gotdns.org
+tarmkopmsrrkdflleykuyade.homedns.org
 tarmkopmsrrkdflruyley.dontexist.org
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
@@ -431495,6 +431503,7 @@ tarmkopsmarkt.blogdns.com
 tarmkopson.giize.com
 tarmkopsvcc.is-found.org
 tarmkorparatfmlrlked.blogdns.org
+tarmkortff.lebtimnetz.de
 tarmkosgmark.shacknet.biz
 tarmkpmarkonlin.blogdns.com
 tarmkpmarkonlinsg.from-ok.com
