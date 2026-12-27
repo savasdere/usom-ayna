@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514794
+# kaynak: api | kayıt: 514797
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -34487,6 +34487,7 @@
 6112345-867566082.online
 611348134839.online
 61161672x.duckdns.org
+611a.duckdns.org
 612255225.cloud
 612282.xyz
 61231231235512.cloud
@@ -73981,6 +73982,7 @@ aracmuayenesistemi.com
 aracmuayenesistemi.xyz
 aracmuayenesonuc.com
 aracmuayenesorgu.com
+aracmuayenesorgulagovtr.xyz
 aracmuayenesorgulama.net
 aracmuayenesorgulamalar.com
 aracmuayenetabiki.blogspot.com
@@ -293937,6 +293939,7 @@ koopmarkt.app
 koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
 koopratftmatkrde.blogdns.org
+koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
 kooprmarktctvbv.blogdns.org
 kooprmarktrk.blogdns.org
