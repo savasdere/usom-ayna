@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 514963
+# kaynak: api | kayıt: 514973
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -80316,6 +80316,7 @@ avisotokoc.net
 avisotokoc.top
 avisotokocfilo.com
 avisotokockiralama.top
+avisotokocmerkez.com
 avisotokoconline.com
 avisotokocresmi.com
 avisotokocrezervasyon.com
@@ -80629,6 +80630,7 @@ avsarotomobil.online
 avsbaerd.giize.com
 avsbayi.com
 avsbayisi.com
+avsbireysel.com
 avsbireyselarac.com
 avsbireyselfilo.com
 avsbireyselkirala.com
@@ -152711,6 +152713,7 @@ devatarim.online
 devatria.pics
 devbayii.dev
 devbince.bolfirsatlar.com
+devcicek.com
 devcisco.com
 devciscoprograms.com
 devclancy.ddns.net
@@ -179030,6 +179033,7 @@ emilijawong754.xyz
 emilkxlrlaomde.net
 emily.bookbagpencilt.com
 emilyncrawford.com
+emin-evim.sbs
 emin1948.org
 eminadimlarla-ileriyedogru.sbs
 eminbutik.online
@@ -194498,6 +194502,7 @@ filorentkoc.net
 filorenttkiralama.com
 filormo.site
 filoroom.com
+filorotarentacar.com
 filosavis.com.tr
 filoservisim.com
 filotokirala.net
@@ -220383,6 +220388,7 @@ guncelsitequantum57zlmqv.click
 guncelsitesm11.xyz
 guncelsitestormyz8xqlvp.click
 guncelsiteultraz57lqp9yx.click
+guncelsiteyegiriyor.cam
 guncelsitmiz3d3.blogspot.com
 guncelslkayetapp.com.ru
 guncelslkayetlerimlz.com.pl
@@ -229528,6 +229534,7 @@ hangikredi.shop
 hangikredi.website
 hangikredim.com
 hangikredim26.com
+hangikredin.com
 hangikredin489874120.sbs
 hanginakitavans.com
 hangisi2benim.site
@@ -294026,6 +294033,7 @@ koopmarkett2024.com
 koopmarkt.app
 koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
+koopratfshop.blogdns.com
 koopratftmatkrde.blogdns.org
 koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
@@ -431485,6 +431493,7 @@ tarmkoopmarkltcv.blogdns.org
 tarmkoopmarkonlcn.blogdns.org
 tarmkoopmarkonlnodeme.blogdns.com
 tarmkoopmarksades.blogdns.org
+tarmkoopmarksadukesreyy.doesntexist.org
 tarmkoopmarksadukesriy.boldlygoingnowhere.org
 tarmkoopmarksadukesruly.readmyblog.org
 tarmkoopmarksadukesruy.doesntexist.org
@@ -446020,6 +446029,7 @@ trackmymind.com
 tracknivo.sbs
 trackphone.mobi
 trackpostswis.hopto.org
+trackpttgovtr.toscanacasa.eu
 trackrecs.host
 tracks4me.biz
 tracksummer.com
