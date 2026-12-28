@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515151
+# kaynak: api | kayıt: 515155
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -90908,6 +90908,7 @@ bbva-online-bank.ml
 bbva-online-gestiones.com
 bbva-online-hemen.com
 bbva-online-on.com
+bbva-online.com
 bbva-online.com.tr
 bbva-online.sbs
 bbva-onlineactivity.com
@@ -190553,6 +190554,7 @@ facebooklogin-news.ph
 facebooklogin-pets.ph
 facebooklogin-za-zone.ph
 facebooklogin21.blogspot.com
+facebooklogin222bank.com.ph
 facebooklogin33bank.com.ph
 facebookloginaccess-tr.com.ph
 facebookloginadmin.blogspot.com
@@ -431657,6 +431659,7 @@ tarmkoopmarksadukesriy.boldlygoingnowhere.org
 tarmkoopmarksadukesruly.readmyblog.org
 tarmkoopmarksadukesruy.doesntexist.org
 tarmkoopmarksaduleuy.endofinternet.org
+tarmkoopmarksaduleuy.from-me.org
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
@@ -511221,6 +511224,7 @@ zipcode96.ddns.net
 zipdekart3d.live
 zipdifferentiate.top
 zipezuu.shop
+zipfilo.online
 zipfiloarackiralama.com
 zipformidable.top
 zipgorent.com
