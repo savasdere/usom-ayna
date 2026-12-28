@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515078
+# kaynak: api | kayıt: 515115
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -901,6 +901,7 @@
 09820158356252.com
 0987.hopto.org
 09958350887956.com
+09994bekleyin.blogspot.com
 09999944112.cloud
 099altiayertmysozl.store
 099kirksekizaymys.store
@@ -8248,6 +8249,7 @@
 141.95.16.111
 141.95.177.129
 141.95.72.59
+141.95.72.61
 141.95.84.40
 141.98.10.115
 141.98.10.149
@@ -13220,6 +13222,7 @@
 1806963.site
 1808nett.xyz
 181.10.144.116
+181.104.41.119
 181.112.157.42
 181.118.145.196
 181.118.183.27
@@ -21424,6 +21427,7 @@
 221.226.192.77
 221.229.204.177
 221.232.247.2
+221.232.249.221
 221.234.36.123
 22102024inxlerimxlerimxdkfkfkfkf.com
 2212121331904.duckdns.org
@@ -24572,6 +24576,7 @@
 31.76.87.52
 31.77.116.194
 31.77.116.92
+31.77.170.54
 31.77.195.32
 31.77.220.141
 31.77.229.35
@@ -26613,6 +26618,7 @@
 38.190.198.52
 38.190.208.172
 38.190.250.151
+38.20.228.62
 38.207.148.147
 38.207.158.2
 38.207.177.227
@@ -28976,6 +28982,7 @@
 45.135.193.118
 45.135.193.215
 45.135.194.11
+45.135.194.20
 45.135.194.34
 45.135.194.53
 45.135.194.71
@@ -29135,6 +29142,7 @@
 45.144.53.145
 45.145.12.163
 45.145.12.163.sslip.io
+45.145.12.217
 45.145.185.17
 45.145.185.229
 45.145.185.85
@@ -32793,6 +32801,7 @@
 521lk215kl215.xyz
 52213212254122455122455224590.xyz
 52213212254122455122455224591.xyz
+52213212254122455122455224592.xyz
 522199924210kuzas.shop
 52235236fsd523.click
 522g86.info
@@ -33174,6 +33183,7 @@
 546546544ss.duckdns.org
 54654654654654.space
 5465468468455g54g54g.blogspot.com
+5467534535434.sbs
 5467744566.cloud
 5467892346.top
 5468498166556461.cloud
@@ -33533,6 +33543,7 @@
 58.151.88.135
 58.152.186.135
 58.180.56.28
+58.182.55.158
 58.19.11.97
 58.211.144.243
 58.220.21.12
@@ -66647,6 +66658,7 @@ alisveris-odemesepeti.com
 alisveris-odemesi.com
 alisveris-onay.com.tr
 alisveris-online-kampanya.fun
+alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
 alisveris-online-ozel-mobil-extra-tr.ozks443.site
 alisveris-online-ozel.cc.cd
@@ -74710,6 +74722,7 @@ araliktabufirsatlarkacmaz.com.tr
 araliktabufirsatlarkacmaz.online
 araliktabufirsatlarkacmaz.xyz
 araliktafirsatlar.online
+araliktaflrsat.com
 araliktaki-son-indirimler.shop
 araliktaki-son-kampanyalar.shop
 araliktasondonem.com
@@ -114628,6 +114641,7 @@ bstz2txp.tw
 bsubem.my-homeip.com
 bsukgq4lfpg864xovqd.com
 bsv-capmng.shop
+bsv-cnnpfg.icu
 bsv-grnb-asc.top
 bsv-mbl.cfd
 bsv-online.cfd
@@ -127567,6 +127581,7 @@ cezauzlasmasisorgula.com
 cezauzlasmasorgusu.com
 cezavergiharcislemi.sg-host.com
 cezavergiharcislemleri.sg-host.com
+cezbe031.site
 cezbrcj.duckdns.org
 cezktkegrgel.net
 cezmisahin87995.workers.dev
@@ -143578,6 +143593,7 @@ dasfijoertyrtye.top
 dasfkhkazasafhsa.click
 dasfsdfvsdvfdsgrty.shop
 dasgcxastqq.click
+dasghfhfgdrrass2.dns.army
 dasgsdfyhetq.click
 dash.awaydouble.org
 dash.bestwhozi.com
@@ -144309,6 +144325,7 @@ dcoici.duckdns.org
 dcojstqvuton.info
 dcomplices.com
 dcontrols.pro
+dcotrofjdqvc72tsv0e0phwirwhykj36z.intlsv.sbs
 dcpieters.co.za//db_template.php
 dcpojmiqyxhi.biz
 dcqfs.com
@@ -194321,7 +194338,9 @@ filemarket.sbs
 filemarket.teb.com.se
 filemarketalisverisrehberi.cfd
 filemarketalisverisrehberi.cyou
+filemarketalisverisrehberimarket.bond
 filemarketalisverisrehberimarket.cfd
+filemarketalisverisrehberimarket.icu
 filemarketalisverisrehberimarket.rest
 filemarketalisverisrehberimarket.sbs
 filemarketalisverisrehberimarket.shop
@@ -196318,6 +196337,7 @@ firsatekayiti.com
 firsatekim-basvurusukampanyasi.tech
 firsateklifionayla.com
 firsatekmobilacikdenizv2denizbank.co.vu
+firsatekrani201no.online
 firsatekrani203.online
 firsatemeklidesendurmaalmony.shop
 firsatemekliyefirsatsanadaal.click
@@ -252617,6 +252637,7 @@ ibm-cert.com
 ibm43bg2ilapqxwvaj7jw4o.ddns.net
 ibmaknlcgv.com
 ibmbm.com
+ibmenkuldeger.com
 ibmenkuldegerler.com
 ibmlotus.net
 ibmquantify.com
@@ -259853,6 +259874,7 @@ infoarrival-aboutcheck.com
 infoattention.com
 infobankofamrica.ddns.net
 infobasedomain.click
+infobaseprimeweb.com
 infobinanceonline.com
 infobireysel.com
 infobireysel.online
@@ -290695,6 +290717,7 @@ kkoopmar2.duckdns.org
 kkooyyunkurbandestegi-akkbbnkk.online
 kkoperatftarmmarket.blogdns.com
 kkopmar22.duckdns.org
+kkoptkmartin.duckdns.org
 kkosmanfearleesdser.com
 kkosmanfearles.duckdns.org
 kkosmanfearleskk.duckdns.org
@@ -292001,6 +292024,7 @@ kmpnyayeniyilxc.blogspot.com
 kmpnybrd-com-tr-525749.hostingersite.com
 kmpnybrd.com
 kmpnybsvr139.online
+kmpnybsvrr41912.online
 kmpnybsvrrprmsyn319.info
 kmpnybsvrrprmsyn319.pro
 kmpnybsvrrrprsmynn15329.info
@@ -294055,6 +294079,7 @@ kookokookokookokokokokkoooo.site
 kooky387.xyz
 koolakolasq.info
 koolpandaz.com
+koolpratafmalkded.blogsite.org
 kooltukfasf.xyz
 kooml-gov-qa.xyz
 koonadance2.com
@@ -294088,6 +294113,7 @@ kooperatifmarketson.blogspot.com
 kooperatifonline.vercel.app
 kooperatiftenhalka.sbs
 kooperatifweb.sbs
+kooperfshop.doomdns.org
 kooperttarim.dnsalias.com
 kooperttarimd.dnsdojo.com
 koopgunremy.duckdns.org
@@ -294120,6 +294146,7 @@ koora-egypt.com
 kooshesh-co.com/mndv63
 kop-tan-al.duckdns.org
 kop1da-a1o1-f1rsatnet.net
+kopaaratfmrkled.blogdns.org
 kopahghm.click
 kopakopaz.host
 koparas.click
@@ -332211,6 +332238,7 @@ nerdeysenorda.net
 nerdeyusufordabur.blogspot.com
 nere-basvur-aidat-geri-iadesi-bireysel.com
 nere.basvurm-desdek-kampanyasi-bireysel.xyz
+nere322.site
 nerede-boyle-sevdiren-biziz.top
 nerede-boyle-sevindiren-indirim-goreceksiniz-burada.com
 nerede-istersen-oraya-kadar-gelir-mutlu-edecekler.com
@@ -333168,6 +333196,7 @@ new-visit.us
 new-year-binance-campaign.net
 new-year-binance.net
 new-year-gifts-bn02.cloud
+new-year.my-homeip.de
 new.9simvip.cfd
 new.alwayspower.dev
 new.blnance-basvuru.info
@@ -361329,6 +361358,8 @@ pazargununefsanefirsaltarikacirma.sbs
 pazargununeozeli.online
 pazargunuozel.com.tr
 pazarhaftasi.name.tr
+pazarhaftasi.net.tr
+pazarhaftasi.web.tr
 pazarhcm65.com
 pazarhizmetleri62.com
 pazarhizmetleri77.com
@@ -368624,6 +368655,7 @@ prmosyonbasvrlar.click
 prmsnykmpnyaagrnt.info
 prmsnynkbmp412.online
 prmsnynkmpnyabasrvr6546.online
+prmsnynkmpnybsvr45.online
 prmsnynnbsvrrgrnttt.info
 prmsnynnbsvrrgrnttt.pro
 prmsnynnbsvrrkmnpnyaa.click
@@ -431374,6 +431406,7 @@ taredovimukx.com
 tarek.casa
 tarek10.hopto.org
 tarek90.zapto.org
+taremkofshop.dyndns.org
 taremsrweraa.app
 tarentrycommunity.com
 taresototamirrci34.duckdns.org
@@ -431590,6 +431623,7 @@ tarmkoopmarksadukesreyy.doesntexist.org
 tarmkoopmarksadukesriy.boldlygoingnowhere.org
 tarmkoopmarksadukesruly.readmyblog.org
 tarmkoopmarksadukesruy.doesntexist.org
+tarmkoopmarksaduleuy.endofinternet.org
 tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
@@ -486674,6 +486708,8 @@ www-login.website
 www-logs-validation-security.duckdns.org
 www-lsube-kuweytumreziyareti.gq
 www-lytb-cpte-webta.myonlineportal.ch
+www-makevp-cpttb-either.myonlineportal.de
+www-makevp-cpttb-eithers.myonlineportal.de
 www-maliyebakanligi-iade-tr.com
 www-maptb-cepteyiz-ayrica.myonlineportal.ch
 www-market-a101.com
@@ -502929,6 +502965,7 @@ yenidonemhediyesibnturkiyeden.com
 yenidonemodemesi.com
 yenidonemozeletkinlikler.net
 yenidonemozeletkinliklercekilisi.net
+yenidunyabakisi.com
 yenidunyaburasiprb.com
 yenidunyadabasladigel.com
 yenidunyaduzenibuymus.com
