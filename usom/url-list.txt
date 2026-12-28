@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515036
+# kaynak: api | kayıt: 515078
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -5013,6 +5013,7 @@
 108.165.147.226
 108.165.179.194
 108.165.23.61
+108.165.95.5
 108.167.137.27/~onlinet6
 108.167.137.37/eonlineg
 108.170.20.72
@@ -5829,6 +5830,7 @@
 113.193.95.44
 113.20.0.137
 113.20.0.225
+113.20.3.196
 113.200.218.226
 113.203.240.82
 113.227.237.46
@@ -7411,6 +7413,7 @@
 130.94.102.111
 130.94.102.52
 130.94.108.151
+130.94.109.54
 130.94.114.30
 130.94.122.108
 130.94.123.86
@@ -7432,6 +7435,7 @@
 130.94.65.159
 130.94.67.207
 130.94.67.235
+130.94.67.238
 130.94.9.132
 130.94.91.53
 130.94.92.168
@@ -11581,6 +11585,7 @@
 16642872-coinbase.com
 166616.xyz
 166bank.com
+167-114-187-145.sslip.io
 167-86-112-89.plesk.page
 167.104.100.42
 167.104.103.72
@@ -12716,6 +12721,7 @@
 177.212.147.128
 177.22.44.30
 177.23.8.150
+177.231.251.14
 177.242.214.30
 177.243.216.132
 177.255.85.101
@@ -14890,6 +14896,7 @@
 187.32.6.225
 187.34.17.109
 187.49.39.246
+187.52.43.52
 187.53.109.38
 187.58.245.168
 187.73.205.190
@@ -17131,6 +17138,7 @@
 199.45.154.154
 199.47.121.113
 199.47.242.208
+199.58.180.109
 199.59.242.153
 199.91.220.111
 199.91.221.237
@@ -18637,6 +18645,7 @@
 200.251.23.57
 200.31.254.235
 200.4.220.172
+200.46.104.179
 200.52.196.233
 200.58.107.25
 200.58.84.99
@@ -19835,6 +19844,7 @@
 203.91.119.4
 203.91.72.101
 203.91.74.177
+203.91.76.102
 203.91.93.189
 203.95.8.98
 203.95.9.54
@@ -20743,6 +20753,7 @@
 212.68.34.132
 212.68.34.226
 212.69.85.41
+212.70.135.252
 212.70.149.10
 212.70.149.14
 212.70.149.82
@@ -24184,6 +24195,7 @@
 3.112.192.119
 3.122.143.26
 3.125.133.196
+3.129.60.94
 3.136.16.137
 3.140.196.30
 3.16.81.254
@@ -26544,6 +26556,7 @@
 38.132.101.45
 38.132.111.23
 38.132.99.167
+38.133.142.167
 38.134.148.20
 38.134.148.218
 38.134.148.74
@@ -32090,6 +32103,7 @@
 50.255.126.65
 50.30.40.196
 50.35.168.148
+50.35.21.34
 50.63.202.50
 50.63.202.55
 50.7.118.114
@@ -35211,6 +35225,7 @@
 65.21.85.21
 65.222.202.53
 65.222.221.216
+65.38.109.17
 65.38.120.110
 65.38.120.38
 65.38.121.107
@@ -36866,6 +36881,7 @@
 7051.gsm.360safe.company
 706526125.dfgqdsd.ru
 706aim5p.duckdns.org
+706cf36c4eceb6de-79-169-220-221.serveousercontent.com
 7070-ppxcx-a1-3gg5ufwp666ee644-1300076834.tcb.qcloud.la
 70708723422833.duckdns.org
 70795143.dfgqdsd.ru
@@ -37774,6 +37790,7 @@
 77.239.124.108
 77.239.124.110
 77.239.124.119
+77.239.124.120
 77.239.124.13
 77.239.124.131
 77.239.124.136
@@ -37785,6 +37802,7 @@
 77.239.124.162
 77.239.124.167
 77.239.124.181
+77.239.124.189
 77.239.124.212
 77.239.124.225
 77.239.124.233
@@ -38086,7 +38104,9 @@
 78.153.149.90
 78.153.155.152
 78.153.5.183
+78.154.103.22
 78.154.103.33
+78.154.103.9
 78.155.199.199
 78.159.97.56
 78.16.53.193
@@ -38312,6 +38332,7 @@
 79.143.24.190
 79.143.87.216
 79.160.207.214
+79.169.220.221
 79.171.124.211
 79.172.212.216
 79.176.141.253
@@ -41275,6 +41296,7 @@
 8d3bab79.duckdns.org
 8d3h27e.duckdns.org
 8d57mg.duckdns.org
+8d73e971c0e9c656-79-169-220-221.serveousercontent.com
 8d8ypzcydx35.icu
 8d927ak.duckdns.org
 8d94ph1.duckdns.org
@@ -41740,6 +41762,7 @@
 9-subat-firsatlari.shop
 9-subatfirsatlari.shop
 9.124.49.130
+9.247.136.111
 90-hgs.glitch.me
 90-trbinancekampanyasi-90.cloud
 90.120.65.153
@@ -57930,6 +57953,7 @@ ai.rxnsrvrgu.ru
 ai.tapxchange.com
 ai.wenxinzhineng.top
 ai33045e.duckdns.org
+ai4education.me
 ai51chw66.duckdns.org
 ai7wzovlc.duckdns.org
 ai8em1jpz.duckdns.org
@@ -65696,6 +65720,7 @@ aldinaldinsonfirsat.shop
 aldinaldinsonfirsat.site
 aldinaldinsonfisatlar.shop
 aldinaldinsonguun.com
+aldinaldinsonh.dnsup.net
 aldinaldinsonsaat.online
 aldinaldinss.blogspot.com
 aldinaldinstenley.site
@@ -66623,6 +66648,7 @@ alisveris-odemesi.com
 alisveris-onay.com.tr
 alisveris-online-kampanya.fun
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
+alisveris-online-ozel-mobil-extra-tr.ozks443.site
 alisveris-online-ozel.cc.cd
 alisveris-online-tr.xyz
 alisveris-online.com
@@ -83222,6 +83248,7 @@ b55dvn6.duckdns.org
 b56jxx5.duckdns.org
 b57098c6a254.net
 b591.com
+b5942bda929feed7-79-169-220-221.serveousercontent.com
 b5abqj.duckdns.org
 b5ba24k6xhxn7b.com
 b5bza8.duckdns.org
@@ -120199,6 +120226,7 @@ c020dd99-de56-42b9-b814-b0597cf4c270-00-hdw7n1mmg3v6.kirk.replit.dev
 c02o3mpych.com
 c03bkjgu.duckdns.org
 c03gprb.cn
+c05.156-246-93-111.sslip.io
 c05.45-39-198-18.sslip.io
 c05122.top
 c053b3f4bf47.com
@@ -133052,6 +133080,7 @@ collaborateshare.ddns.net
 collaboratesummon.top
 collaborateturtle.top
 collaboratinstle.top
+collaboration-move-franklin-obligation.trycloudflare.com
 collaborativechord.top
 collaborativescorn.top
 collaboromarketing.com
@@ -184653,6 +184682,7 @@ estrabornhot.com
 estram-onlineyukle.ml
 estramkart-yukle.ml
 estrella1221.duckdns.org
+estrellastar.org
 ests.live
 estudiaytrabajaencanada.com
 estudiobarco.com.ar
@@ -194292,6 +194322,7 @@ filemarket.teb.com.se
 filemarketalisverisrehberi.cfd
 filemarketalisverisrehberi.cyou
 filemarketalisverisrehberimarket.cfd
+filemarketalisverisrehberimarket.rest
 filemarketalisverisrehberimarket.sbs
 filemarketalisverisrehberimarket.shop
 filemarketi.com.tr
@@ -194341,6 +194372,7 @@ files6.uludagbilisim.com/setup/nbys_ah/v10480/nbys%20sms.zip
 files6.uludagbilisim.com/setup/nbys_ah/v10487/eimzakurulum.exe
 files6.uludagbilisim.com/setup/nbys_ah/v10487/nbyssgk.zip
 filesaccess.hopto.org
+filesatellite.com
 filescenter.cloud
 filesdwnl.top
 filesdwnld.top
@@ -248128,6 +248160,7 @@ hsmaptla.com
 hsmjecxa.com
 hsmlxp.com
 hsmrtkxofmbiqcinwskrcuyttiv.com
+hsn3.eu
 hsnatb.online
 hsncheck.net
 hsnewqerea.net
@@ -285632,6 +285665,7 @@ katiporimanatram.work
 katkat-koop.duckdns.org
 katkatbimcelltlyukleme.ga
 katkatfirsatlar.com
+katkatfrst.sbs
 katkatla.duckdns.org
 katkatlahemen.duckdns.org
 katkatscnd.duckdns.org
@@ -290940,6 +290974,7 @@ klimakapinda-101.com.tr
 klimakapinda-altus.com.tr
 klimalar-yuzbiirxde-indirimler.com
 klimalarri-sokktanal.com
+klimalilar.click
 klimam-soktaan.com
 klimam-soktan.com
 klimam24derecexd.com
@@ -294167,6 +294202,7 @@ koprtarmmarkegrp.from-ct.com
 koprtarmmarket.from-ma.com
 koprtf-onlinemarket.blogdns.com
 koprtfmarklndmrleri.does-it.net
+koprtifshop.blogsite.org
 koprtmafmrtketlndmr.gets-it.net
 kopru-bagla-t.myonlineportal.ch
 koprudgvsa.is-best.net
@@ -311395,6 +311431,7 @@ marinabaysandsapp.cyou
 marinabaysandscasino-go.cyou
 marinabaysandscasinogo.cyou
 marinade-finance.online
+marinadev168.duckdns.org
 marinayle.ooguy.com
 marineblogapi.azurewebsites.net
 marineglide.com
@@ -317923,6 +317960,7 @@ microsoftupdate001.duckdns.org
 microsoftupdated.com
 microsoftupdated.net
 microsoftupdatehost.hopto.org
+microsoftupdateonline.com
 microsoftupdatesoftware.ga
 microsoftuserman111.ddns.net
 microsoftvcred.ddns.net
@@ -393644,6 +393682,7 @@ sahibinden-param-guvende.get-odeme.online
 sahibinden-param-guvende.get-servis-onay.online
 sahibinden-param-guvende.get-siparis.online
 sahibinden-param-guvende.gq
+sahibinden-param-guvende.gt.tc
 sahibinden-param-guvende.guvendeparamonline.org.tr
 sahibinden-param-guvende.guvenli-alisveris-hizmet.online
 sahibinden-param-guvende.guvenli-alisveris-tr.online
@@ -433456,6 +433495,7 @@ tcmb-online.com
 tcmb-ref.online
 tcmb-tr.com
 tcmb-tr.live
+tcmb.yapitasi.com
 tcmb3985sayili-pan-de-mi-devlet-destek-paketi.ml
 tcmbank-tr.org
 tcmbb-gov.qnbfinansiadeler2021basvurusu.xyz
@@ -459413,6 +459453,7 @@ unby4ekgd.duckdns.org
 uncacophonous.org
 uncalandheg.com
 uncalculable.com
+uncali212lor.duckdns.org
 uncanoniseaeuge.com
 uncertain.duckdns.org
 uncertainchord.top
@@ -468030,6 +468071,7 @@ veergstjlsprstxxll.net
 veeweqfeuw.duckdns.org
 veexrgi-omede.net
 veeymndsnrd.gleeze.com
+veez332.site
 vefabursu.com
 vefficeurokalystye.hopto.org
 vefihonuhauv.ddns.net
