@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515422
+# kaynak: api | kayıt: 515424
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -312299,6 +312299,7 @@ marnead.cyou
 marnetico.com
 marnikovel.capital
 marno.zapto.org
+maro.lol
 marokinoement.zapto.org
 maronler.com
 maroon-fish-421768.hostingersite.com
@@ -444266,6 +444267,7 @@ tpurandevolstur.uk
 tpurndvuhzli.cfd
 tpus20.net
 tpvccdrqlwft.io
+tpvtrsandevu.art
 tpvxn1.duckdns.org
 tpwebkmpnyozel.site
 tpxlolrkm.shop
