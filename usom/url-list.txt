@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515285
+# kaynak: api | kayıt: 515300
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -24180,6 +24180,7 @@
 2za4d.com
 2zb3g5.inamc.ru
 2zc.us
+2zentharo.cyou
 2zf5al3s2.duckdns.org
 2zgmrdv.duckdns.org
 2zkd2v.duckdns.org
@@ -32822,6 +32823,7 @@
 52213212254122455122455224591.xyz
 52213212254122455122455224592.xyz
 52213212254122455122455224593.xyz
+52213212254122455122455224594.xyz
 522199924210kuzas.shop
 52235236fsd523.click
 522g86.info
@@ -61313,6 +61315,7 @@ akbankaidat.com
 akbankaidatiade.com
 akbankaidatiadeportali.com
 akbankaidatiadezamani.com
+akbankailemakademisi.com
 akbankakkakkredibasvuru.online
 akbankalar.duckdns.org
 akbankam-otp.ml
@@ -121766,6 +121769,7 @@ canli-soohbet.net
 canli1shovchat.com
 canli2odme.22web.org
 canlibelediyegovtr.co.vu
+canlibuket.com
 canlichatsshow.ga
 canlicicekevi.com
 canlidestegi.com
@@ -129410,6 +129414,7 @@ ciceksepetim.site
 ciceksepetim.xyz
 ciceksepetin.info
 ciceksepetin.net
+ciceksepetin.org
 ciceksepetin.shop
 ciceksepetinde.com
 ciceksepetinde.de.com
@@ -178148,6 +178153,7 @@ elementsplugin.duckdns.org
 elementzone.shop
 elemsdfwed.net
 elemterekeyfe.com
+elenacicek.com
 elenamasaj.com
 elenen-edinim-gr.ink
 elephant.zzux.com
@@ -179186,6 +179192,7 @@ eminevimyatirim.com
 eminn115.zapto.org
 eminonu-toptan.shop
 eminonuarackiralama.com.tr
+eminotocikmaa.online
 eminsigortam.com
 eminxemre.shop
 emiondafe.giize.com
@@ -190876,6 +190883,7 @@ factionhomogeneous.top
 factionnitrogen.top
 factledger.online
 factlin.com
+factnovelis.com
 factocrestira.pro
 factonovaria.online
 factor9.win
@@ -194421,6 +194429,7 @@ filemarketkampanyalarimerkezi.shop
 filemarketrehberi.cfd
 filemarketrehberi.shop
 filemarketsiparis.sbs
+filemarketyoreselurunlerrehberi.rest
 filemarketyoreselurunlerrehberi.shop
 filemarkt.duckdns.org
 filemensetres.com
@@ -302243,6 +302252,7 @@ liksaderese-zeredesede.lol
 lil.frstkmpgrntbbvx.com.tr
 lil848934984357398475.blogspot.com
 lila152512.duckdns.org
+lilacicek.com
 lilacspire.com
 liladecor.com.tr/administrator/templates/system/connection.php
 lilceybabareklamda.net
@@ -360862,6 +360872,7 @@ pay.googleinstall.com
 pay.p1rl00.xyz
 pay.sahibinden.ticaretimizguvende.com
 pay.ticaretyap.shop
+pay.tr-odeme.com
 pay123.ddns.net
 pay4exchanger.net
 payacikdenizv2denizbank.co.vu
@@ -431700,6 +431711,7 @@ tarimorman-gov.weebly.com
 tarimormangovtr.info
 tarimrandevusu.app
 tarimsgunlrskmp.duckdns.org
+tarimtarimurun.giize.com
 tarimteslimat.giize.com
 tarimziraati.xyz
 tarimzr.cfd
@@ -431810,6 +431822,7 @@ tarmkopds.sells-it.net
 tarmkoperatif.blogdns.com
 tarmkopermarket.blogdns.com
 tarmkopmafrketonl.blogdns.com
+tarmkopmarksgruysgly.is-saved.org
 tarmkopmarksgruyyu.hobby-site.org
 tarmkopmarkvcc.blogdns.com
 tarmkopmeratflndmrleri.does-it.net
@@ -431842,6 +431855,7 @@ tarmkopsmarkt.blogdns.com
 tarmkopson.giize.com
 tarmkopsvcc.is-found.org
 tarmkorparatfmlrlked.blogdns.org
+tarmkortff.blogdns.net
 tarmkortff.lebtimnetz.de
 tarmkosgmark.shacknet.biz
 tarmkpmarkonlin.blogdns.com
@@ -445408,6 +445422,7 @@ tr-odeme-ilanlar.com
 tr-odeme-onay.online
 tr-odeme-online.sa.com
 tr-odeme-servislerim.com
+tr-odeme.com
 tr-odeme.online
 tr-odeme.sa.com
 tr-odemeadimi.com
