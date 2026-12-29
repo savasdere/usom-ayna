@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515398
+# kaynak: api | kayıt: 515408
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -76272,6 +76272,7 @@ asadawedsadqwfq.net
 asadcddlvt-svdtt.com
 asadercanes.duckdns.org
 asaderepilo-cerefere.lol
+asadmalik8691.workers.dev
 asadredman32.xyz
 asadsadsasds.xyz
 asadsd3ad.com
@@ -174784,6 +174785,7 @@ eeiadehaziran.net
 eeiadehaziran.org
 eeihgdxidv.duckdns.org
 eeiul.marioadvisory.my.id
+eejhaljnsls78h.flashhub.net
 eejiad.duckdns.org
 eejuua.shop
 eekphqqmec.duckdns.org
@@ -201596,6 +201598,7 @@ frkarayoluhgsgecsode.duckdns.org
 frkbelasi.cfd
 frkbhqofda.duckdns.org
 frklf.cn
+frkmetzcccaffttmeezz.sbs
 frknonlinege.com
 frlathhadiigelseetmedensen.world
 frlhb.duckdns.org
@@ -234846,6 +234849,7 @@ hemenas-sonvlsak.net
 hemenasatinall.click
 hemenaskq.com
 hemenaslc.click
+hemenauto.com.tr
 hemenavisaraclar.online
 hemenavisilekirala.online
 hemenavsarackirala.com.tr
@@ -291303,6 +291307,7 @@ klourfin.com
 klouverdima.info
 klowtron.com
 klpcomarlabasvuru.com
+klpooratftrmmakr.blogdns.org
 klpps.online
 klpps.site
 klps00.duckdns.org
@@ -294368,6 +294373,7 @@ kopr-fafmarkdekav.blogdns.com
 kopr-fafmarkdevak.blogdns.com
 kopra2016.ddns.net
 kopraatftarimmarked.blogdns.org
+kopratarfreklmlndrm.blogspot.com
 kopratf-mrkat.blogdns.com
 kopratfartmarket.blogspot.com
 kopratrafmrkede.blogdns.org
@@ -318346,6 +318352,7 @@ migros.ekstra.pro
 migros.ekstra.site
 migros.elevateinnovatepro.com
 migros.it.com
+migros.myddns.me
 migros.tc
 migrosanal.github.io
 migrosanalmarket.space
@@ -318375,6 +318382,7 @@ migrosmarket.vip
 migrosmarketsanal.space
 migrosn1onlin-devcmua-kanpnyalarnztcl1.b-cdn.net
 migrosn1onlin-devcmua-kanpnyalarnztyv734.b-cdn.net
+migrosonline.bounceme.net
 migrosonlinekampanya.xyz
 migrossaanallmarketim.com
 migrossanalmarket.shop
@@ -332451,6 +332459,7 @@ nergisolmaz.online
 nergsy.ddns.net
 nergsykonafa.ddns.net
 nergynutrition.com
+nerimanavm.com
 nerivo.online
 nermesher.com
 nerminayda.buzz
@@ -444240,6 +444249,7 @@ tpulahmnypb.cfd
 tpumpuam.cfd
 tpupleco.duckdns.org
 tpurandevolstur.uk
+tpurndvuhzli.cfd
 tpus20.net
 tpvccdrqlwft.io
 tpvxn1.duckdns.org
