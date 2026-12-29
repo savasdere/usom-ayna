@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515331
+# kaynak: api | kayıt: 515357
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -902,6 +902,7 @@
 0987.hopto.org
 09958350887956.com
 09994bekleyin.blogspot.com
+09995bekleyin.blogspot.com
 09999944112.cloud
 099altiayertmysozl.store
 099kirksekizaymys.store
@@ -4276,6 +4277,7 @@
 103.75.77.90
 103.76.20.226
 103.76.213.95
+103.77.192.145
 103.77.192.219
 103.77.210.80
 103.77.215.62
@@ -20916,6 +20918,7 @@
 213.21.239.62
 213.210.58.97
 213.218.160.56
+213.218.161.200
 213.226.100.140
 213.226.117.55
 213.226.123.104
@@ -23252,6 +23255,7 @@
 29.40.48.21
 290299234.sbs
 290jgg.duckdns.org
+29122026ceptetebkampanya.my-homeip.de
 2913590813908.com
 2916.app
 29182.cloud
@@ -36036,6 +36040,7 @@
 69.67.172.210
 69.67.173.30
 69.73.144.225
+69.8.133.250
 69.8.136.156
 69.84.240.57
 6904.cloud
@@ -40637,6 +40642,7 @@
 874526snnfrstlrknpya.online
 87456116.cloud
 874565755.cloud
+874596sonfrsltarkpny.online
 8746-5784-326945462-28734.com
 874pf.eaver1.com
 87524uyre.ddns.net
@@ -145057,6 +145063,7 @@ deepislem.22web.org
 deepl-fanyi.com
 deeplearng-deep.com
 deeplemonc.zapto.org
+deeply-components-broken-exempt.trycloudflare.com
 deeplyseak.top
 deepmindua.com
 deepmoler.at
@@ -183570,6 +183577,7 @@ erenkokuyoo.click
 erenkokyallss.click
 erenkokyaltirak.click
 erenlebrdacalsyrzken.xyz
+erenlerburadaherkesgelsin.com
 erenlerkatilimvakfi.com
 erenlucikopek.store
 erennasko.guru
@@ -195492,6 +195500,7 @@ findmyiphone.click
 findmyiphoneonline.cloud
 findmylocation.it
 findomest-visitearea-activati.duckdns.org
+findorent.online
 findresults.site
 findsupport.live
 findterminate.top
@@ -198954,6 +198963,7 @@ flexiblemaria.com
 flexiblemate.hopto.org
 flexiblepottery.top
 flexiblweariess.top
+flexim.my-homeip.de
 flexipagez.com
 flexirentarackiralama.com
 flexix.xyz
@@ -240797,6 +240807,7 @@ hhaqweraea.net
 hhazirlankampany.vercel.app
 hhbmjkp.duckdns.org
 hhcjzwswxo.duckdns.org
+hhdchhrseh8lv.flashhub.net
 hheamanseonaylisimler.blogspot.com
 hheltnhhlmmhmgj.ru
 hhesdeh.com
@@ -292855,6 +292866,7 @@ knowlledgeplace.com
 knownowactive.webflow.io
 knowpeel.top
 knowpredecessor.top
+knowralis.com
 knowtaste.top
 knowvin.com
 knpanyafirstatlra101.site
@@ -294229,6 +294241,7 @@ kooperatifmarketson.blogspot.com
 kooperatifonline.vercel.app
 kooperatiftenhalka.sbs
 kooperatifweb.sbs
+kooperfmarket.blogdns.com
 kooperfshop.doomdns.org
 kooperttarim.dnsalias.com
 kooperttarimd.dnsdojo.com
@@ -294243,6 +294256,7 @@ koopmarkt.app
 koopmrktndrlmer.duckdns.org
 kooponline.vercel.app
 koopratfshop.blogdns.com
+koopratfshop.dyndns-web.com
 koopratftmatkrde.blogdns.org
 koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
@@ -306667,6 +306681,7 @@ lusyz-pleskpanelleri-katil.ml
 lutchcamp.com
 lutcmz.net
 luteappiaoupghv.cn
+lutfenbekleyiiinyukleniyor399502.blogspot.com
 lutfenbekleyiinyukleniyor399501.blogspot.com
 lutfenbekleyiinyukleniyor399502.blogspot.com
 lutfenbekleyiinyukleniyor39956.blogspot.com
@@ -344997,6 +345012,7 @@ online-alisveris-onayin66.sbs
 online-alisveris-onayin89.sbs
 online-alisveris-onayin92.sbs
 online-alisveris-onayli.org
+online-alisveris-sadece-extra-mobil-tr.101ok54.site
 online-alisveris-sahibinden.com
 online-alisveris-sepeti-tr.utlrashop.top
 online-alisveris-sepetim.com
@@ -348073,6 +348089,7 @@ onlinemessenger.com-identifier-servicelog.name
 onlinemetabank.info
 onlinemetareklamlar.cfd
 onlinemetservice.hopto.org
+onlinemigros.bounceme.net
 onlinemis1emenutrapp.online
 onlinemis1emtrapp.online
 onlinemmarket.com.tr
@@ -391822,6 +391839,7 @@ sadf1sfafaefsdbimcellkampanya.xyz
 sadfaasdfasfafadsfa.com
 sadfaksfmakscc.com
 sadfasdfasdfasdfasdfasdf.net
+sadfasdfasdtjgiankjdsgs.store
 sadferwsgsd.click
 sadffsdgdgfdgdfgfd.store
 sadfsafsda230203mk.net
@@ -397832,6 +397850,7 @@ samtaltnnnexocan.net
 samtaltunnnnqas.com
 samtorpa.ddns.net
 samuaykkolnnns.duckdns.org
+samucanaykssss.duckdns.org
 samuelbooger.ddns.net
 samuelbrannan.com
 samuelelena.co
@@ -414377,6 +414396,7 @@ smartgrowthtulsa.com
 smarthideparkinn-guests02095.com
 smartinvestfund.site
 smartinvst.site
+smartkidbaron.com
 smartlabor.it
 smartlearn.vu
 smartlira-tr.com
@@ -431398,6 +431418,7 @@ taplrananivum.online
 taplrksd.web.app
 tapn.zapto.org
 tapnetic.pro
+tapnss.web.app
 tapok.zapto.org
 tapoliso.site
 tapouttv28.com
@@ -431670,6 +431691,7 @@ tarimkoop.app
 tarimkoop.com
 tarimkoopalisveris1.online
 tarimkooparatif.vercel.app
+tarimkoopdanindirimler.descarga-mg.co
 tarimkooperatif-market.blogdns.com
 tarimkooperatif.cfd
 tarimkooperatiff.cfd
@@ -431718,6 +431740,7 @@ tarimkredimarket.vercel.app
 tarimkredimarketim.cfd
 tarimkredimarketleri.cfd
 tarimkrediyatirim.com
+tarimkrediyatirimportfoy.com
 tarimkrediyemkooperatifleri.org
 tarimmarket.online
 tarimmarket24.com
@@ -431737,6 +431760,7 @@ tarimrandevusu.app
 tarimsgunlrskmp.duckdns.org
 tarimtarimurun.giize.com
 tarimteslimat.giize.com
+tarimurunlerimiz2.loseyourip.com
 tarimziraati.xyz
 tarimzr.cfd
 tariqalr.zapto.org
@@ -470727,6 +470751,7 @@ vfsdasdasdasdasdasdsdsa.cfd
 vfsddccaqw.duckdns.org
 vfsglobal.fr
 vfsglobalass.xyz
+vfsglobalcenter.tr
 vfsglobalss.xyz
 vfsglobalturkey.com
 vfsqlobel.com
@@ -514869,6 +514894,7 @@ zvvufznvrm.duckdns.org
 zvwmmkifec.duckdns.org
 zvxqur.com
 zvywdxivrf.duckdns.org
+zvz241.site
 zw.dinhk.net
 zw.phung123.com
 zw0r5gg.xdk8ax.cn
