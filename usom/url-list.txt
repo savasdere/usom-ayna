@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515247
+# kaynak: api | kayıt: 515252
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -21587,6 +21587,7 @@
 226619126422.cloud
 226sjx.duckdns.org
 227132.sa.com
+2277127456212.net
 2278795512591263.cloud
 227ccf0e.rwegyhyt.com.cn
 228-18-1-15-1.com
@@ -129364,6 +129365,7 @@ cicekn.com
 cicekolsun.com
 cicekpariltisi.com
 cicekrebalitee.sbs
+cicekriza.b-cdn.net
 cicekruyam.shop
 ciceksaati.app
 ciceksaati.co
@@ -194370,6 +194372,7 @@ filegunsonuhizmetleri.giize.com
 filegust.sbs
 fileguvenilirticaretmerkezimarket.cfd
 filehingulsubes.sbs
+filehizliteslimat.cfd
 filehubspot.com
 fileileonlineteslim.com
 filejurere23.hopto.org
@@ -362783,6 +362786,7 @@ perubitnewslive.com
 perugemstones.com
 peruriches.xyz
 pervasivetext.top
+pervizcicek.com
 perw.ofopewq.top
 pesalcamben2030.com
 pesana.net
@@ -437564,6 +437568,7 @@ teslimaynigunn.sbs
 teslimeaynigun.sbs
 teslimguvenceli.com.tr
 teslimiplat-irtwebtr.com
+teslimmakinatarim.giize.com
 teslimplatform-kurulutrdestek.com
 teslondon.duckdns.org
 tesmail-var.ddns.net
