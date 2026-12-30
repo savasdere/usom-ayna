@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515424
+# kaynak: api | kayıt: 515427
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -63992,6 +63992,7 @@ aktuelcebindecom.com
 aktuelcep.cfd
 aktuelceple.biz.tr
 aktuelceple.com.tr
+aktuelceple.info.tr
 aktuelceple.net.tr
 aktuelceple.org.tr
 aktuelceple.tv.tr
@@ -80822,6 +80823,7 @@ avsgroupfilo.online
 avsgroupfilom.online
 avsgroupgo.online
 avsgroupgocar.online
+avsgrouphemenkirala.online
 avsgroupkirala.com
 avsgroupkirala.online
 avsgrouprent.com
@@ -470638,6 +470640,7 @@ vevrgihizxlivergodeme.net
 vevrgiodemeler.net
 vevsavaysy.net
 vevvvvvefvg.online
+vewatys.opik.net
 vewcokbfxv.duckdns.org
 vewebetrew1.website
 vewegesat1.website
