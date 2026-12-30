@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515518
+# kaynak: api | kayıt: 515535
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -4218,6 +4218,7 @@
 103.48.132.8
 103.48.132.9
 103.48.81.76
+103.5.114.138
 103.5.124.94
 103.51.147.183
 103.52.153.142
@@ -6424,6 +6425,7 @@
 121.127.33.212
 121.127.34.150
 121.128.173.237
+121.138.243.158
 121.14.17.168
 121.156.203.3
 121.160.102.68
@@ -9757,6 +9759,7 @@
 152.136.57.182
 152.169.70.42
 152.175.76.16
+152.230.40.218
 152.233.30.18
 152.236.14.113
 152.236.3.8
@@ -16428,6 +16431,7 @@
 195.181.169.92
 195.181.247.57
 195.189.226.54
+195.190.104.57
 195.2.71.214
 195.2.76.141
 195.2.79.117
@@ -18918,6 +18922,7 @@
 202.50.55.16
 202.53.148.24
 202.53.148.26
+202.54.170.222
 202.56.2.126
 202.57.133.155
 202.58.105.38
@@ -20060,6 +20065,7 @@
 206.237.3.252
 206.237.30.232
 206.237.4.54
+206.238.114.204
 206.238.115.207
 206.238.178.71
 206.238.179.173
@@ -29428,6 +29434,7 @@
 45.158.196.75
 45.158.196.81
 45.158.199.240
+45.159.16.66
 45.159.209.228
 45.159.223.177
 45.159.248.110
@@ -37278,6 +37285,7 @@
 73.127.195.228
 73.128.178.221
 73.131.136.239
+73.131.79.193
 73.151.236.31
 73.153.192.98
 73.25.109.183
@@ -42939,6 +42947,7 @@
 93.152.214.134
 93.152.220.44
 93.152.220.87
+93.152.221.19
 93.152.221.199
 93.152.221.226
 93.152.221.74
@@ -43415,6 +43424,7 @@
 95.133.243.159
 95.135.181.151
 95.135.181.84
+95.139.171.96
 95.140.148.120
 95.141.115.108
 95.141.34.222
@@ -84194,6 +84204,7 @@ baglantiyatikla.site
 baglatinizbbvahemeen.duckdns.org
 bagllatinizblvvahenmen.duckdns.org
 baglost3.skin
+baglrsubgunlers.duckdns.org
 bagnolipisa.it
 bagrenopluotsg.duckdns.org
 bagrk5v4z.duckdns.org
@@ -179255,6 +179266,7 @@ eminenceunification.top
 eminentrelic.top
 eminentvaccine.top
 eminevim.vercel.app
+eminevimm.duckdns.org
 eminevimonline.com
 eminevimyatirim.com
 eminn115.zapto.org
@@ -290840,6 +290852,7 @@ kkisterseherseyolur.com
 kkitakip.com
 kkitqhwcbxevkoq.cn
 kkjjhhdff.site
+kkk.kj5599.com
 kkk44443.site
 kkkclub.ddns.net
 kkkhgss.com
@@ -316307,6 +316320,7 @@ merv33d4213dds33.wiki
 merv34i43i2ds.wiki
 mervchsmn.mywire.org
 mervcvacvde.giize.com
+mervcvae.giize.com
 mervd12-af.space
 mervddved.giize.com
 mervedenizbukulmez.online
@@ -345108,6 +345122,7 @@ online-alisveris-hizmetims.com
 online-alisveris-mg.cfd
 online-alisveris-mg.cyou
 online-alisveris-mg.icu
+online-alisveris-mobil-cep-ozel-tr.mzao121.site
 online-alisveris-mobil-ozel-extra-tr.101estra.site
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
 online-alisveris-mobil-ozel-tr.101serc.site
@@ -393205,6 +393220,7 @@ sahibinden-get.mobilservis-36.sbs
 sahibinden-get.mobilservis-37.sbs
 sahibinden-get.mobilservis-39.sbs
 sahibinden-get.mobilservis-64.sbs
+sahibinden-get.mobilservis-67.sbs
 sahibinden-get.mobilservis-84.sbs
 sahibinden-get.mobilservis-92.sbs
 sahibinden-get.mobilservis-93.sbs
@@ -431852,6 +431868,7 @@ tarimkoperatifmarket.com
 tarimkoperatifsepeti.online
 tarimkoperetifarket.blogdns.com
 tarimkoperetifarket.cechire.com
+tarimkopmarket.com
 tarimkopmarketonlayn.blogdns.com
 tarimkopmarketonline.blogdns.com
 tarimkopmarketonlinee.blogdns.com
