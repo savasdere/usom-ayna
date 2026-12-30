@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 515535
+# kaynak: api | kayıt: 515570
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -32851,7 +32851,10 @@
 52213212254122455122455224593.xyz
 52213212254122455122455224594.xyz
 52213212254122455122455224595.xyz
+52213212254122455122455224596.xyz
 52213212254122455122455224597.xyz
+52213212254122455122455224598.xyz
+52213212254122455122455224599.xyz
 522199924210kuzas.shop
 52235236fsd523.click
 522g86.info
@@ -37474,6 +37477,7 @@
 74589snfrprmsyn.info
 745g3.nextra9.com
 745govciris.duckdns.org
+745prmsnyknmpny523.online
 74602874556oi3663575.linkpc.net
 74605352-1254-4eba-925c-fe58572641d6.info4pdf.com
 7461266128.online
@@ -65002,6 +65006,7 @@ albarakadnmmf.tk
 albarakaexperts.com
 albarakafinanceeg.com
 albarakafoods.com
+albarakagiris.teb.com.se
 albarakagroup.net
 albarakah.host
 albarakahediye.com
@@ -66725,6 +66730,7 @@ alisveris-merkezi.com
 alisveris-mobil-extra-tr.101geze.site
 alisveris-mobil-extra-tr.mobilalisveristr.top
 alisveris-mobil-indirim-sepeti-tr.mobilburada.shop
+alisveris-mobil-online-ozel.101estras.site
 alisveris-mobil-sepet-online-siparis.onlinesepet.store
 alisveris-mobil-sepet-tr.cebimde.store
 alisveris-mobil-tr.online
@@ -66733,6 +66739,7 @@ alisveris-odeme-tr.sa.com
 alisveris-odemesepeti.com
 alisveris-odemesi.com
 alisveris-onay.com.tr
+alisveris-online-cep-extra-tr.101stores.site
 alisveris-online-kampanya.fun
 alisveris-online-mobil-extra-tr.zashop3321.site
 alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
@@ -80455,6 +80462,7 @@ avisotokocresmi.top
 avisotokocrezervasyon.com
 avisotokocturkey.com
 avisotokocturkiye.com
+avisotokocturkiye.top
 avisotolistesi.site
 avisotomobil.com
 avisotomobilkiralama.com
@@ -116560,6 +116568,7 @@ bugune-ozel-market-indirimleri-tr.online
 bugune-ozel-mobil-alisveris-tr.mobilim.store
 bugune-ozel-mobil-sepet-tr.sepetimmobil.store
 bugune-ozel-online-alisveris-sepeti-tr.alisverisimdetr.store
+bugune-ozel-online-alisveris-tr.101okz.site
 bugune-ozel-online-tr.alisverisshop.store
 bugune-ozel-sadece-online-mobil-alisveris-extra-tr.101stores.site
 bugune-ozel-sepette-indirim-var-tr.online
@@ -143046,6 +143055,7 @@ dailyutilityway.shop
 dailyvector.company
 dailyverna.com
 dailyvertex.online
+dailyviewpointhub.com
 dailyvista.world
 dailywellnesstips.fun
 dailyyn.com
@@ -155043,10 +155053,12 @@ dijiitalkanal22523124234.sbs
 dijiitalkanal2316512.sbs
 dijiitalkanal23454631.sbs
 dijiitalkanal23465744234.sbs
+dijiitalkanal2347654.sbs
 dijiitalkanal2424714.sbs
 dijiitalkanal452344234.sbs
 dijiitalkanal453426542631.sbs
 dijiitalkanal4563231.sbs
+dijiitallbbvva332.top
 dijiitallbbvvaa2351235.top
 dijiitallbbvvaa78945.top
 dijiitallbbvvaaa7853.top
@@ -194494,6 +194506,7 @@ filelinks.live
 filelocker.locker
 filelss07.top
 filemagazakampanyalariplatformu.sbs
+filemakret.sbs
 filemanager.theworkpc.com
 filemarblegarden.sbs
 filemarket.sbs
@@ -194678,6 +194691,7 @@ filmfunny.lol
 filmgrain.pics
 filmhhots.com
 filmoraus.com
+filmrktleritcrt.rest
 filmsanitary.top
 filmschoolsforum.com
 filmspace.pics
@@ -201944,6 +201958,7 @@ frstlamkcmzsktabykindrmbzmle.click
 frstlar-heran-burada.com
 frstlarayagndagelenlerbrda.com
 frstlarbrmsadnf.giize.com
+frstlarbsvr4kmnj5454.online
 frstlarextratukenyr1o1.xyz
 frstlarfkmasieyll.duckdns.org
 frstlarhemnkapnda1o1.com
@@ -209720,6 +209735,7 @@ gelisosna1.net
 gelistermenofresh.duckdns.org
 gelistirilmisarayuz.abrdns.com
 gelistirmemerkezi.abrdns.com
+gelistirmemerkezim.abrdns.com
 gelistirmeyeni.online
 gelivra.com
 geliyoa1o1.net
@@ -220334,6 +220350,7 @@ guncelleme-merkezimiz.xyz
 guncelleme.b-cdn.net
 guncelleme.name.tr
 guncellemeindiriliyor.com
+guncellememerkezi.cloud-url.net
 guncellemeonaygizmetler.online
 guncellemetelefon.com
 guncellemezamani.abrdns.com
@@ -241172,6 +241189,7 @@ hicmetislem.net
 hicmiduymadinizbunu.net
 hicpismandel.net
 hicretkuruyemis.cfd
+hicretkuruyemis.icu
 hicretkuruyemismagaza.com
 hicyasirsdwe.net
 hid7js3fx.duckdns.org
@@ -285899,6 +285917,7 @@ katiporimanatram.work
 katkat-koop.duckdns.org
 katkatbimcelltlyukleme.ga
 katkatfirsatlar.com
+katkatfrsat.duckdns.org
 katkatfrst.sbs
 katkatla.duckdns.org
 katkatlahemen.duckdns.org
@@ -291923,6 +291942,7 @@ kmnnpyybsvrrprmsynnfrstlllrr.pro
 kmnoktasi.online
 kmnpfirsatemekliciftciye.click
 kmnpnaya1crff.online
+kmnpya45345.online
 kmnpyaaabsvrrrprmsynn.art
 kmnpyaaabsvrrrprmsynn.info
 kmnpyaaabsvrrrprmsynn.pro
@@ -292955,6 +292975,7 @@ knowledgejoint.com
 knowledgelab.study
 knowledgetime.slyip.net
 knowledgetree.courses
+knowlevia.online
 knowlledgeplace.com
 knownowactive.webflow.io
 knowpeel.top
@@ -311058,6 +311079,7 @@ mamakbel.unaux.com
 mamakliyik.xyz
 mamamailer.top
 mamarita10005.ddns.net
+mamasepetigross.dns.army
 mamasitaa.duckdns.org
 mamasitka.ddns.net
 mamatarifleri.kedi-baklicisi.shop
@@ -311652,6 +311674,7 @@ marhgsket.xyz
 marhgsm.com
 mariabellanathaniel.net
 mariaboooler1973.ddns.net
+mariah-cholesterol-bubble-presidential.trycloudflare.com
 mariajet.tr.ht
 mariamandrioli.com
 mariana.baby
@@ -320498,6 +320521,7 @@ mobil-alisveris-indirim-sepette-tr.linkpc.net
 mobil-alisveris-indirimi-tr.sepetimde.store
 mobil-alisveris-internete-ozel-tr.mooo.com
 mobil-alisveris-marketi.online
+mobil-alisveris-online-extra-tr.101onlines.site
 mobil-alisveris-sepeti-tr.alisverissepeti.store
 mobil-alisveris-sepetim.pc.ci
 mobil-alisveris.com
@@ -328750,6 +328774,7 @@ mwbuwrcumsappbh.su
 mwcjiiokuxgcvndgi.com
 mwcspraseves.duckdns.org
 mwdenizbank.com
+mweaece.opik.net
 mweb-ssm.surge.sh
 mweb-teb-bireysel.com
 mwebdesign.asia
@@ -345116,13 +345141,16 @@ online-alimlar.online
 online-alimlarim.com.tr
 online-alimlariniz.com.tr
 online-alis.com
+online-alisveris-cep-ozel-tr.101estra.site
 online-alisveris-dunyasi-tr.pc.ci
+online-alisveris-extra-bugune-ozel-tr.101bzza.site
 online-alisveris-extra-mobile-ozel-tr.432101.site
 online-alisveris-hizmetims.com
 online-alisveris-mg.cfd
 online-alisveris-mg.cyou
 online-alisveris-mg.icu
 online-alisveris-mobil-cep-ozel-tr.mzao121.site
+online-alisveris-mobil-extra-tr-cebinde.101bilgisi.site
 online-alisveris-mobil-ozel-extra-tr.101estra.site
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
 online-alisveris-mobil-ozel-tr.101serc.site
@@ -345881,6 +345909,7 @@ online-mi-cro.narbutes.space
 online-mobil-aidat-iade-basvurusu-e-devlet-vatandas-2021.xyz
 online-mobil-aidat-iade-basvurusu-edevlet-2021.xyz
 online-mobil-alisveris-indirimli-101-mobil.linkpc.net
+online-mobil-alisveris-ozel-tr.101pzla.site
 online-mobil-alisveris-sadece-bugune-ozel-extra-tr.101pzla.site
 online-mobil-alisverise-ozel-tr.loroza121.site
 online-mobil-cep-tr.com
@@ -372171,6 +372200,7 @@ ptt.autos
 ptt.avmalisveris.com
 ptt.avmalisverislerim.com
 ptt.avmbireyselsiparis.com
+ptt.avmguvenliodeme.com
 ptt.avmhemenal.com
 ptt.avmilansepetim.com
 ptt.avmonlinesiparisim.com
@@ -395156,6 +395186,7 @@ sahibinden.i-alisverisim-tr.sa.com
 sahibinden.i-onlineodeme.sa.com
 sahibinden.id10482.cfd
 sahibinden.id17038.com
+sahibinden.id38790.com
 sahibinden.id45732.com
 sahibinden.id46088.com
 sahibinden.id51452.cfd
@@ -402965,6 +402996,7 @@ sektf476211jj1.duckdns.org
 sektorbizdensoruluyor.sbs
 sektorecoktukkardes.sbs
 sektorecoktumoccccistediginkadarusomathahaha.dev
+sektorlergunundebirliktelikk.sbs
 sektorukapatiyorumkimsereklamacamaztaklaciguvercin.com
 sekubar.com
 sekuyo-mahopilur.lol
@@ -411635,6 +411667,7 @@ siparis-app.net
 siparis-baglantisi-kisa-link.com
 siparis-cekme.pages.dev
 siparis-detay.com
+siparis-detayi.com
 siparis-detaylari.com
 siparis-dogrula.com
 siparis-dyson.com.tr
@@ -426876,6 +426909,7 @@ sulaveti.site
 sule-login.site
 sulepcmn.giize.com
 suleqi1.website
+sulesen.icu
 suleymanmuhrusimdibizde.tk
 suleymanprogang.org
 suleymansoylu-adam.net
@@ -452143,6 +452177,7 @@ tsrv01.duckdns.org
 tsryd.com
 tssavbilgiwebtr.sbs
 tssdestekhizmetleri.com
+tsskavakvakko134nk.duckdns.org
 tssoxsadgsahdasad.cfd
 tsspcfdcnx.duckdns.org
 tsspicemcelxl.com
