@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516153
+# kaynak: api | kayıt: 516160
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -46075,6 +46075,7 @@ a101-aldin-aldin.online
 a101-aldin-aldinn.com
 a101-aldinaldin.net
 a101-aldinaldin.org
+a101-aldinaldin.shop
 a101-aldinaldin.top
 a101-alisveris-online-site.com
 a101-alisveris.com
@@ -318845,6 +318846,7 @@ migros-sanalmarketin.vercel.app
 migros-stanley.hasmwasd.click
 migros-tr.club
 migros-tr.com
+migros-yilbasi.ddns.net
 migros.bounceme.net
 migros.cc
 migros.ekstra.pro
@@ -320919,6 +320921,7 @@ mobil-alisveris-indirimi-tr.sepetimde.store
 mobil-alisveris-internete-ozel-tr.mooo.com
 mobil-alisveris-marketi.online
 mobil-alisveris-online-extra-tr.101onlines.site
+mobil-alisveris-online-tr.s101cs.site
 mobil-alisveris-sepeti-tr.alisverissepeti.store
 mobil-alisveris-sepetim.pc.ci
 mobil-alisveris.com
@@ -331796,6 +331799,7 @@ navhsfgsadfas1.cfd
 navhsfgsadfas1.lat
 navhsfgsadfas1.xyz
 navi-happy.ink
+navi.ly
 naviakavtnvs.net
 navicatadvvr.com
 navicheck.xyz
@@ -348196,6 +348200,7 @@ onlineindirimtemmuz.com
 onlineinformation.zapto.org
 onlineinidirimgunleri.com
 onlineinidirimhaftasi.com
+onlineinsightpro.com
 onlineinsubeqnbfinans.com
 onlineinternet-basvurusu.net
 onlineinternet-yapikredi.com
@@ -373782,6 +373787,7 @@ pttbayisi-hgsdolum.tk
 pttbazaar.online
 pttbgov.xyz
 pttbi.xyz
+pttbilet.store
 pttbilgi.com
 pttbireyselgiris.net
 pttbireyselgiris.org
@@ -404983,6 +404989,7 @@ sepet-pttavm.info.tr
 sepet-satinal.com
 sepet-servisler.com.tr
 sepet-siparisler.com
+sepet-sizin.com.tr
 sepet-takip.com
 sepet-tedarikte.com
 sepet-tr.com
