@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516160
+# kaynak: api | kayıt: 516163
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -75875,6 +75875,7 @@ aroraonlinestore.com
 aroraorijinalparca.com
 aroraorijinalparcalari.com
 aroraparca.com
+aroraparcasatis.com
 arorasatis.com
 arorasatisnoktasi.com
 arorasatisonline.com
@@ -123539,6 +123540,7 @@ carsigorta.site
 carsigortam.site
 carsigortan.site
 carsikazan.name.tr
+carsim-avm-magaza.mysticgrebe514.chatgpt.site
 carslamla.com
 carsmba-gunleri-ozell.xyz
 carsmbamrkt327.com
@@ -318887,6 +318889,7 @@ migrosn1onlin-devcmua-kanpnyalarnztcl1.b-cdn.net
 migrosn1onlin-devcmua-kanpnyalarnztyv734.b-cdn.net
 migrosonline.bounceme.net
 migrosonlinekampanya.xyz
+migrosossanalmarket.duckdns.org
 migrossaanallmarketim.com
 migrossanalmarket.shop
 migrossanalmarketim.net
