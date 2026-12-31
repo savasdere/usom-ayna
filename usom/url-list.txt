@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516163
+# kaynak: api | kayıt: 516165
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -294695,6 +294695,7 @@ kooparatifmarketonline.unaux.com
 kooparfiftarmmrkel.blogdns.org
 koopazar.com
 koopcepte.net.tr
+koopcepte.org.tr
 koopera-afmarketlnd.dynathome.net
 kooperamtfmarket.dnsalias.com
 kooperamtfmarkettd.blogdns.com
@@ -394385,6 +394386,7 @@ sahibinden-p.ml
 sahibinden-p.online
 sahibinden-para-guven.com
 sahibinden-para-guvende.com
+sahibinden-para-guvende.gt.tc
 sahibinden-para-guvende.online
 sahibinden-para-guvende.xyz
 sahibinden-para-mguvende.online
