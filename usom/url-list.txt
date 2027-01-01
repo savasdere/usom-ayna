@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516173
+# kaynak: api | kayıt: 516176
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -81192,6 +81192,7 @@ avssfilokiralama.com
 avsskiirala.com
 avsturkiye.com
 avsturkiyefilo.com
+avsviprent.com
 avsvmcloud.com
 avsyanimda.com
 avsyaninda.com
@@ -182600,6 +182601,7 @@ enuygunarabakirala.com.tr
 enuygunarabakiralama.com
 enuygunarabakiralama.com.tr
 enuygunarabakiralama.xyz
+enuygunarac.net
 enuygunaracinikirala.com
 enuygunarackirala.com.tr
 enuygunarackirala.rest
@@ -318853,6 +318855,7 @@ migros-stanley.hasmwasd.click
 migros-tr.club
 migros-tr.com
 migros-yilbasi.ddns.net
+migros-yilbasiozel.myddns.me
 migros.bounceme.net
 migros.cc
 migros.ekstra.pro
