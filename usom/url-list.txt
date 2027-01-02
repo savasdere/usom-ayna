@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516294
+# kaynak: api | kayıt: 516299
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -155353,6 +155353,7 @@ dijiitalkanal4563231.sbs
 dijiitalkanal53223.sbs
 dijiitalkanalgiris12563.sbs
 dijiitalkanalgiris12632123.sbs
+dijiitalkanalgiris6532.sbs
 dijiitallbbvva332.top
 dijiitallbbvvaa2351235.top
 dijiitallbbvvaa78945.top
@@ -255820,6 +255821,7 @@ ilan-detay106.com
 ilan-detay109.com
 ilan-detaylari.com
 ilan-dolap-guvenli.com.tr
+ilan-dolap.com
 ilan-dolapguvenliodeme.com
 ilan-get-alisveris.com
 ilan-get-bireysel.com
@@ -331950,6 +331952,7 @@ naysblokeislemleri.com
 nayscream.xyz
 nayskredi.com
 naystrown.com
+nazancicek.com
 nazarcipx.cfd
 nazaretme.za.com
 nazargiyim.duckdns.org
@@ -401145,6 +401148,7 @@ sdprtokm.com
 sdptxjao.com
 sdqaedggkf.duckdns.org
 sdqasasfasfafa.com
+sdqfnu.com
 sdqil.dehisops1.website
 sdqtkyig.com
 sdqzil.top
@@ -452971,6 +452975,7 @@ ttkl.cc
 ttklscksclsc.net
 ttkoop.duckdns.org
 ttkoopdansongunn.dvrdns.org
+ttkoopdansongunnlerrdenn.blogdns.org
 ttkoopdansongunnnlerr.blogsite.org
 ttkoopklylrysnh.dyndns-web.com
 ttkoopklylrysnhlyesle.homeftp.org
