@@ -1,0 +1,19 @@
+name: etbis-deneme
+# Tek seferlik erişim denemesi: herkese açık liste sayfası GitHub'dan açılıyor mu?
+on:
+  push:
+    branches: [etbis-deneme]
+permissions: {}
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Tek sayfa oku
+        run: |
+          for u in "https://etbis.ticaret.gov.tr/robots.txt" "https://etbis.ticaret.gov.tr/tr/SiteSorgulama?page=1"; do
+            out=$(curl -sS -o sayfa.html -m 60 -w '%{http_code} boyut=%{size_download} baglanti=%{time_connect} toplam=%{time_total}' "$u" 2> hata.txt) || true
+            n=$(grep -o 'SiteSorgulamaSonuc?siteId=' sayfa.html 2>/dev/null | wc -l)
+            echo "::notice::$u -> $out kayit=$n $(head -c 200 hata.txt)"
+            rm -f sayfa.html; sleep 3
+          done
