@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516283
+# kaynak: api | kayıt: 516291
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -68249,6 +68249,7 @@ alsendehemenren.xyz
 alsendekpnda.sbs
 alservis.com.tr
 alservis.online
+alseveriskraca.dns.army
 alsffalsfn.net
 alsfkqlaprivia.space
 alsfmwkttwekk.click
@@ -275844,6 +275845,7 @@ jetanabayi.blogspot.com
 jetanaortakbayi.net
 jetanaortakbayim.net
 jetarabakirala.com.tr
+jetarabakirala.xyz
 jetarackirala.com.tr
 jetbrains-apps-group.gitlab.io
 jetcarfilo.com
@@ -294816,6 +294818,7 @@ kopahghm.click
 kopakopaz.host
 koparas.click
 koparatarmmakr.blogdns.org
+koparatatarmaso.dnsdojo.org
 koparatifmarkdel.blogsite.org
 koparmatifmarket.blogdns.com
 kopasertgois.info
@@ -308962,6 +308965,7 @@ macprograms-pro.com
 macriftan.rf.gd
 macrofocafify.org
 macromaxi.xyz
+macroocenter.cfd
 macrophoma.com
 macroso.ddns.net
 macrotech.space
@@ -345640,10 +345644,12 @@ online-alisveris-mg.cfd
 online-alisveris-mg.cyou
 online-alisveris-mg.icu
 online-alisveris-mobil-cep-ozel-tr.mzao121.site
+online-alisveris-mobil-cep-tr-extra.cosa00471.site
 online-alisveris-mobil-cep-tr.101ceps.site
 online-alisveris-mobil-extra-tr-cebinde.101bilgisi.site
 online-alisveris-mobil-ozel-extra-tr.101estra.site
 online-alisveris-mobil-ozel-extra.onlinealisverisim.store
+online-alisveris-mobil-ozel-tr-tr.bcdas22.site
 online-alisveris-mobil-ozel-tr.101serc.site
 online-alisveris-mobil-tr.birs101.site
 online-alisveris-mobil-tr.biza101.site
@@ -376647,6 +376653,7 @@ pygarg.com
 pygargus.com
 pyh6zcu55.duckdns.org
 pyhgsz.com
+pyhwebrlse.flashhub.net
 pyijwbnc.com
 pyilgdamion.city
 pykbut.click
@@ -504392,6 +504399,7 @@ yenikonutbasvurulari.cloud
 yenikonutbasvurusu.cloud
 yenikonutlar.online
 yenikonuututm.click
+yenikracasepte.dns.army
 yenikrallik.click
 yenikredi-basvurusu.com
 yenikredievlilikbasvur.tech
