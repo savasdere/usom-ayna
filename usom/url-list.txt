@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516267
+# kaynak: api | kayıt: 516268
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -66954,6 +66954,7 @@ alisveris-online-ozel-mobil-extra-store-tr.meraz441.site
 alisveris-online-ozel-mobil-extra-tr.101lerce.site
 alisveris-online-ozel-mobil-extra-tr.bil4443.site
 alisveris-online-ozel-mobil-extra-tr.ozks443.site
+alisveris-online-ozel-mobil-tr.keellca1.site
 alisveris-online-ozel-sadece-mobilde-tr.101estras.site
 alisveris-online-ozel.cc.cd
 alisveris-online-tr.xyz
