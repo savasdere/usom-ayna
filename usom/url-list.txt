@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516259
+# kaynak: api | kayıt: 516262
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -244132,6 +244132,7 @@ hizliotomobil.com
 hizliotomobilimizyerlivemilli.net
 hizliotomobilkiralama.com
 hizliotomotiv.com
+hizliotomotiv.com.tr
 hizliotomotivfilo.com
 hizliotomotivkirala.net
 hizliotomotivkiralama.net
@@ -372774,6 +372775,7 @@ ptt.govyr.cc
 ptt.govyu.vip
 ptt.gowt.top
 ptt.gptch.eu.cc
+ptt.gptll.eu.cc
 ptt.gptmb.eu.cc
 ptt.gptoc.eu.cc
 ptt.gunsg.eu.cc
@@ -449233,6 +449235,7 @@ treedrift.com
 treekkmmmm.xyz
 treelab.hopto.org
 treemanic.com
+treendyol.shop
 treenonetheless.top
 trees4sale.net
 treeshipad.com
