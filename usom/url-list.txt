@@ -1,5 +1,5 @@
 # USOM zararlı bağlantı listesi — tools/usom_ayna.py
-# kaynak: api | kayıt: 516268
+# kaynak: api | kayıt: 516278
 0--9-9-8---7-77-7-7-6--65-5--4-3-3-3-2-1.com
 0--loook.net
 0-0-0-0-0-0-0-0-0-0-0-0-0-10-0-0-0-0-0-0-0-0-0-0-0-0-0.info
@@ -169914,6 +169914,7 @@ eadliceza.org
 eadlicezasorgu.org
 eadlicezasorgulama.org
 eadlidava.org
+eadlievrak.com
 eadlisorgu.org
 eadliyebirim.org
 eadliyekurum.org
@@ -186242,6 +186243,7 @@ ets-ile-alisverisler-guvenle-ode.site
 etshawy.zapto.org
 etshgsm.com
 etshgsn.com
+etskirala.com.tr
 etstur.help
 etsubesihesapmobil.xyz
 etsy-car.switchero.cfd
@@ -294731,6 +294733,7 @@ kooltukfasf.xyz
 kooml-gov-qa.xyz
 koonadance2.com
 kooo.gq
+kooopturkeyy.theworkpc.com
 koop-aralktn.duckdns.org
 koop-web.imthebestimthegod.app
 koop.life
@@ -294785,6 +294788,7 @@ koopratfshop.dyndns-web.com
 koopratftmatkrde.blogdns.org
 koopratmarfmrk.blogdns.org
 koopremygunlr.duckdns.org
+kooprlarcvtmark.dnsalias.org
 kooprmarktctvbv.blogdns.org
 kooprmarktrk.blogdns.org
 kooprmatftarmmrk.blogdns.org
@@ -294798,6 +294802,8 @@ kooptkabsntremy.duckdns.org
 kooptkbessub.duckdns.org
 kooptkgunmartin.duckdns.org
 kooptrmgunbin.giize.com
+koopturkeyy.ddnsgeek.com
+koopturkeyyi.freeddns.org
 koopuretim.online
 koora-egypt.com
 kooshesh-co.com/mndv63
@@ -441841,6 +441847,7 @@ tmofidanibb.net
 tmogov.online
 tmoiletisim.app
 tmoilkgunu.doomdns.com
+tmoilkgunuu.dyndns-blog.com
 tmoislemerkezi.net
 tmoislemlerimiz.net
 tmoislmwqsfmvals.net
@@ -452950,6 +452957,7 @@ ttkl.cc
 ttklscksclsc.net
 ttkoop.duckdns.org
 ttkoopdansongunn.dvrdns.org
+ttkoopdansongunnnlerr.blogsite.org
 ttkoopklylrysnh.dyndns-web.com
 ttkoopklylrysnhlyesle.homeftp.org
 ttkoopklylrysnhlyeslekrt.dontexist.com
@@ -454710,6 +454718,7 @@ turkeyweb.ga
 turkeywebside.xyz
 turkeywish.com
 turkeyygllobaallbnancee.net
+turkeyykooppi.ddnsgeek.com
 turkeyynewss.com
 turkeyz.xyz
 turkfatura.online
@@ -494648,6 +494657,7 @@ xn--frsatlardayzbugunsonfrsatlar-ygekk.shop
 xn--frsatlarsende-39b.com
 xn--frsatqnbfinansbankta-ibd.net
 xn--frsatqnbfinansbankta-ibd.online
+xn--frsatsepetimmmm-7kc.net
 xn--frst-kmpaynyasobilet-ibdn.xyz
 xn--frstlargeldszlerbrda-sbd.shop
 xn--frstzamancuma-cbc.com
